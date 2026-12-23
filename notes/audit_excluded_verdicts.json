@@ -1,0 +1,1802 @@
+﻿[
+    {
+        "id":  "10.1016/j.saa.2024.123865",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "fenamidone in fruit; food/pesticide detection"
+    },
+    {
+        "id":  "10.1002/chem.71925",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Au@FeS nanozyme SERS substrate; crystal violet, no disease"
+    },
+    {
+        "id":  "10.1039/d5ra08190d",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "PdNPs@GOQDs SERS substrate; Rhodamine B, no disease"
+    },
+    {
+        "id":  "10.3390/molecules29163977",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "sulfonamide residues in food (TLC-SERS)"
+    },
+    {
+        "id":  "10.1016/j.aca.2024.343063",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pharmaceutical/pesticide spectra classification; no disease"
+    },
+    {
+        "id":  "10.1021/acsami.3c10174",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "fentanyl/alprazolam in blood plasma; forensic drug detection, no disease"
+    },
+    {
+        "id":  "10.1177/00037028241236501",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pesticide identification; no disease"
+    },
+    {
+        "id":  "10.1021/acs.langmuir.3c03739",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "nitrosamine contaminant detection in food/water"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.125806",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "dye mixture SERS/ML; no disease"
+    },
+    {
+        "id":  "10.1021/acssensors.2c02808",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "flexible MXene/GO SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2023.138227",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "histamine in fermented soybean; food only"
+    },
+    {
+        "id":  "10.1039/d3tb00980g",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plasmonic nanofiber SERS; amino acids/proteins, no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.127610",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "gaseous molecule SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2024.124845",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "glyphosate herbicide detection"
+    },
+    {
+        "id":  "10.1039/d3cc04851a",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "cucurbituril-Au sensing review; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.128431",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "AFM-TERS workflow (not SERS); no disease"
+    },
+    {
+        "id":  "IND608017721",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "purines in food products"
+    },
+    {
+        "id":  "10.1039/d2nr06010h",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "hydrogen transport through graphene; no disease"
+    },
+    {
+        "id":  "10.1002/smll.202410250",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "intracellular CO2 reduction; catalysis, no disease"
+    },
+    {
+        "id":  "10.1016/j.aca.2025.344442",
+        "source":  "nodisease",
+        "eligible":  true,
+        "reason":  "genuine SERS; miRNA-21 biosensor for disease early warning"
+    },
+    {
+        "id":  "10.1002/anie.202401945",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "superlattice SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1021/acs.langmuir.5c06543",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "dye/ciprofloxacin detection; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.128387",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pesticide residues on paper substrate"
+    },
+    {
+        "id":  "10.1039/d5ay90056e",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "correction notice; TLC-SERS adulterants in herbal products"
+    },
+    {
+        "id":  "10.1021/acssensors.4c00715",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "patulin mycotoxin detection"
+    },
+    {
+        "id":  "10.1039/d5tb00386e",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "dye/pesticide SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1039/d3cs01060k",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "iSERS protein assays review; no disease context"
+    },
+    {
+        "id":  "10.3390/bios15090586",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "graphene biosensors review; no disease focus"
+    },
+    {
+        "id":  "10.1016/j.aca.2023.342147",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "histamine aptasensor; food"
+    },
+    {
+        "id":  "10.1039/d3ay01604h",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "chlorpyrifos in citrus"
+    },
+    {
+        "id":  "10.1016/j.talanta.2024.126693",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "PFOA in water"
+    },
+    {
+        "id":  "10.1021/acsami.2c21833",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Ag@ZnSe SERS/photocatalysis; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2024.124062",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Hg2+ biosensor; no disease"
+    },
+    {
+        "id":  "10.1021/acs.analchem.3c02356",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "ampicillin SERS detection; no disease context"
+    },
+    {
+        "id":  "10.1021/jacs.5c05420",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "MOF/Au SERS molecular analysis; no disease"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.145890",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "dimethoate on olives"
+    },
+    {
+        "id":  "10.1021/acsanm.6c00433",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pesticide residues in food"
+    },
+    {
+        "id":  "10.21203/rs.3.rs-3856638/v1",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "graphene biosensing of DNA hybridization; no disease"
+    },
+    {
+        "id":  "10.1021/acs.analchem.4c01564",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "gap-enhanced Raman tags/imaging; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.128776",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "astrobiology SERS; no disease"
+    },
+    {
+        "id":  "10.1016/j.talanta.2024.126936",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "gold nanochip IVD review (SPR/SERS/FRET); no specific disease"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2024.139041",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "oxytetracycline probe; antibiotic residue"
+    },
+    {
+        "id":  "10.3390/molecules29071503",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Cu2+ in water"
+    },
+    {
+        "id":  "10.3390/nano13121826",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "LSPR simulation of gold nanosheet; no disease"
+    },
+    {
+        "id":  "10.1021/acssensors.5c01968",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "fenthion pesticide"
+    },
+    {
+        "id":  "10.1002/smll.74127",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plasmonic near-field nanostructures; no disease"
+    },
+    {
+        "id":  "10.3390/s26154964",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "multiplexing plasmonic biosensing review; no disease"
+    },
+    {
+        "id":  "10.1364/oe.572012",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "nanogap grid SERS substrates; no disease"
+    },
+    {
+        "id":  "10.1039/d5nr05206h",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Mie scattering QD arrays; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2024.124523",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plasmon-driven MPBA reaction; no disease"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.143848",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Fusarium fungi in barley; food"
+    },
+    {
+        "id":  "10.1039/d5nr01140j",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Au-Ag nanoalloy SERS substrates; no disease"
+    },
+    {
+        "id":  "10.21203/rs.3.rs-6055076/v1",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pefloxacin in milk"
+    },
+    {
+        "id":  "IND609225637",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "organophosphorus pesticides in rice"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.130887",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "probiotics detection; food/industrial"
+    },
+    {
+        "id":  "10.1039/d3ay01650a",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "R6G/melamine in food"
+    },
+    {
+        "id":  "10.1088/1361-6528/ae3969",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Au-carbon nanopillar SERS; no disease"
+    },
+    {
+        "id":  "10.1063/5.0138672",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "photoelectrochemical water oxidation; no disease"
+    },
+    {
+        "id":  "10.1021/acs.jpclett.3c00701",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "hydrogen evolution reaction; no disease"
+    },
+    {
+        "id":  "10.1021/acsnano.4c08521",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plasmon photocatalysis; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.125742",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Al3+ sensing; no disease"
+    },
+    {
+        "id":  "10.1080/10408347.2024.2424232",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "natural product SERS review; no disease"
+    },
+    {
+        "id":  "10.3390/mi14101811",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "thiram pesticide"
+    },
+    {
+        "id":  "10.1016/j.bios.2025.118169",
+        "source":  "nodisease",
+        "eligible":  true,
+        "reason":  "genuine SERS; azoospermia subtyping in seminal plasma, male infertility"
+    },
+    {
+        "id":  "10.1016/j.scitotenv.2025.180182",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "antibiotic residues in environment"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2024.141787",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "tuna frying flavor compound; food"
+    },
+    {
+        "id":  "10.1016/j.talanta.2024.125859",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "nanoplastics in water"
+    },
+    {
+        "id":  "10.1007/s00604-024-06756-9",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "methamphetamine/ketamine/morphine detection; forensic"
+    },
+    {
+        "id":  "10.1039/d5ay00991j",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "piperine herbal quality control"
+    },
+    {
+        "id":  "10.1021/acs.nanolett.5c01071",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "cell culture media monitoring; biomanufacturing"
+    },
+    {
+        "id":  "10.1039/d4nr00886c",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "mercury detection review; environment"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2026.151105",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "imidacloprid in fruit/vegetable juice"
+    },
+    {
+        "id":  "10.1016/j.chroma.2026.467657",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "acetamiprid in tea"
+    },
+    {
+        "id":  "10.1039/d4ay00401a",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "cortisol hormone sensor; generic disease link, no specific disease/patients"
+    },
+    {
+        "id":  "10.1002/smtd.70803",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "paper SERS substrate; rhodamine B"
+    },
+    {
+        "id":  "10.1039/d5ra02461g",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "eggshell membrane SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1016/j.aca.2023.340803",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "malondialdehyde in human serum; generic disease association only"
+    },
+    {
+        "id":  "10.1002/smll.202307328",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "ethanol electrooxidation electrode; no disease"
+    },
+    {
+        "id":  "10.1002/smll.202507013",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "water in gold nanogaps; no disease"
+    },
+    {
+        "id":  "10.1039/d6na00268d",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "paracetamol sensor review; no disease"
+    },
+    {
+        "id":  "10.1021/acssensors.5c01964",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "environmental toxins (MBene); no disease"
+    },
+    {
+        "id":  "10.3390/foods15040733",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "thiram in fruit juice"
+    },
+    {
+        "id":  "10.1016/j.foodres.2024.115364",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "colorants in black tea"
+    },
+    {
+        "id":  "10.1016/j.fochx.2025.103016",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "mycotoxins in food review"
+    },
+    {
+        "id":  "10.1039/d6cc00090h",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "VOC discrimination by Ti-MOF SERS; no disease"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.147088",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "wine brand identification"
+    },
+    {
+        "id":  "10.1177/00037028261436449",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "glyphosate herbicide detection"
+    },
+    {
+        "id":  "10.1016/j.talanta.2023.124796",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "furfural in transformer oil"
+    },
+    {
+        "id":  "10.1021/acs.inorgchem.5c03939",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Au@Ag nanocube SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1016/j.bios.2025.117827",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "DNA-modified nanoprobe biosensing review; no disease"
+    },
+    {
+        "id":  "10.1111/1556-4029.15347",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "forensic hair dye detection"
+    },
+    {
+        "id":  "10.1177/27551857241285026",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pollen grain identification"
+    },
+    {
+        "id":  "10.21203/rs.3.rs-10226860/v1",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "programmable Raman scattering (quasi-BIC); no disease"
+    },
+    {
+        "id":  "10.1021/acsnano.2c08630",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plasmon molecular cooling; no disease"
+    },
+    {
+        "id":  "10.1016/j.bios.2023.115817",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "intracellular glutathione; generic disease/diagnosis link only"
+    },
+    {
+        "id":  "10.1039/d3cp00924f",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pATP plasmon chemistry; no disease"
+    },
+    {
+        "id":  "10.34172/bi.33736",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "chemical contaminants review; food/environment"
+    },
+    {
+        "id":  "IND609298258",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "molecularly imprinted probe review; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2024.123932",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "PFOA in environment"
+    },
+    {
+        "id":  "10.1007/s00604-025-07225-7",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Cr(VI) detection; environment"
+    },
+    {
+        "id":  "10.20944/preprints202305.0053.v1",
+        "source":  "nodisease",
+        "eligible":  true,
+        "reason":  "genuine SERS/Raman; normal vs abnormal human blood, clinical disease diagnosis"
+    },
+    {
+        "id":  "IND608406748",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "green tea geographic origin discrimination"
+    },
+    {
+        "id":  "10.1097/xcs.0000000000001205",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "non-SERS acronym (Safety Event Reporting System); OR quality-improvement study"
+    },
+    {
+        "id":  "10.1021/acs.analchem.4c03483",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "aerosol pH sensor; atmosphere"
+    },
+    {
+        "id":  "10.20944/preprints202503.2202.v1",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "organic semiconductor S-DNTT; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.128693",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "total antioxidant capacity in food samples; no disease"
+    },
+    {
+        "id":  "10.1080/07388551.2024.2399560",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "CRISPR/Dx review; SERS not evident, generic diagnostics"
+    },
+    {
+        "id":  "10.1007/s00604-025-07651-7",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "amino acids in sweat; health monitoring, no disease"
+    },
+    {
+        "id":  "10.1002/smll.202300996",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "graphdiyne nanowires; no disease"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.129607",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pesticide residues in pepper juice"
+    },
+    {
+        "id":  "10.1021/acsnano.4c01474",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "SERS enhancement factor perspective; no disease"
+    },
+    {
+        "id":  "10.1021/acsami.5c10553",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "single-particle SERS nanostructures; no disease"
+    },
+    {
+        "id":  "10.1039/d3sc04650h",
+        "source":  "nodisease",
+        "eligible":  true,
+        "reason":  "genuine SERS review; cellular biomarkers for clinical diagnosis/disease treatment"
+    },
+    {
+        "id":  "10.21203/rs.3.rs-8205080/v1",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "NiOOH OER catalyst; no disease"
+    },
+    {
+        "id":  "10.1016/j.jcis.2026.140397",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "superhydrophobic SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1021/acsami.4c19673",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "nitro-explosives detection"
+    },
+    {
+        "id":  "10.1016/j.aca.2023.342199",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "dithianon in apple juice"
+    },
+    {
+        "id":  "10.1039/d5ay01332a",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "R6G on cellulose acetate substrate"
+    },
+    {
+        "id":  "10.1016/j.aca.2024.342512",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "galvanic replacement SERS substrate optimization"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.142919",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "carbamate pesticides"
+    },
+    {
+        "id":  "10.1002/advs.202505714",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Pickering emulsion SERS in bio-media (serum); no disease"
+    },
+    {
+        "id":  "10.1021/acs.est.6c00577",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "aqueous antibiotics; environment"
+    },
+    {
+        "id":  "10.1016/j.aca.2023.341648",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "ferbam in fruit juice"
+    },
+    {
+        "id":  "10.1021/acs.est.4c06906",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "metal/metalloid speciation; environment"
+    },
+    {
+        "id":  "10.1039/d4ra07309f",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "explosives detection"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.126442",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "scale inhibitor in petroleum industry"
+    },
+    {
+        "id":  "10.1007/s00216-025-05956-3",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "diazinon pesticide in groundwater/soil"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.143516",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "zearalenone in corn oil"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.147143",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "pesticides in fruit juices"
+    },
+    {
+        "id":  "10.1016/j.talanta.2023.125092",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "deep eutectic solvents pesticide review"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.126547",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "MoS2/MoOx SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1016/j.envres.2023.115926",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "nanoplastics in water"
+    },
+    {
+        "id":  "10.1021/acs.nanolett.5c05462",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "nanocluster SERS probes; no disease"
+    },
+    {
+        "id":  "10.3390/nano13132016",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "benzene vapors; environment"
+    },
+    {
+        "id":  "10.1021/acsnano.3c10746",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "PAH environmental contaminants"
+    },
+    {
+        "id":  "10.1002/smsc.202500494",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "hollow nanoshell photothermal/SERS; no disease"
+    },
+    {
+        "id":  "10.3390/ma18143299",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "ZnO nanorod SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.126160",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Au@Ag multiwavelength SERS; 4-MBA, no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2023.122548",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "organophosphorus pesticides"
+    },
+    {
+        "id":  "10.1021/acssensors.4c03096",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "microfluidic SERS; thiram/pyrene/anthracene/DBP, no disease"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.129882",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "hazardous molecules (Congo red/tetracycline); no disease"
+    },
+    {
+        "id":  "10.1002/anie.202502129",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "single-cell redox metabolism; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2023.122862",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Janus Au-Ag nanodumbbells; no disease"
+    },
+    {
+        "id":  "10.1016/j.scitotenv.2024.173314",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "polystyrene micro/nanoplastics"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.147524",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "histamine in food"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2026.149451",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "chlorothalonil LFIA; food"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.126813",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "diquat/thiram residues"
+    },
+    {
+        "id":  "10.1039/d5ra01238d",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "urea/4-nitrophenol SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1039/d4cp01621a",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plasmonic grating SERS substrates; no disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.126037",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "methamphetamine detection; forensic"
+    },
+    {
+        "id":  "10.1016/j.ijbiomac.2025.141859",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "DNA structure/mismatch SERS; no disease"
+    },
+    {
+        "id":  "10.3390/molecules28052010",
+        "source":  "nodisease",
+        "eligible":  true,
+        "reason":  "genuine SERS; drug monitoring in saliva of patients with substance use disorder"
+    },
+    {
+        "id":  "10.1016/j.saa.2025.126085",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "decavanadate-Au SERS; dyes/antibiotics, no disease"
+    },
+    {
+        "id":  "10.1021/acsnano.4c07198",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "chemical mechanism perspective; no disease"
+    },
+    {
+        "id":  "10.3390/molecules28020573",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "DFT-SERS review; no disease"
+    },
+    {
+        "id":  "10.3390/nano13243169",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Ag nanoparticle films; no disease"
+    },
+    {
+        "id":  "10.1007/s00604-023-06075-5",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "antibiotics in egg farms"
+    },
+    {
+        "id":  "10.1002/adma.202405576",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plant wearable agrochemical detection"
+    },
+    {
+        "id":  "10.1039/d6ra07988a",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "food/water SERS ML; no disease"
+    },
+    {
+        "id":  "10.1021/acsami.6c03703",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "CO2 electroreduction; no disease"
+    },
+    {
+        "id":  "10.1002/smsc.202400627",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Si nanowire SERS sensor; no disease"
+    },
+    {
+        "id":  "10.1016/j.watres.2024.121307",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "sulfamethazine in water"
+    },
+    {
+        "id":  "10.1021/acs.analchem.5c04697",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "lanthanide nanoparticle TRPL/SERS; tetracycline, no disease"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.130971",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "mosquito age prediction; vector surveillance, not human disease"
+    },
+    {
+        "id":  "10.1016/j.saa.2022.122315",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "carbosulfan in vegetables"
+    },
+    {
+        "id":  "10.1039/d3nr01883k",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "gold nanorod superparticles; no disease"
+    },
+    {
+        "id":  "10.3390/molecules30030756",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "cellulase immobilization; no disease"
+    },
+    {
+        "id":  "10.1007/s00604-025-07255-1",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "BSA/malachite green detection"
+    },
+    {
+        "id":  "10.1016/j.saa.2023.122581",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "malathion assay; no disease"
+    },
+    {
+        "id":  "10.1038/s41598-024-57147-2",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "forensic hair dyes in soil"
+    },
+    {
+        "id":  "IND608041177",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "imidacloprid pesticide"
+    },
+    {
+        "id":  "10.3390/bios15050298",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "colloidal Ag nanoparticle aggregates; no disease"
+    },
+    {
+        "id":  "10.1016/j.foodres.2025.116107",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "insecticides in fruit"
+    },
+    {
+        "id":  "10.1364/boe.522376",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "deep autoencoder for EV mixtures; no disease"
+    },
+    {
+        "id":  "10.1002/chem.202303391",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "MoO3 SERS mechanism; no disease"
+    },
+    {
+        "id":  "10.1021/acsami.3c14116",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "semiconductor/liquid interface SERS; no disease"
+    },
+    {
+        "id":  "10.1007/s00604-025-07829-z",
+        "source":  "nodisease",
+        "eligible":  true,
+        "reason":  "genuine SERS; deltamethrin poisoning diagnosis in patient sample, emergency POC"
+    },
+    {
+        "id":  "10.1021/acsomega.5c00168",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "PAH in water/air"
+    },
+    {
+        "id":  "10.1103/physrevlett.134.136902",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "electromagnetic enhancement physics; no disease"
+    },
+    {
+        "id":  "10.1021/acsami.6c17963",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "photonic-crystal SERS substrate; no disease"
+    },
+    {
+        "id":  "IND608017712",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "chloramphenicol in food"
+    },
+    {
+        "id":  "10.3390/nano13232998",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "SERS enhancement factor measurement theory"
+    },
+    {
+        "id":  "10.1080/10408347.2026.2698870",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Ag nanoparticle hybrid substrate review"
+    },
+    {
+        "id":  "10.1002/smll.75234",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "oxycodone lateral flow assay; drug detection, no disease"
+    },
+    {
+        "id":  "10.1039/d4nh00226a",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "plasmonic nanoparticle sensors review; no disease"
+    },
+    {
+        "id":  "10.3390/mi15091129",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Ag-coated 3D periodic arrays; no disease"
+    },
+    {
+        "id":  "10.1021/acs.jpcc.5c07549",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "SEIRA modeling; no disease"
+    },
+    {
+        "id":  "10.1016/j.talanta.2024.127076",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "nanoplastics in aquatic environment"
+    },
+    {
+        "id":  "10.1016/j.saa.2023.122899",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "sulfites in wine"
+    },
+    {
+        "id":  "10.3762/bxiv.2023.65.v1",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "antibiotic residues; food/environment"
+    },
+    {
+        "id":  "10.1016/j.watres.2025.123161",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "microplastics quantification; environment"
+    },
+    {
+        "id":  "10.1016/j.talanta.2023.124535",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "dried bloodstains; forensic"
+    },
+    {
+        "id":  "10.1080/10408347.2026.2722150",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "forensic analytics review"
+    },
+    {
+        "id":  "10.1007/s00604-024-06360-x",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "phytochemicals in medicinal plants"
+    },
+    {
+        "id":  "10.1002/anie.7913188",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "chiral nanoparticle superlattices; no disease"
+    },
+    {
+        "id":  "10.1016/j.envres.2023.115247",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "anionic environmental contaminants review"
+    },
+    {
+        "id":  "10.1021/jacs.3c02050",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "single-molecule naphthalenethiol junction; no disease"
+    },
+    {
+        "id":  "10.1021/acsami.6c01066",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "inorganic ion sensing; no disease"
+    },
+    {
+        "id":  "10.1021/acs.jpclett.5c02332",
+        "source":  "nodisease",
+        "eligible":  false,
+        "reason":  "Ag/ZnO/GaN SERS substrate; no disease"
+    },
+    {
+        "id":  "10.1021/acs.nanolett.6c01996",
+        "source":  "nodisease",
+        "eligible":  true,
+        "reason":  "genuine SERS; vancomycin therapeutic drug monitoring in whole blood"
+    },
+    {
+        "id":  "10.1016/j.saa.2024.125266",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "malachite green on fish skin; food"
+    },
+    {
+        "id":  "10.1002/advs.202412732",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "plant VOC communication; no human disease"
+    },
+    {
+        "id":  "10.1002/jsfa.12804",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "pesticides on food surfaces"
+    },
+    {
+        "id":  "10.1038/s41586-024-07218-1",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "digital SERS method; disease markers only motivational"
+    },
+    {
+        "id":  "10.20944/preprints202401.1557.v2",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "PFAS review; environment"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.128690",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "thiram in food; no disease"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.130511",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "ciprofloxacin residues; environmental"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2024.141574",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "microcystin-LR in freshwater; environment"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2026.148209",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "peanut allergen Ara h 3 in food; food-allergy testing only"
+    },
+    {
+        "id":  "10.1016/j.aca.2025.344757",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "chlortetracycline in environment"
+    },
+    {
+        "id":  "10.1007/s00604-026-08329-4",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "pesticide detection; no disease"
+    },
+    {
+        "id":  "10.1039/d3ra08667d",
+        "source":  "food",
+        "eligible":  true,
+        "reason":  "genuine SERS; MDR E. coli biofilm/antibiotic candidate (infection context)"
+    },
+    {
+        "id":  "10.3390/pharmaceutics15031011",
+        "source":  "food",
+        "eligible":  true,
+        "reason":  "genuine SERS; 5-FU delivery for colorectal cancer"
+    },
+    {
+        "id":  "10.1021/acs.nanolett.5c05478",
+        "source":  "food",
+        "eligible":  true,
+        "reason":  "genuine SERS; Vibrio infection diagnostics/typing"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.127672",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "nanoplastics classification; environment"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.128011",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "sibutramine in food (weight-loss tea)"
+    },
+    {
+        "id":  "10.1039/d4ra05315j",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "E. coli detection with MoS2/SnS2; no disease/food/clinical context stated"
+    },
+    {
+        "id":  "IND608396366",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "food allergen biosensors review; food only"
+    },
+    {
+        "id":  "10.1021/acssensors.6c03835",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "furfural/HMF in honey; food"
+    },
+    {
+        "id":  "10.1016/j.jhazmat.2025.140078",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "organic pollutants degradation; environment"
+    },
+    {
+        "id":  "10.1016/j.jhazmat.2025.139669",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "foodborne pathogen detection in food"
+    },
+    {
+        "id":  "IND608525760",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "porous SERS substrates for food safety review"
+    },
+    {
+        "id":  "10.1016/j.aca.2025.344133",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "norovirus in water and food"
+    },
+    {
+        "id":  "10.3389/fpls.2024.1411859",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "plant stress/phenotyping review"
+    },
+    {
+        "id":  "10.1016/j.talanta.2025.127957",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "nanozyme pathogen biosensors review"
+    },
+    {
+        "id":  "10.3390/biology15151300",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "fish pathogens/aquaculture"
+    },
+    {
+        "id":  "10.1021/acsami.3c10565",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "aldehyde VOC gas sensor; lung cancer biomarker mention only motivational"
+    },
+    {
+        "id":  "10.1016/j.aca.2024.342629",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "methylene blue on fish surfaces; food"
+    },
+    {
+        "id":  "10.1021/acsami.4c13893",
+        "source":  "food",
+        "eligible":  true,
+        "reason":  "genuine SERS; uremic toxins monitoring in chronic kidney disease, dialysis/clinical"
+    },
+    {
+        "id":  "10.1364/ol.564493",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "R6G/MG/CV optical fiber SERS probe"
+    },
+    {
+        "id":  "10.1016/j.aca.2025.343920",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "pharmaceutical pollutants in aquaculture"
+    },
+    {
+        "id":  "10.1021/acsami.6c19050",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "shape-memory photonic-plasmonic crystals; no disease"
+    },
+    {
+        "id":  "10.1021/acsomega.6c03931",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "E. coli O157:H7 in fruit juice"
+    },
+    {
+        "id":  "IND609247452",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Hg2+ in milk"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2026.149193",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Salmonella on food surfaces"
+    },
+    {
+        "id":  "10.1016/j.talanta.2023.125163",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "freshwater acute toxicity assay"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2026.149703",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "H2S/allicin in garlic; food quality"
+    },
+    {
+        "id":  "10.1016/j.foodres.2026.119318",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "CHA food safety review"
+    },
+    {
+        "id":  "10.1016/j.talanta.2023.125208",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "sulfamethazine in milk"
+    },
+    {
+        "id":  "10.1007/s00604-025-07328-1",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "tetracycline detection; food/environment"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2024.139955",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "S. aureus in food matrices"
+    },
+    {
+        "id":  "10.1016/j.jpha.2024.02.013",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "LSPR/SERS modern analysis review; no disease"
+    },
+    {
+        "id":  "10.3390/bios16080435",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Shigella food safety review"
+    },
+    {
+        "id":  "10.3390/nano15211627",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "ZnO optical biosensors review; no disease focus"
+    },
+    {
+        "id":  "10.1016/j.talanta.2024.127269",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "pesticide translocation in plants"
+    },
+    {
+        "id":  "10.1038/s41378-024-00834-x",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "foodborne pathogens in raw poultry"
+    },
+    {
+        "id":  "10.1021/acsanm.3c04696",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "histamine/parvalbumin in fish; food-allergy/poisoning testing"
+    },
+    {
+        "id":  "10.1016/j.jhazmat.2024.133868",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "thiram pesticide"
+    },
+    {
+        "id":  "10.1021/acs.est.5c05580",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "free chlorine in water"
+    },
+    {
+        "id":  "10.1016/j.talanta.2025.127604",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "androgenic steroids in water/food"
+    },
+    {
+        "id":  "10.1021/acs.analchem.5c04008",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "heavy metals/PFAS whole-cell biosensor; environment"
+    },
+    {
+        "id":  "IND609373094",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "E. coli/S. aureus in drinking water"
+    },
+    {
+        "id":  "10.1007/s12033-023-00926-5",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "bacteriophage pathogen detection review; water/food/environment"
+    },
+    {
+        "id":  "10.1016/j.talanta.2024.125899",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "polypeptide SERS; no disease"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.130818",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Salmonella in foods"
+    },
+    {
+        "id":  "10.1021/acssensors.4c03151",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Bacillus spores detection; no human disease"
+    },
+    {
+        "id":  "10.1016/j.scitotenv.2024.174252",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "sustainable agriculture SERS review"
+    },
+    {
+        "id":  "IND609306373",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Salmonella detection; food"
+    },
+    {
+        "id":  "10.1039/d6cc03685f",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "vertical flow immunoassays; no SERS/disease focus"
+    },
+    {
+        "id":  "10.1039/d4ay01555j",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "foodborne E. coli detection"
+    },
+    {
+        "id":  "10.1021/acs.analchem.3c05743",
+        "source":  "food",
+        "eligible":  true,
+        "reason":  "genuine SERS; miRNA-21 quantification in cancer cells (MCF-7)"
+    },
+    {
+        "id":  "10.1016/j.saa.2026.128310",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "contaminants on food surfaces"
+    },
+    {
+        "id":  "10.3390/foods14203551",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "cereal food quality control review"
+    },
+    {
+        "id":  "10.1039/d5fo05648a",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "triple-negative breast cancer nutrition study; no SERS in title/abstract"
+    },
+    {
+        "id":  "10.1021/jacs.5c16529",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "gelsemium phytotoxin in food"
+    },
+    {
+        "id":  "10.1021/acs.jafc.4c06311",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "E. coli O157:H7 in food"
+    },
+    {
+        "id":  "10.3390/bios13010093",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "chitosan hydrogel bioelectronic review; no SERS/disease focus"
+    },
+    {
+        "id":  "IND609442534",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "GNS-SERS food safety review"
+    },
+    {
+        "id":  "10.1039/d4an00617h",
+        "source":  "food",
+        "eligible":  true,
+        "reason":  "genuine SERS; glioblastoma tumour model in live chick embryo (animal model)"
+    },
+    {
+        "id":  "10.1021/acs.analchem.5c04593",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Raman spectral analysis algorithm; no disease"
+    },
+    {
+        "id":  "10.21203/rs.3.rs-2975971/v1",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "foodborne pathogens in beef"
+    },
+    {
+        "id":  "10.1021/acs.analchem.6c00460",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "H2S sensing/mitochondrial imaging; no disease"
+    },
+    {
+        "id":  "IND609279484",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "self-powered E-SERS sensor; no disease"
+    },
+    {
+        "id":  "10.1021/acs.nanolett.4c03703",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "wastewater-based bacterial epidemiology; water surveillance"
+    },
+    {
+        "id":  "10.1021/acs.chemrestox.3c00368",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "ammonia toxicity in human fibroblasts; no clinical disease context"
+    },
+    {
+        "id":  "10.1021/acs.analchem.4c05728",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "pesticide/nanoplastic paper sensor"
+    },
+    {
+        "id":  "10.3390/bios15060363",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "hydrogel SERS food safety review"
+    },
+    {
+        "id":  "10.1021/acs.analchem.3c02529",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "S. aureus detection (foodborne)"
+    },
+    {
+        "id":  "10.1021/acs.analchem.6c01229",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Listeria detection; food"
+    },
+    {
+        "id":  "10.1073/pnas.2604717123",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "aerosol interfacial chemistry"
+    },
+    {
+        "id":  "10.3390/foods15203681",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Salmonella detection in food"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.142800",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "E. coli in food"
+    },
+    {
+        "id":  "10.1016/j.saa.2024.125514",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "paraquat herbicide"
+    },
+    {
+        "id":  "10.1016/bs.afnr.2023.03.007",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Raman food safety review"
+    },
+    {
+        "id":  "10.1002/smsc.202400478",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "Ag dendrite synthesis; no disease/SERS application shown"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.129901",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "smartphone bacterial detection review"
+    },
+    {
+        "id":  "10.1016/j.jhazmat.2025.137283",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "bacterial lipopolysaccharide detection"
+    },
+    {
+        "id":  "10.1016/j.saa.2024.124595",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "antibiotics in milk"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2024.139051",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "MOF food contaminant review"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2024.139019",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "metal oxide nanozyme food biosensors review"
+    },
+    {
+        "id":  "10.1039/d2an01762h",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "monosaccharide identification; no disease"
+    },
+    {
+        "id":  "10.1016/j.foodchem.2025.147778",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "melamine in milk"
+    },
+    {
+        "id":  "10.1016/j.talanta.2026.130197",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "nanoplastics analysis review"
+    },
+    {
+        "id":  "IND609286496",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "food/agriculture optical sensor review"
+    },
+    {
+        "id":  "10.1016/j.envpol.2023.121441",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "triclosan pollutant"
+    },
+    {
+        "id":  "10.1073/pnas.2210061120",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "heavy metals in water"
+    },
+    {
+        "id":  "10.1016/j.heliyon.2023.e19926",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "thiram in apple juice"
+    },
+    {
+        "id":  "10.1016/j.talanta.2023.125281",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "bacterial SERS in complex samples review; food/env/medical, no disease focus"
+    },
+    {
+        "id":  "10.1016/j.jhazmat.2026.143396",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "A. baumannii environmental/veterinary surveillance"
+    },
+    {
+        "id":  "10.1016/j.aca.2024.342616",
+        "source":  "food",
+        "eligible":  false,
+        "reason":  "bacterial spores in meat products"
+    }
+]

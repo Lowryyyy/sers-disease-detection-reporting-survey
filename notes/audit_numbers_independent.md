@@ -1,0 +1,601 @@
+# Independent numerical-consistency audit
+
+**Manuscript:** *Surface-enhanced Raman scattering biosensors for disease detection: assay formats, validation gaps and a minimum reporting framework*  
+**Auditor:** independent numerical-consistency auditor (`numbers-auditor`)  
+**Date:** 22 December 2026  
+**Scope:** abstract, main text, Tables 1–6, figure legends, and the figures actually plotted; cross-checked against the cover letter, response to previous reviews, Supplementary Material, README and rebuild summary.  
+**Output restriction:** this file is the only file written. No manuscript, data, code, figure or table file was modified.
+
+---
+
+## 0. What was recomputed and how
+
+All checks were run independently from the deposited files in `data\` using Python 3.12 (`C:\Users\86144\llm\python312\python.exe`) and pandas 3.0.3 / numpy 2.5.5:
+
+- `corpus.csv` (n = 2,381) was re-derived from `raw_epmc_records.jsonl` (6,752 lines) using the deduplication and screening rules in `02_screen_annotate.py` and `codebook.py`. **Flow reproduced exactly:** 6,752 retrieved → 162 duplicates → 6,590 unique → 69/5/3,675/460 exclusions → 2,381 included.
+- The codebook was re-applied to all raw records; **all 2,381 included records reproduced the deposited label set** (all coded columns matched; the only apparent difference was `n/a` being read as `NaN` by pandas, not a data difference).
+- Tables 1–4 and Supplementary Tables S1–S2 and S4–S5 were regenerated cell-by-cell from `corpus.csv`.
+- Full-text substudy: pool of 515, 140-record sample (seed 20261220), 139 retrieved, all paired counts, deltas and exact McNemar p-values were recomputed from `fulltext_sample.csv` and `fulltext_substudy.csv`.
+- Double-coding: 120 records, coder A/B distributions, Cohen's κ (exact, 6 dp), rule–coder κ and calibration were recomputed from `coding_A.json`, `coding_B.json`, `double_coding_rule_labels.csv`.
+- Figures 1–7: plotting code (`06_figures.py`) and extracted text labels from `figures\\*.pdf` were checked against the data. No pixel-level rendering check was performed; label/value checks are from the PDF text layer and the plotting code.
+- Word counts: abstract and body were counted with the project's own convention (`09_assemble_manuscript.py`); references, figure legends and tables excluded from the body; `[[FIG:...]]`/`[[TBL:...]]` markers removed.
+- Rounding: percentages were compared at 1 decimal place (standard half-up); κ at 2–3 dp; exact McNemar p-values from discordant pairs; word counts exact.
+
+**Environment caveat:** results reflect the files as they exist in the project root and the Python/pandas versions above.
+
+**Concurrent-edit caveat:** during the audit, the root `manuscript_final.md` and `Manuscript_SERS_reporting_survey.docx` were updated with DOI links in the reference list. A diff against the repository copy confirms that only the reference list changed; the numeric main text, tables, captions and figure legends audited here were unchanged. The report reflects those numeric sections as of 22 December 2026.
+
+---
+
+## 1. Overall verdict
+
+**Verdict: the quantitative core is largely reproducible, but the manuscript is not yet submission-ready.** The flow, corpus composition, disease/format/element counts, abstract-level reporting rates, evidence cascade and full-text comparison all reconcile with the raw data to rounding. However, there are **three presentation-critical defects in Table 5**, one **denominator/ranking error in the specimen paragraph**, one **κ rounding error**, and several **figure/table inconsistences and denominator ambiguities** that a strict reviewer or production editor will catch.
+
+The most important problems are:
+
+1. **Table 5 is corrupted in Markdown and absent from the DOCX** (DOCX Table 5 has only the header row; all 11 data rows are missing). In Markdown, the "Reporting item" column contains `<bound method IndexOpsMixin.item ...>` dump text.
+2. **Table 5 reports "0" for seven exact McNemar p-values** whose exact values are between 7.4 × 10⁻¹⁴ and 1.7 × 10⁻²¹; "0" is not a valid exact p-value.
+3. **The specimen paragraph mixes all-corpus counts with primary-study percentages** (939/46.5% etc.) and mis-ranks the fifth class (exosomes 82; other biofluid 127 is more frequent).
+4. **LOD rule–coder κ is reported as 0.95 in §5.5 but is 0.9448 → 0.94** (and Table S3 correctly shows 0.94).
+5. **Figure 4 and §3.2 describe/plot 11 reporting items, while Table 3, Figure 1 and the codebook use 12**; Figure 4 also omits the 43-study "Both" column that Table 3 includes.
+6. **Figure 3d uses all 2,381 records (including 363 reviews) for format-by-disease percentages**, whereas §4.2 frames the format analysis as primary studies (2,018); row percentages and one ordering (neuro vs oncology) change on the primary-only matrix.
+7. **The documented seed 20261221 does not reproduce the 120-study double-coding sample from the deposited corpus** (only 8/120 overlap); the double-coding κ values therefore cannot be regenerated by running `05_double_coding_prep.py` on the deposited corpus as claimed.
+8. **Venue categories silently assign 116 primary records with no journal metadata (70 preprints + 46 journal articles) to "materials/nano/multidisciplinary"**, and the six-venue counts use all 2,381 records while the same paragraph switches to primary-only 93 (4.6%) for clinical/medical journals.
+9. **The cover letter's "more than 600 disease-detection studies per year" is not supported for 2023 (530) or 2024 (569)**; only 2025 (649) and partial 2026 (633) exceed 600; the four-year mean is 595.
+10. **A cross-reference to "Section 4.6; Table 5" for the double-coding analysis is wrong** (Section 4.6 is venue/temporal; Table 5 is the full-text comparison).
+
+### Summary table (claim groups)
+
+Counting convention: one "claim group" is one tightly coupled quantitative assertion (e.g. "Table 3 all cells" is one group; "flow counts" is one group; all individual numbers in a group are listed in §6). The register contains **101 groups covering well over 300 individual numeric values**.
+
+| Domain | Claim groups checked | Consistent | Mismatch (hard) | Note (minor / ambiguous / clarification) |
+|---|---:|---:|---:|---:|
+| Manuscript: abstract | 7 | 6 | 0 | 1 |
+| Manuscript: methods & flow | 11 | 8 | 1 | 2 |
+| Manuscript: results §4.1–§4.6 | 30 | 21 | 4 | 5 |
+| Manuscript: discussion & conclusions | 13 | 9 | 2 | 2 |
+| Manuscript: Tables 1–6 | 13 | 8 | 3 | 2 |
+| Manuscript: Figures 1–7 | 12 | 9 | 2 | 1 |
+| **Manuscript subtotal** | **86** | **61** | **12** | **13** |
+| Cover letter | 5 | 4 | 1 | 0 |
+| Supplementary Material | 5 | 3 | 0 | 2 |
+| Response to reviewers / README / rebuild summary | 5 | 2 | 2 | 1 |
+| **Supporting-document subtotal** | **15** | **9** | **3** | **3** |
+| **TOTAL** | **101** | **70** | **15** | **16** |
+
+Status key: **✅** consistent (within stated rounding); **❌** hard mismatch; **⚠️** minor, ambiguous, definitional or "note" (not counted as a hard numerical contradiction). Details are in §4–§5; the full inventory is §6.
+
+---
+
+## 2. What is solid (verified without material exception)
+
+These are the results that a reviewer is most likely to try to reproduce. They were recomputed independently and match:
+
+- **Flow:** 6,753 hitCount (fetch.log), 6,752 retrieved (6,752 JSONL lines), 162 duplicates removed, 6,590 unique, 69 no abstract, 5 no SERS term, 3,675 no disease system, 460 food/water/environment only, 2,381 included; 6,590 = 2,381 + 4,209 and 6,590 = 2,381 + 69 + 5 + 3,675 + 460.
+- **Composition:** 2,018 primary, 363 reviews, 1,589 diagnostic-intent primary, 429 other primary; 1,159/2,018 (57.4%) primary studies with a human clinical specimen; 593/321/43/1,061 recognition format; 88/119/1,811 integration; 718 element base; 132/97/33/14/11 elements; 469 none; 81 enzyme; 11 aptamer+antibody.
+- **Disease counts:** 1,004 / 685 / 199 / 144 / 139 / 78 / 61 / 43 / 28, sum 2,381; individual shares 42.2 / 28.8 / 8.4 / 6.0 / 5.8 / 3.3 / 2.6 / 1.8 / 1.2.
+- **Abstract-level reporting:** 27.9% metric (563), 34.5% LOD (696), 4.8% any validation (96), 1.6% external (33), 19.2% reference standard (387), 4.4% internal standard (89), 18.3% RSD (369), 0.8% CI (16), 1.3% blinding (27), 5.4% preprocessing (108), 8.2% sample size (166); all format-specific percentages in Table 3 match.
+- **Cascade:** 2,018 → 1,159 (57.4%) → 417 (20.7%; 36.0% of prior) → 106 (5.3%; 25.4%) → 17 (0.8%; 16.0%); the final 17 is exactly the strict intersection of clinical specimen, metric, reference standard and any validation; 17/2,381 = 0.7%.
+- **Full-text comparison:** 515 eligible (515/2,018 = 25.5%), 140 sampled (seed 20261220 reproduced 140/140), 139 retrieved (99.3%); all 11 paired abstract/full-text percentages, deltas and discordant pairs match; all exact McNemar p-values are ≤ 0.001953, so the text's "p ≤ 0.002" is true; the seven additional full-text items (74.8, 74.8, 68.3, 54.7, 42.4, 35.3, 24.5%) match.
+- **Venue rates (as coded):** 93/1,038/887 = 4.6/51.4/44.0%; clinical/medical 46.2% metric, 11.8% validation, 7.5% external, 32.3% reference standard, 23.7% LOD; analytical 42.4/31.7/4.7/1.3; materials 21.5/4.1/1.4/16.8/26.4. All reproduce (subject to the denominator caveat in §4 F-08).
+- **Inter-coder agreement:** k_AB = 0.886 (format), 0.898 (element), 0.944 (intent), 0.919 (validation), 1.000 (LOD); range 0.89–1.00 across five fields; rule–coder κ: format 0.41–0.45, intent 0.57–0.60, validation 0.70–0.79, element 0.21–0.26 (applicable subset). All match (except the LOD rounding in §4 F-04).
+- **Word/reference counts:** abstract 236 words; body 8,358 words (project convention); 7 figures; 6 tables; 94 references, cited in first-appearance order 1–94.
+
+---
+
+## 3. Critical findings (detail)
+
+### F-01 — Table 5 is malformed in Markdown and missing in the DOCX (critical)
+
+**Locations:** `manuscript\manuscript_final.md` lines 415–524; `manuscript\parts\08_tables.md` lines 75–184; `manuscript\Manuscript_SERS_reporting_survey.docx`, table 5 (1-based), 1 row × 6 columns.  
+**Current:** The first column of each Table 5 data row is a pandas Series dump beginning `<bound method IndexOpsMixin.item of item ... metric_reported ...>`; in the DOCX the entire table body is absent (only the header row `Reporting item | Abstract (%) | Full text (%) | Difference ... | McNemar p` exists).  
+**Cause:** `code\08_make_tables.py` line 125 uses `r.item` (the Series method) instead of `r["item"]`; the resulting multi-line cell breaks the table parser in `code\10_build_docx.py` (table regex at lines ~132–136 requires a single-line `|...|` row).  
+**Recomputed:** All 11 data rows and values exist correctly in `data\fulltext_comparison.csv`; only the rendering is broken.  
+**Fix:** in `08_make_tables.py` change `names.get(r.item, r.item)` to `names.get(r["item"], r["item"])`; rerun `08_make_tables.py`, `09_assemble_manuscript.py`, `10_build_docx.py`. Verify Markdown has 12 table rows (header + 11) and DOCX Table 5 has 12 rows / 6 columns with no `<bound method`. All three DOCX copies (root, repository, delivery package) currently have the header-only Table 5.
+
+### F-02 — Seven exact McNemar p-values are displayed as "0" (major)
+
+**Location:** Table 5, rows metric, LOD, any validation, reference standard, RSD, preprocessing, sample size; `data\fulltext_summary.json` stores `0.0`; `code\04_fulltext.py` line 162 rounds to 6 decimals.  
+**Current:** Table 5 shows `0` for those seven rows.  
+**Recomputed exact two-sided McNemar p-values** (from the discordant pairs, using the exact binomial test):
+
+| Item | Discordant pairs (abstract-only / full-text-only) | Exact p |
+|---|---:|---:|
+| Discrimination metric | 4 / 60 | 7.36 × 10⁻¹⁴ |
+| Limit of detection | 1 / 40 | 3.82 × 10⁻¹¹ |
+| Any validation design | 0 / 32 | 4.66 × 10⁻¹⁰ |
+| Reference standard | 0 / 77 | 1.32 × 10⁻²³ |
+| RSD / reproducibility | 0 / 73 | 2.12 × 10⁻²² |
+| Preprocessing | 1 / 82 | 1.74 × 10⁻²³ |
+| Sample size | 0 / 70 | 1.69 × 10⁻²¹ |
+
+The other four rows are also correct: external 3.05 × 10⁻⁵, internal standard 1.953 × 10⁻³, CI 2.44 × 10⁻⁴, blinding 1.953 × 10⁻³. The text's "all exact McNemar p ≤ 0.002" is true (maximum 0.001953).  
+**Fix:** store full-precision exact p in `fulltext_comparison.csv`/`fulltext_summary.json`; display `<0.001` (or scientific notation) rather than `0`; keep the text statement.
+
+### F-03 — Specimen counts and percentages use different denominators; fifth-ranked class is wrong (major)
+
+**Location:** §4.1, `manuscript\manuscript_final.md` line 102; Figure 2c legend line 329; Table S2.  
+**Current:** "The most frequent coded specimen classes were 'not stated' (939; 46.5%), blood/serum/plasma (610; 30.2%), tissue (313; 15.5%), saliva (152; 7.5%) and exosomes/extracellular vesicles (82; 4.1%) (Figure 2c)".  
+**Recomputed:** The counts 939 / 610 / 313 / 152 / 82 are **all-2,381** counts (they match `specimen_primary` and Figure 2c / Table S2, whose caption says "all 2,381 included studies"). The percentages 46.5 / 30.2 / 15.5 / 7.5 / 4.1 are **primary-only** percentages (count/2,018). On the all-corpus denominator the same counts are 39.4 / 25.6 / 13.1 / 6.4 / 3.4%. Moreover "other biofluid" (127 all-corpus; 108 primary) is more frequent than exosomes (82 all-corpus; 58 primary), so the fifth class is mis-ranked under either denominator.  
+**Correct values:**
+
+| Specimen class | All 2,381: n (%) | Primary 2,018: n (%) |
+|---|---:|---:|
+| Not stated | 939 (39.4) | 774 (38.3) |
+| Blood / serum / plasma | 610 (25.6) | 579 (28.7) |
+| Tissue | 313 (13.1) | 232 (11.5) |
+| Saliva | 152 (6.4) | 117 (5.8) |
+| Other biofluid | 127 (5.3) | 108 (5.4) |
+| Exosomes / EVs | 82 (3.4) | 58 (2.9) |
+| Cells (cell lines) | 81 (3.4) | 79 (3.9) |
+| Urine | 71 (3.0) | 65 (3.2) |
+| Microbial culture | 6 (0.3) | 6 (0.3) |
+
+**Fix:** choose one denominator. If the sentence is about the all-corpus profile shown in Figure 2c (recommended, to keep the counts 939/610/313/152), use 39.4/25.6/13.1/6.4/5.3/3.4% and list "other biofluid (127; 5.3%)" before exosomes. If it is about primary studies, use the primary counts/percentages and include other biofluid (108; 5.4%), cells (79; 3.9%) and urine (65; 3.2%) before exosomes (58; 2.9%); the 939/610/313 counts would then be wrong.
+
+### F-04 — LOD rule–coder κ is 0.94, not 0.95 (major/minor single value)
+
+**Location:** §5.5, `manuscript\manuscript_final.md` line 204: "high for LOD (κ = 0.95)".  
+**Recomputed:** exact rule-vs-coder κ for LOD = 0.944751 for both coders; to 2 dp this is **0.94**. Table S3 and `coding_agreement.csv` correctly show 0.94 (stored 0.945 → double-rounded to 0.95 in the text).  
+**Fix:** change "κ = 0.95" to "κ = 0.94"; or, if 3 decimals are intended, state "κ = 0.945" consistently and update Table S3 to 0.945. The clean fix is 0.94.
+
+### F-05 — Figure 4 / §3.2 / Table 3 disagree on the reporting-item set; Figure 4 omits the "Both" column (major)
+
+**Locations:** §3.2 item 6 (line 74); §4.3 (lines 120–128); Table 3 (lines 379–396); Figure 4 legend (line 333); `code\06_figures.py` lines 600–612; `data\table3_reporting_by_format.csv`.  
+**Current:** Figure 1 and the codebook say "twelve reporting items"; Table 3 has 12 rows, including **Internal validation described (74; 3.7%)**. But §3.2 item 6 enumerates only **11** items (it omits internal validation), and the Figure 4 heatmap/legend has **11 rows** (it omits internal validation). Figure 4 also has only **3 format columns + All primary**; it omits the **Both (n = 43)** column that Table 3 includes and that §4.3 discusses ("mixed and undetermined groups fell in between").  
+**Recomputed:** `validation_internal` = 74 (3.7%); by format: labelled 8 (1.3%), label-free 19 (5.9%), mixed 0 (0.0%), undetermined 47 (4.4%). The "Both" column values exist in `table3_reporting_by_format.csv` (metric 32.6, LOD 32.6, any validation 0.0, external 0.0, internal 0.0, reference standard 18.6, internal standard 0.0, RSD 23.3, CI 0.0, blinding 0.0, preprocessing 2.3, sample size 2.3).  
+**Fix:** either (a) add `validation_internal` as the 12th item to §3.2 and Figure 4 and add the `Both (n = 43)` column (making Figure 4 12 × 5, matching Table 3), or (b) keep Figure 4 at 11 rows/4 columns but explicitly state that internal validation and the 43-study Both group are reported only in Table 3. Either way, §3.2 must list all 12 flags if the paper retains "twelve reporting items". Also clarify why the full-text substudy uses 11 detectors (the 12th, internal validation, was not carried to full text).
+
+### F-06 — Figure 3d uses all 2,381 records, not primary studies (major denominator inconsistency)
+
+**Locations:** §4.2 line 114; Figure 3 legend line 331; `code\06_figures.py` lines 566–570; `data\matrix_disease_format.csv`; `code\03_analysis.py` line 210.  
+**Current:** `matrix_disease_format.csv` is `pd.crosstab(df.disease_system, df.recognition_format)` on **all 2,381 records**, including 363 reviews; row totals equal all-study disease counts (e.g. Oncology 1,004). Figure 3d row percentages are therefore 32/16/3/49 for oncology, 41/8/4/47 for cardiovascular, 34/15/1/49 for neuro, and 11/7/0/82 for ophthalmic. The text in §4.2 frames the format analysis as "Among the 2,018 primary studies" and says "labelled assays are proportionally more common in cardiovascular and neuro/psychiatric studies".  
+**Recomputed primary-only row percentages (n = 2,018):**
+
+| Disease system | Labelled | Label-free | Mixed | Not stated | n |
+|---|---:|---:|---:|---:|---:|
+| Cardiovascular | 43.5 | 8.7 | 2.9 | 44.9 | 69 |
+| Hepatic/renal | 16.2 | 19.7 | 1.7 | 62.4 | 117 |
+| Infectious | 27.4 | 17.7 | 2.4 | 52.5 | 581 |
+| Inflammatory/autoimmune | 28.8 | 16.9 | 0.0 | 54.2 | 59 |
+| Metabolic/endocrine | 19.7 | 12.2 | 2.7 | 65.4 | 188 |
+| Neuro/psychiatric | 34.1 | 17.1 | 1.6 | 47.2 | 123 |
+| Oncology | 34.6 | 15.8 | 2.2 | 47.5 | 819 |
+| Ophthalmic | 0.0 | 9.1 | 0.0 | 90.9 | 22 |
+| Oral/dermal/wound | 15.0 | 10.0 | 0.0 | 75.0 | 40 |
+
+Under the primary-only matrix, oncology (34.6%) slightly exceeds neuro/psychiatric (34.1%) for labelled format; cardiovascular remains highest (43.5%). The label-free claim (hepatic/renal 19.7%, infectious 17.7%) holds. The all-record figure is not wrong arithmetically, but it mixes reviews into a format-use analysis and does not state that in the legend.  
+**Fix:** recompute the matrix on the 2,018 primary studies for Figure 3d and the §4.2 sentence, or explicitly label the panel "all 2,381 records (reviews included)" and justify coding reviews' formats. If switching to primary, adjust the text to include oncology alongside cardiovascular/neuro.
+
+### F-07 — Documented seed does not reproduce the 120-study double-coding sample (major reproducibility)
+
+**Locations:** §3.3 line 82; `code\05_double_coding_prep.py` lines 83–86; `data\double_coding_sample.json`; §3.2 "running the deposited code on the deposited data regenerates every number".  
+**Current:** The sample is described as a random sample of 120 studies with random seed 20261221.  
+**Recomputed:** On the deposited `corpus.csv` (2,381 rows, current order), `df.sample(n=120, random_state=20261221)` yields a different set: only **8 of 120** IDs overlap the saved sample. All 120 saved IDs are in the corpus, and the saved rule labels match the corpus labels, so the saved sample is a valid subset; it simply was not drawn from the current corpus order/version. By contrast, the full-text sample with seed 20261220 **reproduces exactly (140/140)** on the same environment, so a generic pandas-version explanation is unlikely.  
+**Impact:** Re-running `05_double_coding_prep.py` would overwrite the sample and change the κ statistics; the claim that the deposited code regenerates every number is false for the double-coding analysis. The exact κ values are also sensitive to which 120 records are sampled.  
+**Fix:** either (a) regenerate the sample with the documented seed on the deposited corpus, re-run the two coders and recompute all κ/agreement values and Supplementary Table S3, or (b) record the exact corpus snapshot/order (e.g. SHA-256 and row order) used for sampling, pin the pandas version, and state that the sample is reproducible only from that snapshot. Do not claim "every number" is regenerated from the deposited corpus unless (a) is done. The full-text sample already satisfies the reproducibility claim.
+
+### F-08 — Venue category and top-six venue counts: missing journals and preprints (major denominator/source-data issue)
+
+**Locations:** §4.1 line 104; §4.6 lines 156–158; Table S1; `code\03_analysis.py` lines 39–51 and 194; `data\journal_meta.csv`; `corpus.csv` `journal`/`pub_types`.  
+**Current:** The top-six venue counts (190, 170, 143, 121, 108, 82) and the "clinical/medical 93 (4.6%)" contrast appear in the same paragraph. The six counts are **all-2,381** counts; the 93 is **primary-only**. On primary studies the same six journals have 187, 165, 139, 105, 102, 80 (ACS Sensors moves ahead of Talanta). More importantly, **122 records (5.1%) have no journal metadata**; 116 are primary (5.7%), of which **70 are preprints** and 46 are journal articles with missing metadata. All 116 are silently assigned to "Materials/nano/multidisciplinary" by `venue_group(NaN)`, which is the fallback branch. Thus "materials/nano/multidisciplinary (887; 44.0%)" includes 116 unclassified records (13.1% of that group). Excluding them: 1,038 analytical (51.4%), 771 materials (38.2%), 93 clinical (4.6%), 116 unclassified (5.7%); rates change modestly (materials metric 21.0 vs 21.5, validation 4.2 vs 4.1, reference standard 16.3 vs 16.8, LOD 26.6 vs 26.4). The corpus also contains **72 preprints** (70 primary, 2 reviews; 3.0% of the corpus), which are not mentioned in the manuscript despite "published mainly in ... journals".  
+**Fix:** report an "unclassified / no journal metadata" group (116 primary; 5.7%), state the 72 preprints (70 primary) and either exclude them from venue analyses or justify inclusion; recompute Table S1 and the venue paragraph. Specify that the top-six counts are across all 2,381 records, or switch to primary counts (187/165/139/105/102/80). If preprints are excluded, recompute all primary denominators as well.
+
+### F-09 — External validation is not a subset of "any validation design" for one record (moderate)
+
+**Locations:** §3.2 item 6 (line 74) defines "any validation design" as including external validation; Table 3 (external 33; any 96); `code\codebook.py` lines 187–200; record `PPR1088130`.  
+**Current:** External validation = 33; any validation = 96.  
+**Recomputed:** 32 of 33 external records are also `validation_any=True`; **1 record (`PPR1088130`, "ADAMTS3 as a promising novel biomarker for the diagnosis of hepatocellular carcinoma") is `validation_external=True` but `validation_any=False`**. It matches "four independent cohorts" via the external pattern (which lacks a trailing `\b`), while the any pattern requires a word boundary and fails on "cohorts". Under the stated definition, any validation should be at least 33 and include all external records; the union of internal (74) ∪ external (33) ∪ other any-but-neither (8) = 97. The 4.8% and 1.6% headline percentages do not change at 1 dp (96/2,018 = 4.8; 97/2,018 = 4.8; 33/2,018 = 1.6; 32/2,018 = 1.6), and the 17-study cascade is unaffected (this record lacks a reference standard).  
+**Fix:** add a trailing `\b` to `VALID_EXTERNAL_PAT` (and decide whether "independent cohorts" should count); recompute external (likely 32) and any (likely 96 if the false positive is removed, or 97 if it is retained as external); update Table 3 count/percentage and any related text. If external is retained as 33, ensure it is a subset of any (any ≥ 33, and any = 97 under the current flags).
+
+### F-10 — Cover letter: "more than 600 disease-detection studies per year" (moderate)
+
+**Location:** `response\cover_letter_analytical_methods.md` line 7 (and DOCX).  
+**Current:** "the field publishes more than 600 disease-detection studies per year."  
+**Recomputed:** annual totals are 530 (2023), 569 (2024), 649 (2025), 633 (2026, to 30 Nov); four-year mean 595.25. Only 2025 and partial 2026 exceed 600.  
+**Fix:** "about 600 disease-detection studies per year (530–649 per year in 2023–2026)" or "more than 600 per year in 2025 and 2026".
+
+### F-11 — "Intent differed most after format" contradicts the reported κ values (minor/moderate)
+
+**Location:** §5.5 line 204: "intent was the field on which rule-based and coder labels differed most after format."  
+**Recomputed:** rule–coder κ: format 0.41–0.45; recognition element 0.21–0.26 (applicable subset); intent 0.57–0.60; validation 0.70–0.79; LOD 0.94. Recognition element has much lower agreement than intent. After format, **element** is the field with the largest disagreement, not intent.  
+**Fix:** "intent was the field with the largest disagreement among the three format-independent fields (κ = 0.57–0.60), after format and recognition element"; or simply drop "after format" and say intent was the least reproducible of the non-element fields.
+
+### F-12 — Wrong cross-reference: "(Section 4.6; Table 5)" for double coding (minor)
+
+**Locations:** §4.2 line 108; Figure 1 legend line 327.  
+**Current:** The double-coding calibration is cited as "(Section 4.6; Table 5)"; coding robustness is cited in the Figure 1 legend as "(Section 4.6)". Section 4.6 is "Venue patterns and temporal trends"; Table 5 is the abstract-versus-full-text comparison. Double coding is in §3.3, with results in §4.2 and Supplementary Tables S3–S4.  
+**Fix:** change both to "Section 3.3; Supplementary Tables S3–S4" (or "Section 4.2; Supplementary Tables S3–S4" for the §4.2 sentence). If the authors intended a main-text double-coding table, one does not exist; add it or correct the reference.
+
+### F-13 — Response: Section 2 word count overstates by ~50% (minor, supporting document)
+
+**Location:** `response\response_to_previous_reviews.md` line 58.  
+**Current:** "Section 2, approximately 2,600 words."  
+**Recomputed:** Section 2 is **1,734 words** of text (1,743 including the heading), not ~2,600. (Main text §§1–6 = 7,853 words excluding headings; whole body = 8,358 words under the project convention.)  
+**Fix:** change to "approximately 1,700 words" (or report the project's 8,358-word body separately).
+
+### F-14 — README/rebuild claim "audit ISSUES: none" is not supported (minor, supporting document)
+
+**Locations:** `response\response_to_previous_reviews.md` line 50; `rebuild_summary.md` line 54; `README_交付说明.md`; `code\11_audit.py`.  
+**Current:** "an audit script (`code/11_audit.py`) that verifies flow reconciliation, cascade monotonicity, figure/table order and citation order"; "重建审计 ISSUES: none".  
+**Recomputed:** `11_audit.py` checks figure/table markers and first-appearance order, reference order, abstract word count and presence of selected numbers; it does **not** verify flow or cascade arithmetic (despite the response citing it for both), nor table cells or the DOCX table body; it therefore passes while Table 5 is broken/missing. It also cannot detect the seed/sample reproducibility problem or the specimen denominator issue.  
+**Fix:** after correcting Table 5, extend the audit to assert table row counts/cell text and rerun; do not state "ISSUES: none" until then.
+
+### F-15 — Supporting-document claim "analysis is fully reproducible from deposited code" is overstated (minor)
+
+**Locations:** `response\cover_letter_analytical_methods.md` line 15; §3.2 line 76.  
+**Current:** "the analysis is fully reproducible from the deposited code"; "running the deposited code on the deposited data regenerates every number".  
+**Recomputed:** Flow, corpus labels, tables 1–4, full-text substudy and figures reproduce (except Table 5 rendering); the double-coding sample does not reproduce from the documented seed (F-07), and the full-text retrieval step requires network access.  
+**Fix:** qualify to "the corpus, flow, tables and full-text comparison reproduce from the deposited data/code; the double-coding sample is frozen at [snapshot/hash]" or regenerate the sample (F-07).
+
+---
+
+## 4. Hard-mismatch register
+
+All 15 hard mismatches (❌) with exact location, current value, recomputed value and suggested correction. IDs map to §6.
+
+| ID | Severity | Location | Current | Recomputed / evidence | Suggested correction |
+|---|---|---|---|---|---|
+| F-01 | Critical | Table 5 (MD lines 415–524; parts 75–184; DOCX table 5) | "Reporting item" cells contain `<bound method IndexOpsMixin.item ...>`; DOCX table has 1 row (header) | 11 data rows exist in `fulltext_comparison.csv`; DOCX 1×6 | Fix `08_make_tables.py` line 125 to `r["item"]`; rebuild 08/09/10; verify 12 rows in MD and DOCX |
+| F-02 | Major | Table 5 p column; `fulltext_summary.json`; `04_fulltext.py` line 162 | `0` for metric, LOD, any validation, reference standard, RSD, preprocessing, sample size | Exact p 7.36e-14, 3.82e-11, 4.66e-10, 1.32e-23, 2.12e-22, 1.74e-23, 1.69e-21 | Store full-precision p; display `<0.001` or scientific notation, never `0` |
+| F-03 | Major | §4.1 line 102; Fig 2c; Table S2 | 939/46.5%; 610/30.2%; 313/15.5%; 152/7.5%; 82/4.1% | Counts are all-2,381; percentages use /2,018. All-denominator: 39.4/25.6/13.1/6.4/3.4%; primary counts 774/579/232/117/58; other biofluid 127 (5.3%) > exosomes 82 (3.4%) | Pick one denominator; use 39.4/25.6/13.1/6.4/5.3/3.4 (all) and insert other biofluid; or switch to primary counts and include other biofluid |
+| F-04 | Major | §5.5 line 204 | LOD κ = 0.95 | Exact 0.94475 → 0.94; Table S3 = 0.94 | Change to 0.94 (or state 0.945 and update Table S3) |
+| F-05 | Major | §3.2 item 6; §4.3; Fig 4; Table 3 | 12 items in codebook/Table 3, 11 in §3.2/Fig 4; Fig 4 omits Both (n=43) and internal validation | Internal validation 74 (3.7%; 8/19/0/47); Both column values in `table3_reporting_by_format.csv` | Add internal validation to §3.2/Fig 4 and add Both column, or explicitly disclose omissions; state why full-text uses 11 |
+| F-06 | Major | Fig 3d; `matrix_disease_format.csv`; §4.2 line 114 | Row % from all 2,381 records (onc 32/16/3/49; cardio 41/8/4/47; neuro 34/15/1/49) | Primary-only (n=2,018): cardio 43.5/8.7/2.9/44.9; onc 34.6/15.8/2.2/47.5; neuro 34.1/17.1/1.6/47.2; hepatic 16.2/19.7/1.7/62.4; infectious 27.4/17.7/2.4/52.5 | Recompute on primary studies; update Fig 3d and text; or label panel as all records and justify reviews |
+| F-07 | Major | §3.3 line 82; `05_double_coding_prep.py`; sample | Seed 20261221 reproduces 120-study sample | 8/120 overlap with fresh `df.sample(n=120, random_state=20261221)`; full-text seed 20261220 = 140/140 | Regenerate sample/coding/κ, or freeze corpus snapshot/hash and pin pandas; retract "every number regenerates" |
+| F-08 | Major | §4.1 line 104; §4.6; Table S1; `03_analysis.py` | 887 (44.0%) materials; top-six all-record counts 190/170/143/121/108/82; 93 (4.6%) clinical primary | 116 primary records (5.7%) have no journal; 70 preprints + 46 journal articles; all assigned to materials; excl unknown: materials 771 (38.2%), unclassified 116 (5.7%); primary top six 187/165/139/105/102/80 | Report unclassified/preprints; recompute Table S1/venue text; specify top-six denominator |
+| F-09 | Moderate | §3.2 item 6; Table 3; `codebook.py` 187–200 | external 33; any 96 (external assumed subset) | 32/33 external are in any; `PPR1088130` external=True, any=False; union = 97 | Fix external regex trailing `\b`; recompute any/external; ensure subset; cascade unchanged |
+| F-10 | Moderate | Cover letter line 7 | "more than 600 ... per year" | 530 (2023), 569 (2024), 649 (2025), 633 (2026 partial); mean 595 | "about 600 per year (530–649)" or "more than 600 in 2025–2026" |
+| F-11 | Moderate | §5.5 line 204 | "intent ... differed most after format" | Element κ 0.21–0.26 < intent 0.57–0.60 | Rephrase: intent least reproducible among non-element fields |
+| F-12 | Minor | §4.2 line 108; Fig 1 legend line 327 | "(Section 4.6; Table 5)" for double coding; "(Section 4.6)" for coding robustness | §4.6 = venue/temporal; Table 5 = full text; double coding = §3.3, Tables S3–S4 | Correct cross-references |
+| F-13 | Minor | Response line 58 | Section 2 ~2,600 words | 1,734 words (1,743 incl heading) | "~1,700 words" |
+| F-14 | Minor | Response line 50; rebuild summary; README | "audit ISSUES: none" | `11_audit.py` does not inspect table cells; Table 5 broken/missing | Extend audit; rerun; remove claim until Table 5 fixed |
+| F-15 | Minor | Cover letter line 15; §3.2 line 76 | "fully reproducible"; "regenerates every number" | Seed/sample and full-text retrieval caveats; Table 5 | Qualify or regenerate |
+
+---
+
+## 5. Notes / minor / ambiguous register
+
+These are not hard contradictions, or they are definitional/rounding issues that should still be fixed or explicitly explained.
+
+| ID | Location | Issue | Evidence / recommended action |
+|---|---|---|---|
+| N-01 | Abstract line 4 | "full-text substudy of 140 open-access primary studies" | 140 sampled, **139 retrieved/analysed**; say "140 sampled (139 retrieved)" |
+| N-02 | §3.2 item 6 line 74 | Enumerates 11 abstract-level items, while codebook/Table 3/Fig 1 use 12 | Add internal validation to the list (see F-05) |
+| N-03 | §4.5 line 142; Table 5 note | "same eleven reporting-item detectors" | Consistent with Table 5, but not with the 12-item abstract set; explain the 12th |
+| N-04 | §4.1 line 102 | "Clinical-specimen use is highest in oncology (64.4%), metabolic (68.8%), neuro (69.4%), inflammatory (67.2%)" | These are all-record Table 1 shares; oral/dermal/wound (67.4%; n=43) is higher than oncology. If small systems are excluded, say so; otherwise include oral or say "particularly high". Primary-only values: 65.3/68.6/69.9/67.8/37.9 |
+| N-05 | §4.1 line 104 | "Oncology also attracts most reviews (18.4% ...)" | Oncology has most reviews by count (185), but ophthalmic has the highest review share (21.4%); inflammatory has lowest share (3.3%). Say "largest number of reviews (185; 18.4%)" and note ophthalmic share |
+| N-06 | §4.1 line 104; §4.6 | Six venue counts are all-record; 93 (4.6%) is primary | Specify denominator; primary counts 187/165/139/105/102/80; see F-08 |
+| N-07 | §4.2 line 108 | "2% to mixed" | Coder A 1.7%, coder B 0.8% → "1–2%" |
+| N-08 | §5.1 line 166 | "93 primary studies in three years" | 93 over 2023–2026 (~3.9 years); say "in the 2023–2026 window" |
+| N-09 | §5.5 line 204; §4.2 | "we report a coder-calibrated sensitivity estimate" | No explicit corpus-level estimate is reported; only sample coder shares (42–44% label-free) and the 58-record calibration. A derived estimate is 15.9% + (28/58)×52.6% ≈ 41.3% label-free (coder A: 43.1%); label it if intended |
+| N-10 | Table 1; Fig 2b | Disease shares sum to 100.1; "All studies" row says 100.0 | Add "percentages may not sum to 100 because of rounding"; or apply largest-remainder rounding |
+| N-11 | Table 2; Table 3; Fig 3 | "Both" (43) in tables/figures vs "mixed" in text | Use one label, e.g. "Both (mixed)", or define "Both = mixed" |
+| N-12 | Fig 3 legend line 331; Fig 3b | "469 (65%)", "81 (11%)"; 81 not plotted | Exact 65.3% and 11.3%; panel b shows none 469 and both 11, but no 81/enzyme bar. Either annotate/plot 81 or remove from legend; use one-decimal values |
+| N-13 | Table S3; `coding_agreement.csv` | LOD 0.94 in Table S3 vs 0.95 in text | Table S3 is correct (exact 0.94475); fix text (F-04) |
+| N-14 | Table S3; §3.3; §5.5 | "labelled/integrated subset (n=52)" | 52 is the union of rule/coder labelled or mixed; 10 of the 52 are rule-undetermined by format (8 not integrated, 2 integrated), so within 52 only 44 are rule-applicable; the full-sample rule-applicable set is 49. Relabel or recompute on n=49 (inter-coder κ 0.92; rule–coder 0.24–0.25) or n=44 within 52 (0.28–0.30) |
+| N-15 | Response line 58 | "18 primary studies in Section 2.3 alone" | Section 2.3 has 18 clinical-demonstration references; 17 are primary and 1 is a review ([71], Liu et al. 2024); 6 are pre-2024. Say "17 primary studies and one review" |
+| N-16 | §4.1 line 102 | "cells and cultured organisms account for a substantial fraction" | Primary specimen class: cells 81 (3.4%) + microbial 6 (0.3%) = 3.7% of all records; multi-label mentions 165 (6.9%). "Substantial" is overstated relative to Figure 2c |
+
+Additional clarification (not counted separately): Table 1's overall clinical 56.9% and ML 23.6% are **all-2,381** shares (primary-only: 57.4% and 21.6%), whereas the text's uptake series are primary-only. State this in the Table 1 note to prevent confusion.
+
+---
+
+## 6. Claim inventory and status
+
+### 6.1 Abstract
+
+| ID | Quantitative claim (as published) | Recomputed / evidence | Status |
+|---|---|---|---|
+| A-01 | 2,381 studies; January 2023–November 2026 | 2,381; first-publication dates 2023-01-01 to 2026-11-30 | ✅ |
+| A-02 | 120 studies double-coded; inter-coder κ = 0.89–1.00 | 120; exact k_AB 0.886–1.000 across five fields | ✅ |
+| A-03 | full-text substudy of 140 open-access primary studies | 140 sampled; 139 retrieved/analysed (99.3%); abstract omits 139 | ⚠️ |
+| A-04 | 2,018 primary; 27.9% metric; 34.5% LOD; 4.8% validation; 1.6% external | 563/696/96/33 of 2,018 | ✅ |
+| A-05 | 17 studies (0.8%) combined all four items | 17/2,018 = 0.84% | ✅ |
+| A-06 | labelled 54.8% vs 21.4%; label-free 18.4% vs 43.6% | 325/593; 127/593; 59/321; 140/321 | ✅ |
+| A-07 | twelve-item framework, A1–A6 and C1–C6 | 12 rows in Table 6 / Figure 7 | ✅ |
+
+### 6.2 Methods and flow
+
+| ID | Quantitative claim (as published) | Recomputed / evidence | Status |
+|---|---|---|---|
+| M-01 | 6,753 identified; 6,752 retrieved; 1 not retrievable | fetch.log hitCount 6,753; raw JSONL 6,752 lines | ✅ |
+| M-02 | 162 duplicates; 6,590 unique | 6,752 − 6,590 = 162 | ✅ |
+| M-03 | 69 no abstract; 5 no SERS; 3,675 no disease; 460 food/water/env; 2,381 included | excluded.csv 4,209; 6,590 − 4,209 = 2,381 | ✅ |
+| M-04 | 6,590 = 2,381 + 69 + 5 + 3,675 + 460; 6,590 = 2,381 + 4,209 | both exact | ✅ |
+| M-05 | 2,018 primary; 363 reviews; 1,589 diagnostic; 429 other | exact; 2,018 + 363 = 2,381; 1,589 + 429 = 2,018 | ✅ |
+| M-06 | six coding dimensions | disease, intent, specimen, format, integration/element, reporting | ✅ |
+| M-07 | twelve reporting items | 12 flags in codebook/Table 3; §3.2 lists 11; Fig 4 plots 11 | ⚠️ |
+| M-08 | 120-study sample, seed 20261221; coder B shuffled | seed does not reproduce saved sample (8/120); B order verified shuffled | ❌ |
+| M-09 | five coded fields | format, element, intent, validation, LOD | ✅ |
+| M-10 | 515 OA (25.5%); 140 sampled (seed 20261220); 139 retrieved (99.3%) | 515/2,018 = 25.52%; sample 140/140; 139/140 = 99.29% | ✅ |
+| M-11 | same eleven reporting-item detectors applied at full text | 11 pairs in `04_fulltext.py`; Table 5 11 rows | ⚠️ |
+
+### 6.3 Results §4.1–§4.6
+
+| ID | Quantitative claim (as published) | Recomputed / evidence | Status |
+|---|---|---|---|
+| R-01 | annual 530/569/649/633; 22.5% 2023→2025; ~690 annualised 2026 | sum 2,381; 119/530 = 22.45%; 633×12/11 = 690.5 | ✅ |
+| R-02 | disease n: 1,004; 685; 199; 144; 139; 78; 61; 43; 28 | exact; sum 2,381 | ✅ |
+| R-03 | disease shares: 42.2; 28.8; 8.4; 6.0; 5.8; 3.3; 2.6; 1.8; 1.2 | each count/2,381 | ✅ |
+| R-04 | cardiovascular less than one-tenth of oncology | 3.28/42.17 = 7.8% | ✅ |
+| R-05 | 1,159 (57.4%); clinical 50.2→62.0%; ML 13.9→26.3% | 1,159/2,018; 235/468; 304/490; 65/468; 129/490 | ✅ |
+| R-06 | clinical highest: 64.4, 68.8, 69.4, 67.2; lowest 37.8 | Table 1 all-record; oral/dermal 67.4 omitted; primary values differ | ⚠️ |
+| R-07 | specimen counts 939; 610; 313; 152; 82 | match all-2,381 `specimen_primary` and Fig 2c | ✅ |
+| R-08 | specimen percentages 46.5; 30.2; 15.5; 7.5; 4.1 | counts/2,018, not /2,381; all-denominator 39.4/25.6/13.1/6.4/3.4 | ❌ |
+| R-09 | exosomes are the fifth most frequent class | other biofluid 127 (all) / 108 (primary) > exosomes 82/58 | ❌ |
+| R-10 | reviews: oncology 18.4%; inflammatory lowest 3.3% | oncology 185 (18.4%); ophthalmic 21.4% is highest share; inflammatory 3.3% lowest | ⚠️ |
+| R-11 | venues: 190; 170; 143; 121; 108; 82; clinical 93 (4.6%) | counts all-2,381; primary 187/165/139/105/102/80; 93/2,018 = 4.6% | ⚠️ |
+| R-12 | format 593/321/43/1,061; 29.4/15.9/2.1/52.6% | exact | ✅ |
+| R-13 | coder shares 42–44 / 32–34 / 2 / 22–23% | A 44.2/31.7/1.7/22.5; B 41.7/34.2/0.8/23.3 | ⚠️ |
+| R-14 | integration 88/119/1,811; 4.4/5.9/89.7% | exact | ✅ |
+| R-15 | 718 base; elements 132/97/33/14/11; 18.4/13.5/4.6/1.9/1.5% | exact | ✅ |
+| R-16 | 469 (65.3%) none; 81 (11.3%) enzyme; 11 both | exact | ✅ |
+| R-17 | 97/121 vs 86/132; 11-study shift | exact; overlap 11 | ✅ |
+| R-18 | overall 27.9, 34.5, 19.2, 4.8, 1.6, 0.8, 1.3, 5.4, 8.2% | 563, 696, 387, 96, 33, 16, 27, 108, 166 of 2,018 | ✅ |
+| R-19 | format-specific reporting (LOD 54.8/18.4; metric 21.4/43.6; validation 1.5/7.2; external 0.0/2.5; internal std 8.4/2.8; RSD 16.3–23.3; sample size 7.8–9.3/2.3/21.6; 45.2/56.4) | all reproduce from Table 3/S3b | ✅ |
+| R-20 | cascade 2,018; 1,159; 417; 106; 17; 57.4/20.7/5.3/0.8%; 0.7%; 33 (1.6%) | exact | ✅ |
+| R-21 | cascade stages strict subsets; 17 = exact intersection | 17 exact | ✅ |
+| R-22 | external 33 (1.6%) is a validation design; any 96 | 1 external record not in any; any = 97 under stated definition | ❌ |
+| R-23 | 515 (25.5%); 140/139 (99.3%); eleven detectors | exact | ✅ |
+| R-24 | full-text 11 pairs: metric 24.5→64.7; LOD 21.6→49.6; ref 22.3→77.7; RSD 13.7→66.2; preproc 6.5→64.7; sample 9.4→59.7; validation 5.8→28.8; external 1.4→12.9; internal std 0.7→7.9; CI 2.2→11.5; blinding 0.7→7.9; deltas +40.2/+28.0/+55.4/+52.5/+58.2/+50.3/+23.0/+11.5/+7.2/+9.3/+7.2 | all exact | ✅ |
+| R-25 | all exact McNemar p ≤ 0.002 | max 0.001953 | ✅ |
+| R-26 | FT extras 74.8/74.8/68.3/54.7/42.4/35.3/24.5% | exact (n = 104/104/95/76/59/49/34) | ✅ |
+| R-27 | venue groups 93/1,038/887; 4.6/51.4/44.0%; rates 46.2/11.8/7.5/32.3/23.7; 42.4/31.7/4.7/1.3; 21.5/4.1/1.4/16.8/26.4 | exact as coded | ✅ |
+| R-28 | 887 materials includes only journal-coded studies | 116 primary with missing journal (70 preprints, 46 articles) classified as materials; rates shift modestly | ❌ |
+| R-29 | format-year 15.2–16.4 / 28.7–31.0 / 51.7–53.6%; review share 11.7→22.6% | exact | ✅ |
+| R-30 | cells and cultured organisms "substantial fraction" | 81 + 6 = 87 primary classes (3.7% of all); multi-label 165 (6.9%) | ⚠️ |
+
+### 6.4 Discussion and conclusions
+
+| ID | Quantitative claim (as published) | Recomputed / evidence | Status |
+|---|---|---|---|
+| D-01 | 93 primary studies in three years | 93; study window 2023–2026 ≈ 3.9 years | ⚠️ |
+| D-02 | 2,018; 1,159; 417; 106; 17; 4.8%; 1.6% | exact | ✅ |
+| D-03 | labelled 54.8/21.4; label-free 43.6/18.4; validation 1.5/7.2; external 0.0/2.5 | exact | ✅ |
+| D-04 | clinical 46.2/11.8/7.5/32.3; analytical LOD 42.4; materials 21.5/4.1 | exact as coded | ✅ |
+| D-05 | ML 46.7% label-free vs 6.9% labelled; 7.2% label-free validation | 150/321; 41/593; 23/321 | ✅ |
+| D-06 | oncology 42.2%; infectious 28.8%; cardiovascular 3.3% | exact | ✅ |
+| D-07 | internal standard 4.4% overall, 8.4% labelled | 89/2,018; 50/593 | ✅ |
+| D-08 | LOD κ = 0.95; validation 0.70–0.79; intent 0.57–0.60; format 0.41–0.45; element 0.21–0.26 | LOD exact 0.94475 → 0.94; other ranges exact | ❌ |
+| D-09 | 140 of 515 eligible | exact | ✅ |
+| D-10 | "intent ... differed most after format" | element 0.21–0.26 < intent 0.57–0.60 | ❌ |
+| D-11 | "we report a coder-calibrated sensitivity estimate" | not explicitly reported; sample coder shares 42–44%; derived 41.3–43.1% label-free | ⚠️ |
+| D-12 | twelve items, two domains of six | exact | ✅ |
+| D-13 | conclusions 4.8%, 1.6%, 17 (0.8%) | exact | ✅ |
+
+### 6.5 Tables 1–6
+
+| ID | Claim / cell group | Recomputed / evidence | Status |
+|---|---|---|---|
+| T-01 | Table 1: 9 disease rows (n, share, clinical %, ML %, review %, median year) | all 54 values match corpus; median years 2025 except oral 2024 | ✅ |
+| T-02 | Table 1: All studies row 2,381 / 100.0 / 56.9 / 23.6 / 15.2 / 2025 | 1,355/2,381 = 56.9; 563/2,381 = 23.6; 363/2,381 = 15.2 | ✅ |
+| T-03 | Table 1 "Share of corpus" column total | rows sum 100.1; all row shows 100.0 | ⚠️ |
+| T-04 | Table 2 format and integration rows | 593/321/43/1,061; 1,811/88/119; shares exact | ✅ |
+| T-05 | Table 2 element rows and 718 base | 132/97/33/14/11; 469; 81; 718; shares exact | ✅ |
+| T-06 | Table 2/3/Fig 3 label "Both" vs text "mixed" | same 43 studies; label inconsistency only | ⚠️ |
+| T-07 | Table 3: all 12 rows × 5 columns | all 60 cells match (48 format percentages + 12 overall percentage/count cells) | ✅ |
+| T-08 | Table 4: 6 rows | 2,018/1,159/417/106/17/33; 57.4/20.7/5.3/0.8/1.6; 57.4/36.0/25.4/16.0 | ✅ |
+| T-09 | Table 5: 11 data rows | "Reporting item" cells are `<bound method ...>` Series dumps | ❌ |
+| T-10 | Table 5: McNemar p column | 0 in 7 rows; exact p 7.4e-14 to 1.7e-21 | ❌ |
+| T-11 | Table 5 in DOCX | 1 row × 6 cols (header only); 11 data rows absent | ❌ |
+| T-12 | Table 5: values, deltas, discordant pairs | all 11 rows match `fulltext_comparison.csv` | ✅ |
+| T-13 | Table 6: 12 framework items | A1–A6, C1–C6; no empirical data numbers | ✅ |
+
+### 6.6 Figures 1–7
+
+| ID | Claim / panel | Recomputed / evidence | Status |
+|---|---|---|---|
+| FIG-01 | Fig 1: 6,753; 6,752; 162; 6,590; 4,209; 2,381; 2,018; 363; 1,589; 429; 120; 140; 139; 6,590 = 2,381 + 4,209 | all labels match data and text | ✅ |
+| FIG-02 | Fig 2a/b/d: 530/569/649/633; disease counts/shares; uptake curves | all match | ✅ |
+| FIG-03 | Fig 2c: specimen counts 939/610/313/152/127/82/81/71/6 | all-2,381 counts; legend "all 2,381" correct | ✅ |
+| FIG-04 | Fig 3a/b/c: 593/321/43/1,061; elements 132/97/33/14/11; order 97/121 vs 86/132 | all match | ✅ |
+| FIG-05 | Fig 3 legend: 469 (65%), 81 (11%); panel b | 469/718 = 65.3%; 81/718 = 11.3%; panel b displays none and both, not 81 | ⚠️ |
+| FIG-06 | Fig 3d: format share by disease | uses all 2,381 records; primary-only values differ (see hard finding F-06) | ❌ |
+| FIG-07 | Fig 4: rows/columns vs Table 3 | 11 rows × 4 cols; Table 3 has 12 rows × 5 cols; Both and internal validation omitted | ❌ |
+| FIG-08 | Fig 4: values in the 11 rows | all match Table 3 for labelled/label-free/not stated/all | ✅ |
+| FIG-09 | Fig 5: 2,018; 1,159; 417; 106; 17; 33; 0.8/1.6% | all match | ✅ |
+| FIG-10 | Fig 6: 139; all 11 abstract/full-text values and deltas; p ≤ 0.002 | all match | ✅ |
+| FIG-11 | Fig 7: 12 items, five chain stages, no data | structure matches Table 6 | ✅ |
+| FIG-12 | Fig 2d integer labels 50/56/60/62 and 14/17/28/26 | underlying 50.2/56.3/60.5/62.0 and 13.9/16.8/28.2/26.3; rounded correctly | ✅ |
+
+### 6.7 Cover letter
+
+| ID | Quantitative claim | Recomputed / evidence | Status |
+|---|---|---|---|
+| C-01 | "more than 600 disease-detection studies per year" | 530/569/649/633; mean 595 | ❌ |
+| C-02 | 2,381; Jan 2023–Nov 2026; 120; κ 0.89–1.00; 140/139 | exact | ✅ |
+| C-03 | 4.8%; 1.6%; 17 (0.8%); 54.8/21.4; 18.4/43.6; 24.5/64.7; 28.8/12.9/7.9/11.5 | exact | ✅ |
+| C-04 | twelve items; 7 figures; 6 tables; 94 references | exact | ✅ |
+| C-05 | approximately 8,300 words | 8,358 under project convention | ✅ |
+
+### 6.8 Supplementary Material
+
+| ID | Quantitative claim | Recomputed / evidence | Status |
+|---|---|---|---|
+| S-01 | Table S1: 93/1,038/887 and all rates | match Table 5/venue; subject to F-08 | ✅ |
+| S-02 | Table S2: 9 disease rows; counts 939 etc.; row sums | row sums equal disease n; column sums 313/610/82/152/71/127/81/6/0/939 | ✅ |
+| S-03 | Table S3: κ values; n = 52 | values match (LOD 0.94); n=52 is any coder/rule labelled or mixed, not the rule-applicable set (49 full sample; 44 within 52) | ⚠️ |
+| S-04 | Table S4 confusion; calibration n = 58, A 30/7/21, B 28/10/20; Table S5 | all match | ✅ |
+| S-05 | "recognition element ... labelled/integrated subset (n = 52)" | 10 of 52 were rule-undetermined (8 not integrated); rule-applicable 49; relabel/recompute | ⚠️ |
+
+### 6.9 Response, README, rebuild summary
+
+| ID | Quantitative claim | Recomputed / evidence | Status |
+|---|---|---|---|
+| O-01 | 94 references; 7 figures; 6 tables; 236-word abstract; 8,358 words | all match; 8,358 includes title/abstract/back matter; §§1–6 = 7,853 words (text only) | ✅ |
+| O-02 | Section 2 ~2,600 words | 1,734 words (1,743 incl heading) | ❌ |
+| O-03 | 18 primary studies in Section 2.3 | 18 clinical-demonstration refs: 17 primary + 1 review [71]; 6 pre-2024 | ⚠️ |
+| O-04 | 6,753→6,752→6,590; 4,209; 2,381; cascade; 33; etc. | all match | ✅ |
+| O-05 | "audit ISSUES: none"; fully reproducible | `11_audit.py` does not check table cells; Table 5 broken; seed does not reproduce | ❌ |
+
+---
+
+## 7. Table-by-table audit
+
+| Table | Rows × cols | Verdict | Issues |
+|---|---|---|---|
+| Table 1 | 11 × 7 | Values correct; one rounding note | Row shares sum 100.1 vs All-studies 100.0; clinical/ML are all-2,381 shares while text uses primary in places |
+| Table 2 | 15 × 5 | Values correct | "Both" label vs "mixed"; 718 base includes 19 label-free + 63 undetermined integrated records (correct but note) |
+| Table 3 | 13 × 6 | Values correct | Any-validation 96 vs external 33 (1 not subset); "Both" label; internal validation row absent from Figure 4 |
+| Table 4 | 7 × 4 | Correct | External row is not a cascade stage (correctly noted) |
+| Table 5 | 12 × 6 in MD (should be); 1 × 6 in DOCX | **Broken** | Reporting-item cells corrupted; DOCX missing all 11 data rows; seven p-values shown as 0; underlying values correct |
+| Table 6 | 13 × 6 | Correct | Framework only; no empirical values; mapping notes (A3/A6 Eurachem) are slightly broader than row mappings |
+
+**Row/column arithmetic:**
+
+- Table 1: n sum = 2,381; share sum = 100.1 (rounding); clinical/ML/review columns are within-row; All row computed from corpus means.
+- Table 2: format rows 593+321+43+1,061 = 2,018; integration 1,811+88+119 = 2,018; element rows are multi-label and not additive (469 none + 249 any = 718; 81 enzyme overlaps).
+- Table 3: format columns 593+321+43+1,061 = 2,018; all overall counts match the corpus flags.
+- Table 4: 17 is a strict subset of 106, 106 of 417, 417 of 1,159, 1,159 of 2,018; 33 external is separate (8 of the 33 fall inside the clinical+metric+reference subset and all 8 have validation_any).
+- Table 5: all 11 rows reconcile: both + abstract_only = abstract_n; both + fulltext_only = fulltext_n; deltas = fulltext% − abstract%; discordant pairs match exact p.
+- Table 6: A1–A6 + C1–C6 = 12; no data values except illustrative examples.
+
+---
+
+## 8. Figure-by-figure audit (what is actually plotted)
+
+| Figure | What the PDF/plot actually shows | Consistency with text/data |
+|---|---|---|
+| Fig 1 | 6,753 identified; 6,752 retrieved; 162 duplicates; 6,590 unique; exclusions 3,675/460/69/5; 2,381 retained; 2,018 primary; 363 reviews; 1,589/429; 120 double-coded; 140/139; κ 0.89–1.00 | Matches data/legends; only the "Section 4.6" legend reference is wrong (F-12) |
+| Fig 2 | a: 530/569/649/633 stacked by intent; b: disease bars 1,004…28; c: specimen bars 939/610/313/152/127/82/81/71/6; d: uptake curves 50/56/60/62 and 14/17/28/26 | Matches data. Fig 2c is all-2,381; the text's 46.5% etc. do not use this denominator (F-03) |
+| Fig 3 | a: 593/321/43/1,061; b: 132/97/33/14/11, none 469, both 11; c: 97/121 vs 86/132; d: row % of all-record matrix | a–c match; b does not show 81 enzyme; d uses all 2,381 (F-06) |
+| Fig 4 | 11 rows × 4 columns (Labelled 593, Label-free 321, Not stated 1,061, All 2,018); values match Table 3; no internal validation; no Both (43) | Values correct; row/column set does not match Table 3 (F-05) |
+| Fig 5 | 2,018 → 1,159 (57.4%) → 417 (20.7%; 36.0% prior) → 106 (5.3%; 25.4%) → 17 (0.8%); external 33 (1.6%) | Matches data and Table 4 |
+| Fig 6 | 139 retrieved; 11 items; abstract/full-text values and Δ; p ≤ 0.002 | Matches data and Table 5 (values) |
+| Fig 7 | 12 items, A1–A6/C1–C6, five chain stages, mapping | No data numbers; matches Table 6 structure |
+
+The figures themselves are internally correct with respect to the code and data; the two substantive figure problems are **which denominator** Figure 3d uses and **which rows/columns** Figure 4 omits.
+
+---
+
+## 9. Cross-document consistency
+
+| Quantity | Abstract | Results | Discussion/Conclusion | Tables/Figures | Cover letter | Supplementary | Response/README | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| 2,381 studies | yes | yes | yes | yes | yes | yes | yes | consistent |
+| 2,018 primary | yes | yes | yes | yes | yes | yes | yes | consistent |
+| 1,159 (57.4%) | — | yes | yes | yes | — | — | yes | consistent |
+| 417 → 106 → 17 (0.8%) | 17 | yes | yes | yes | 17 (0.8%) | — | yes | consistent |
+| 0.7% of corpus | — | — | — | Table 4 note | — | — | — | consistent (17/2,381 = 0.71%) |
+| 33 (1.6%) external | 1.6% | 33 (1.6%) | 1.6% | Table 3/4/Fig 5 | 1.6% | — | 33 (1.6%) | consistent; flag issue F-09 |
+| 4.8% any validation | 4.8% | 4.8% | 4.8% | Table 3/Fig 4 | 4.8% | — | 4.8% | consistent; count 96 vs 97 under strict definition |
+| 27.9% metric; 34.5% LOD | yes | yes | — | Table 3/Fig 4 | — | — | — | consistent |
+| 54.8/21.4; 18.4/43.6 | yes | yes | yes | Table 3/Fig 4 | yes | — | yes | consistent |
+| 140 sampled / 139 retrieved | 140 | 140/139 | 140 of 515 | Fig 1/6/Table 5 | 140 (139) | — | 140/139 | consistent; abstract should say 139 analysed (N-01) |
+| κ 0.89–1.00 | yes | §3.3 | — | Fig 1 | yes | Table S3 | yes | consistent |
+| LOD κ 0.95 | — | — | 0.95 | Table S3 0.94 | — | 0.94 | — | **mismatch (F-04)** |
+| 236-word abstract | — | — | — | — | — | — | README 236 | consistent |
+| 8,358 words | — | — | — | — | ~8,300 | — | README 8,358 | consistent under project convention (main text 7,853) |
+| 7 figures; 6 tables; 94 refs | — | — | — | 7/6/94 | yes | — | yes | consistent |
+| "more than 600/year" | — | — | — | — | yes | — | — | **mismatch (F-10)** |
+| Section 2 ~2,600 words | — | — | — | — | — | — | response | **mismatch (F-13)** |
+
+The cover letter and Supplementary Material are otherwise numerically aligned with the manuscript. The response's claim that "numbers that did not reconcile" were fixed is largely true for the main flow/cascade, but Table 5 and the seed reproducibility problem are exceptions.
+
+**Copy-consistency note (not counted in the 101 groups):** At the start of the audit the root, repository and delivery-package Markdown were byte-identical. During the audit, the root `manuscript_final.md` and `Manuscript_SERS_reporting_survey.docx` were updated with DOI links in the reference list (a diff against the repository copy shows only the reference list changed; the numeric main text, tables and legends are unchanged). The repository and delivery-package copies still use the earlier reference formatting. All three DOCX copies still have the header-only Table 5. Rebuild every distributed copy from one source after fixing Table 5 and the reference formatting, and verify the hashes match.
+
+---
+
+## 10. Prioritized correction list
+
+**P0 — must fix before submission**
+
+1. Fix `08_make_tables.py` (`r["item"]`), rebuild 08/09/10, and verify Table 5 has 11 data rows in both Markdown and DOCX. (F-01)
+2. Replace `0` p-values in Table 5 with `<0.001` or exact scientific notation; store full precision. (F-02)
+
+**P1 — major numerical/reporting corrections**
+
+3. Rewrite the specimen sentence with one denominator; include other biofluid before exosomes. (F-03)
+4. Change LOD κ from 0.95 to 0.94. (F-04)
+5. Reconcile the reporting-item set: add internal validation to §3.2 and Figure 4, and add the Both (n=43) column, or disclose both omissions explicitly. (F-05)
+6. Recompute Figure 3d on primary studies (or state all records) and update the §4.2 sentence if necessary. (F-06)
+7. Regenerate the double-coding sample with seed 20261221 and re-run the coders and κ, or freeze/document the corpus snapshot and pin the environment; remove "every number regenerates" otherwise. (F-07)
+8. Report unclassified/preprint venue records (116 primary; 70 preprints), recompute Table S1/venue text, and specify the top-six denominator. (F-08)
+9. Fix the external/any validation logic and any affected counts (cascade unchanged). (F-09)
+10. Correct the cover letter's "more than 600" statement. (F-10)
+
+**P2 — moderate/minor**
+
+11. Rephrase "intent differed most after format" to reflect element κ. (F-11)
+12. Correct cross-references (Section 4.6/Table 5 → §3.3, Tables S3–S4). (F-12)
+13. Update response Section 2 word count and "18 primary studies". (F-13, N-15)
+14. Extend `11_audit.py` to check flow/cascade arithmetic and table cell content/row counts, and rerun; remove "ISSUES: none". (F-14)
+15. Qualify reproducibility claim in cover letter/§3.2. (F-15)
+
+**P3 — notes and polish**
+
+16. Table 1 rounding note; abstract "140 sampled (139 retrieved)"; mixed 1–2%; Figure 3 legend 81 and one-decimal values; review superlative; clinical "highest" list; "three years"; coder-calibrated estimate; cells "substantial"; Both/mixed label; Table S3 subset label; Table 1 denominator note. (N-01–N-16)
+17. Add a note that Table 1's overall clinical/ML rates are all-2,381 shares while the uptake series are primary-only.
+18. Consider adding the primary-only format-by-disease matrix and unclassified venue category to the Supplementary Material for transparency.
+
+---
+
+## 11. Audit limitations
+
+- The audit is **read-only** against the deposited files; no external re-query of Europe PMC was made. The 6,753 hitCount is supported by `fetch.log`; the 6,752 retrieved records by the raw JSONL line count.
+- The codebook's semantic validity (whether its regexes correctly operationalise the intended concepts) was not independently re-annotated; the audit verifies that the deposited code reproduces the deposited labels/counts. The double-coding data provide the only independent check of coding semantics, and they were audited numerically.
+- Figure checks used the PDF text layer and the plotting scripts; no pixel-level rendering/overlap check was performed (the repo has QA alignment/collision JSON files, not assessed here).
+- "Hard mismatch" vs "note" is a judgment call; the summary table separates them so the reader can apply a stricter threshold. If every ⚠️ is treated as a mismatch, the total is 31/101 rather than 15/101.
+- The double-coding seed test is environment-specific (Python 3.12 / pandas 3.0.3). If the sample was drawn under a different pandas version or a prior corpus snapshot, that should be documented; the full-text seed reproducing 140/140 in the same environment makes a version-only explanation unlikely.
+- Word counts depend on convention: 8,358 is the project's full pre-reference body; strict main-text-only count is 7,853 words (Sections 1–6, headings excluded). Both are reported so the target journal's convention can be applied.
+- The audit did not attempt to validate the scientific claims in Section 2 (e.g. enhancement-factor theory) or the citation content; it validates numbers and cross-file arithmetic only.
+
+---
+
+## Appendix A — Key exact values used for corrections
+
+**A.1 Flow**
+
+- 6,753 hitCount; 6,752 raw records; 162 duplicates; 6,590 unique; 4,209 excluded = 3,675 no disease + 460 food/water/env + 69 no abstract + 5 no SERS; 2,381 included; 2,018 primary + 363 reviews; 1,589 diagnostic + 429 other.
+- 6,590 = 2,381 + 4,209; 6,590 = 2,381 + 69 + 5 + 3,675 + 460.
+
+**A.2 Disease counts and rates (all 2,381)**
+
+Oncology 1,004 (42.2%; clinical 64.4; ML 28.0; review 18.4; median 2025); Infectious 685 (28.8; 37.8; 21.0; 15.2; 2025); Metabolic/endocrine 199 (8.4; 68.8; 21.1; 5.5; 2025); Neuro/psychiatric 144 (6.0; 69.4; 15.3; 14.6; 2025); Cardiovascular 78 (3.3; 62.8; 26.9; 11.5; 2025); Inflammatory/autoimmune 61 (2.6; 67.2; 24.6; 3.3; 2025); Hepatic/renal 139 (5.8; 58.3; 20.9; 15.8; 2025); Oral/dermal/wound 43 (1.8; 67.4; 9.3; 7.0; 2024); Ophthalmic 28 (1.2; 42.9; 17.9; 21.4; 2025). All: 2,381; 100.0; 56.9; 23.6; 15.2; 2025. Rounded disease shares sum 100.1.
+
+**A.3 Abstract-level reporting (n = 2,018)**
+
+Metric 563 (27.9); LOD 696 (34.5); any validation 96 (4.8); external 33 (1.6); internal 74 (3.7); reference standard 387 (19.2); internal standard 89 (4.4); RSD 369 (18.3); CI 16 (0.8); blinding 27 (1.3); preprocessing 108 (5.4); sample size 166 (8.2).
+
+By format (labelled 593; label-free 321; mixed 43; undetermined 1,061): metric 21.4/43.6/32.6/26.6; LOD 54.8/18.4/32.6/28.1; any 1.5/7.2/0.0/6.0; external 0.0/2.5/0.0/2.4; internal 1.3/5.9/0.0/4.4; reference 25.8/17.1/18.6/16.1; internal std 8.4/2.8/0.0/2.8; RSD 19.9/21.2/23.3/16.3; CI 0.2/0.9/0.0/1.1; blinding 1.2/2.5/0.0/1.1; preprocessing 2.5/9.0/2.3/5.9; sample size 9.3/8.4/2.3/7.8.
+
+**A.4 Cascade and external validation**
+
+2,018 → 1,159 → 417 → 106 → 17; 17/2,018 = 0.842% (0.8%); 17/2,381 = 0.714% (0.7%). Previous-stage: 57.4%, 36.0%, 25.4%, 16.0%. External 33 (1.635% → 1.6%); 32 of 33 in any; `PPR1088130` is the exception. Internal 74; internal+external 18; union 89; any-but-neither 8; any 96; union + other = 97.
+
+**A.5 Full-text comparison (n = 139)**
+
+| Item | Abstract n (%) | Full text n (%) | Δ pp | Abstract-only / full-text-only | Exact p |
+|---|---:|---:|---:|---:|---:|
+| Metric | 34 (24.5) | 90 (64.7) | +40.2 | 4 / 60 | 7.36e-14 |
+| LOD | 30 (21.6) | 69 (49.6) | +28.0 | 1 / 40 | 3.82e-11 |
+| Any validation | 8 (5.8) | 40 (28.8) | +23.0 | 0 / 32 | 4.66e-10 |
+| External | 2 (1.4) | 18 (12.9) | +11.5 | 0 / 16 | 3.05e-05 |
+| Reference standard | 31 (22.3) | 108 (77.7) | +55.4 | 0 / 77 | 1.32e-23 |
+| Internal standard | 1 (0.7) | 11 (7.9) | +7.2 | 0 / 10 | 1.95e-03 |
+| RSD | 19 (13.7) | 92 (66.2) | +52.5 | 0 / 73 | 2.12e-22 |
+| CI | 3 (2.2) | 16 (11.5) | +9.3 | 0 / 13 | 2.44e-04 |
+| Blinding | 1 (0.7) | 11 (7.9) | +7.2 | 0 / 10 | 1.95e-03 |
+| Preprocessing | 9 (6.5) | 90 (64.7) | +58.2 | 1 / 82 | 1.74e-23 |
+| Sample size | 13 (9.4) | 83 (59.7) | +50.3 | 0 / 70 | 1.69e-21 |
+
+**A.6 κ values**
+
+- Inter-coder: format 0.8855 → 0.89; element 0.8975 → 0.90; intent 0.9435 → 0.94; validation 0.9187 → 0.92; LOD 1.000 → 1.00. Applicable-subset element 0.8582 → 0.86 (n=52).
+- Rule–coder: format 0.4517/0.4103 → 0.45/0.41; element (all 120) 0.4682/0.4490 → 0.47/0.45; element (n=52) 0.2551/0.2069 → 0.26/0.21; intent 0.5968/0.5726 → 0.60/0.57; validation 0.7867/0.6970 → 0.79/0.70; LOD 0.9448/0.9448 → **0.94/0.94**.
+
+**A.7 Word/reference counts**
+
+- Abstract: 236 words. Full pre-reference body: 8,358 words (title/abstract/keywords/back matter included). Sections 1–6: 7,883 words including headings, 7,853 excluding headings. Section 2: 1,734 text words, 1,743 including heading. Section 2.3: 598 words.
+- References: 94; cited 1–94 in sequential first-appearance order. Figures: 7. Tables: 6.
+
+**A.8 Key venue values**
+
+- All records: Anal Chem 190; Spectrochim Acta A 170; Biosens Bioelectron 143; Talanta 121; ACS Sensors 108; Anal Chim Acta 82. Primary: 187; 165; 139; 105; 102; 80.
+- Venue groups (primary, as coded): 1,038 analytical; 887 materials (incl. 116 unclassified); 93 clinical. Excluding unclassified: 1,038 / 771 / 93 / 116; rates (materials excl. unknown): metric 21.0, LOD 26.6, validation 4.2, external 1.3, reference standard 16.3, clinical specimen 50.1.
+- 122 records overall lack journal metadata (5.1%); 72 are preprints (70 primary, 2 reviews); 50 are journal articles without metadata (46 primary, 4 reviews).
+
+---
+
+*End of report. All checks were performed independently from the deposited files; no manuscript, data, code, figure or table file was modified.*
