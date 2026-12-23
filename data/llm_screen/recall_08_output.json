@@ -1,0 +1,1208 @@
+[
+ {
+  "key": "10.1021/acs.analchem.5c03222",
+  "id": "41116247",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Sulfonamide antibiotic detection in complex samples; no disease/clinical context."
+ },
+ {
+  "key": "10.1021/acsami.5c17582",
+  "id": "41128350",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "other",
+  "reason": "SERS substrate for serum quantitation explicitly proposed for therapeutic drug monitoring."
+ },
+ {
+  "key": "10.1016/j.aca.2025.344678",
+  "id": "41135988",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Folate analysis in food; no human disease application."
+ },
+ {
+  "key": "10.1016/j.bios.2025.118131",
+  "id": "41138445",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Ampicillin residues in water and milk; food/environmental monitoring."
+ },
+ {
+  "key": "10.3390/bios15100655",
+  "id": "41149309",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Balneary salt-lake water monitoring; environmental, no disease."
+ },
+ {
+  "key": "10.3390/bios15100682",
+  "id": "41149334",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Optical nanobiosensor review; SERS one of several modalities, not SERS-focused."
+ },
+ {
+  "key": "10.1038/s41598-025-21536-y",
+  "id": "41152362",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Magneto-SERS substrate study with Rhodamine 6G; no disease context."
+ },
+ {
+  "key": "10.3390/foods14203551",
+  "id": "41154087",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS for cereal food quality control; food only."
+ },
+ {
+  "key": "10.1016/j.foodchem.2025.146824",
+  "id": "41166807",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS review of microcystins in water; environmental monitoring."
+ },
+ {
+  "key": "10.1039/d5ra05258k",
+  "id": "41169992",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "PIERS substrate for dyes, pesticide and urea; general sensing, no disease."
+ },
+ {
+  "key": "10.1016/j.talanta.2025.129033",
+  "id": "41172697",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Mercury ion sensor for environmental samples; no disease."
+ },
+ {
+  "key": "10.1021/acssensors.5c03517",
+  "id": "41175383",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Mouse intracranial SERS endoscopy of S100beta under physiological stimulation; no disease model."
+ },
+ {
+  "key": "10.1016/j.saa.2025.127086",
+  "id": "41176858",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Stimulant detection in spiked blood for doping/forensic control; not clinical."
+ },
+ {
+  "key": "10.1016/j.bios.2025.118180",
+  "id": "41183415",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "diagnostic",
+  "reason": "SERS of synovial exosomes for osteoarthritis severity diagnosis."
+ },
+ {
+  "key": "10.1016/j.talanta.2025.129042",
+  "id": "41187480",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Nanozyme dual-mode review for food/water bacterial pathogens; SERS one of several modes."
+ },
+ {
+  "key": "10.1002/advs.202516240",
+  "id": "41194434",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Marine Vibrio screening platform for food/water/aquaculture; no clinical context."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c03219",
+  "id": "41197013",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Enantiomeric discrimination of amino alcohols; no disease context."
+ },
+ {
+  "key": "10.1016/j.carbpol.2025.124498",
+  "id": "41198313",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Methamphetamine/glucose detection in urine; forensic, no disease."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c06023",
+  "id": "41204897",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Salmonella detection in food; food safety only."
+ },
+ {
+  "key": "10.1016/j.cca.2025.120704",
+  "id": "41207599",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Optical exosome biosensor review; SERS one of several modalities."
+ },
+ {
+  "key": "10.1016/j.fochx.2025.103156",
+  "id": "41211148",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Aptasensor review for foodborne bacteria; food monitoring."
+ },
+ {
+  "key": "10.3390/nano15211627",
+  "id": "41222338",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "ZnO optical biosensor review; SERS only one minor scheme."
+ },
+ {
+  "key": "10.1039/d5ra04284d",
+  "id": "41235161",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Cocaine detection in latent fingerprints; forensic."
+ },
+ {
+  "key": "10.1007/s00604-025-07642-8",
+  "id": "41239088",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "diagnostic",
+  "reason": "CRISPR-SERS detection of beta-thalassemia mutant gene for diagnosis/screening."
+ },
+ {
+  "key": "10.1016/j.aca.2025.344757",
+  "id": "41241479",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Chlortetracycline sensing in environmental matrices."
+ },
+ {
+  "key": "10.1016/j.aca.2025.344789",
+  "id": "41241498",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS of multiple drugs of abuse in water/saliva/blood; forensic, not TDM."
+ },
+ {
+  "key": "10.1039/d5ay01585e",
+  "id": "41251601",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Vitamin B12 in blood for growth monitoring; no disease context."
+ },
+ {
+  "key": "10.1007/s00604-025-07670-4",
+  "id": "41251787",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "review",
+  "reason": "Review of SERS for therapeutic drug monitoring in patient care."
+ },
+ {
+  "key": "10.1016/j.talanta.2025.129119",
+  "id": "41252910",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Metformin sensing method; no TDM or clinical context stated."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c05040",
+  "id": "41263298",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Quinolone antibiotics across food/environmental ecosystem."
+ },
+ {
+  "key": "10.1016/j.saa.2025.127166",
+  "id": "41265107",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Fishery drug residues in fish/shrimp; aquaculture."
+ },
+ {
+  "key": "10.1002/bio.70362",
+  "id": "41268694",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Forensic nanosensing review; SERS only one of many modalities."
+ },
+ {
+  "key": "10.1016/j.jhazmat.2025.140520",
+  "id": "41270419",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS/ICP-MS nanoplastics uptake in garlic; plant/environmental."
+ },
+ {
+  "key": "10.1016/j.bios.2025.118248",
+  "id": "41275806",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "V. parahaemolyticus biosensor; no human disease/clinical context stated."
+ },
+ {
+  "key": "10.1039/d5nr02849c",
+  "id": "41277454",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "MoO3-x-COF SERS for dye/mancozeb in vegetables; food/environment."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c05150",
+  "id": "41283712",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Sweat creatinine/urea sensing; no disease context."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c06277",
+  "id": "41288156",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Pathogen detection in chicken, milk and pond water; food/environment."
+ },
+ {
+  "key": "10.1016/j.foodchem.2025.147204",
+  "id": "41289898",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Deoxynivalenol detection in food; food safety."
+ },
+ {
+  "key": "10.1002/jbio.202500428",
+  "id": "41292430",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Cervid prion (CWD) aggregation; veterinary/animal, not human disease."
+ },
+ {
+  "key": "10.3390/bios15110740",
+  "id": "41294751",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Infectious",
+  "intent": "diagnostic",
+  "reason": "SERS typing of clinically relevant STEC serotypes for clinical microbiology diagnostics."
+ },
+ {
+  "key": "10.3390/vetsci12111052",
+  "id": "41295690",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Avian influenza diagnosis in poultry; veterinary."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c05619",
+  "id": "41296988",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS gas sensor for bacterial viability; no disease context."
+ },
+ {
+  "key": "10.1038/s41377-025-01989-6",
+  "id": "41298381",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS waveguide review for chemical/biological sensing; no disease focus."
+ },
+ {
+  "key": "10.3390/foods14223807",
+  "id": "41299965",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "MXene review for foodborne pathogen detection/sterilization; food safety."
+ },
+ {
+  "key": "10.3390/s25226947",
+  "id": "41305156",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Nanofiber sensors for livestock food quality/safety; food/animal."
+ },
+ {
+  "key": "10.3390/s25226982",
+  "id": "41305190",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "PCF-SERS sensor review; chemical/biological detection, no disease focus."
+ },
+ {
+  "key": "10.1016/j.crfs.2025.101235",
+  "id": "41312430",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Microplastics in green tea; food safety."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c04697",
+  "id": "41326311",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Ln-CNP TRPL/SERS for tetracycline; no disease context."
+ },
+ {
+  "key": "10.1007/s10741-025-10573-4",
+  "id": "41329346",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "BNP/NT-proBNP biosensor review; SERS only one of several modalities."
+ },
+ {
+  "key": "10.1021/acscentsci.5c00785",
+  "id": "41341062",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS cheminformatics outlook; no disease context."
+ },
+ {
+  "key": "10.1021/acsaenm.5c00716",
+  "id": "41341888",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS of CO2 moisture-swing sorbents; industrial/environmental."
+ },
+ {
+  "key": "10.1016/j.saa.2025.127284",
+  "id": "41344008",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Monosultap pesticide SERS sensor; agricultural/food."
+ },
+ {
+  "key": "10.1016/j.saa.2025.127245",
+  "id": "41344010",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "E. coli/S. aureus detection for food safety; foodborne pathogens."
+ },
+ {
+  "key": "10.1021/acs.langmuir.5c02991",
+  "id": "41344334",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Chiral Au films for amino acid enantiomers; no disease context."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c04919",
+  "id": "41347696",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS of cell-released H2O2; generic ROS assay, no disease or clinical model."
+ },
+ {
+  "key": "10.1016/j.aca.2025.344896",
+  "id": "41352934",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Multi-antibiotic identification in water; environmental."
+ },
+ {
+  "key": "10.1016/j.bios.2025.118294",
+  "id": "41353932",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Live-cell plasmonic SERS sensing; no disease context."
+ },
+ {
+  "key": "10.1038/s41467-025-67094-9",
+  "id": "41354752",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Electrical double layer study; SERS only auxiliary validation."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c06377",
+  "id": "41362247",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Cr(VI) ion detection; environmental sensing."
+ },
+ {
+  "key": "10.1016/j.cca.2025.120782",
+  "id": "41371329",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "review",
+  "reason": "SERS review of CRISPR-based molecular/point-of-care diagnostics."
+ },
+ {
+  "key": "10.3390/foods14234111",
+  "id": "41376048",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "MOF review for food safety/quality; food."
+ },
+ {
+  "key": "10.1039/d5ra08452k",
+  "id": "41384072",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS review for precision agriculture/plant health."
+ },
+ {
+  "key": "10.1007/s00604-025-07764-z",
+  "id": "41389302",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Luteinizing hormone colorimetric assay for doping; SERS only confirmatory."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c05634",
+  "id": "41397148",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Electrolyte ion nanosensors in serum/cells; no disease context."
+ },
+ {
+  "key": "10.1021/acs.nanolett.5c05298",
+  "id": "41398714",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "EGFR/CD44 immunophenotyping in cultured cells; no explicit disease."
+ },
+ {
+  "key": "10.1021/acsami.5c21789",
+  "id": "41399877",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Synthetic colorants in black tea; food safety."
+ },
+ {
+  "key": "10.1016/j.foodchem.2025.147540",
+  "id": "41406738",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Pesticide residue review for food; food safety."
+ },
+ {
+  "key": "10.1002/anie.202521361",
+  "id": "41420333",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "AChE activity sensor; no named disease/clinical condition."
+ },
+ {
+  "key": "10.1021/acssensors.5c03447",
+  "id": "41427527",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Microfluidic SERS substrate for EVs; no specific disease or clinical use."
+ },
+ {
+  "key": "10.12116/j.issn.1004-5619.2025.350703",
+  "id": "41436052",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Etomidate analogue identification in forensic samples; not clinical care."
+ },
+ {
+  "key": "10.3390/bios15120778",
+  "id": "41440259",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Biosensor review for pesticides/heavy metals in tea; food."
+ },
+ {
+  "key": "10.1016/j.jhazmat.2025.140857",
+  "id": "41442963",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Antibiotic detection in environmental water."
+ },
+ {
+  "key": "10.1021/jacs.5c18552",
+  "id": "41455118",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Microdroplet isomerization study; SERS only characterization."
+ },
+ {
+  "key": "10.1016/j.foodchem.2025.147778",
+  "id": "41475260",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Melamine detection in milk; food safety."
+ },
+ {
+  "key": "10.1016/j.biortech.2025.133913",
+  "id": "41478416",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Microdroplet strain screening for organic acid production; industrial biotech."
+ },
+ {
+  "key": "10.1039/d5an00903k",
+  "id": "41479345",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "ML spectral review for trace organic pollutants in water; environmental."
+ },
+ {
+  "key": "10.1126/sciadv.ady1930",
+  "id": "41481700",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Bacterial persistence condensates study; SERS not used."
+ },
+ {
+  "key": "10.1186/s11671-025-04422-4",
+  "id": "41484520",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "ML plasmonic SERS for pesticides/folates; no disease context."
+ },
+ {
+  "key": "10.1002/adhm.202504419",
+  "id": "41486722",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Wearable optical sensor review; SERS one of many mechanisms."
+ },
+ {
+  "key": "10.1016/j.jpha.2025.101314",
+  "id": "41492456",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Antibody drug in vivo analysis review; SERS one of several techniques."
+ },
+ {
+  "key": "10.1016/j.foodchem.2025.147785",
+  "id": "41506237",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Quinolone residue LFIA in milk; food safety."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c06660",
+  "id": "41508889",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Mycotoxins/bioactives in medicinal herbs; food/herbal quality."
+ },
+ {
+  "key": "10.1016/j.talanta.2025.129335",
+  "id": "41512621",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERS antibiotic sensor review for environmental monitoring."
+ },
+ {
+  "key": "10.3390/molecules31010191",
+  "id": "41515486",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Quantitative SERS perspective; general analytical, no disease focus."
+ },
+ {
+  "key": "10.1016/j.jhazmat.2026.141103",
+  "id": "41520439",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Aflatoxin B1 in aquaculture water; aquaculture/environment."
+ },
+ {
+  "key": "10.1039/d5nr04125b",
+  "id": "41524279",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Proline/hydroxyproline SERS assay; no named disease or clinical samples."
+ },
+ {
+  "key": "10.1016/j.aca.2025.345003",
+  "id": "41526101",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Nicotinic acid SERS method; no disease context."
+ },
+ {
+  "key": "10.1016/j.aca.2025.344998",
+  "id": "41526115",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Veterinary drug enrofloxacin in milk; food/animal."
+ },
+ {
+  "key": "10.1021/acs.langmuir.5c05289",
+  "id": "41530941",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Ag@ZIF-8 SERS substrate for diverse analytes; general sensing."
+ },
+ {
+  "key": "10.1039/d5nr04107d",
+  "id": "41531207",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Propranolol adsorption on AuNPs; surface chemistry, no disease."
+ },
+ {
+  "key": "10.1039/d5ay01669j",
+  "id": "41542754",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Oncology",
+  "intent": "diagnostic",
+  "reason": "SERS assay of TK1 mRNA in human serum for early clinical diagnosis (cancer biomarker)."
+ },
+ {
+  "key": "10.1016/j.foodchem.2026.147987",
+  "id": "41544475",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Nano-AI review for food chemistry/quality; food."
+ },
+ {
+  "key": "10.1002/advs.202517092",
+  "id": "41549070",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "other",
+  "reason": "SERS TDM of clinically relevant drugs in plasma for patient care."
+ },
+ {
+  "key": "10.1039/d5ra09286h",
+  "id": "41550830",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "AgNP synthesis for SERS dyes and dye reduction; no disease."
+ },
+ {
+  "key": "10.1021/acs.nanolett.5c05478",
+  "id": "41562422",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Infectious",
+  "intent": "diagnostic",
+  "reason": "AI-SERS Vibrio typing for point-of-care infectious disease diagnostics."
+ },
+ {
+  "key": "10.1016/j.lssr.2025.11.013",
+  "id": "41565403",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Portable SERS blood biomarker monitoring for astronaut health; no disease."
+ },
+ {
+  "key": "10.1021/acssensors.5c04445",
+  "id": "41568619",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Quantitative SERS droplet deposition method; no disease context."
+ },
+ {
+  "key": "10.1021/acssensors.5c03836",
+  "id": "41568656",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "diagnostic",
+  "reason": "SERS urinary lactate enantiomeric excess for intestinal disease assessment."
+ },
+ {
+  "key": "10.1063/5.0304279",
+  "id": "41568797",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Drug-release modeling; SERS only complementary characterization, no disease."
+ },
+ {
+  "key": "10.1016/j.talanta.2026.129441",
+  "id": "41576579",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Methamphetamine immunoassay in sewage/water/saliva/serum; forensic."
+ },
+ {
+  "key": "10.1111/1541-4337.70403",
+  "id": "41578976",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Raman review for milk adulteration; food quality."
+ },
+ {
+  "key": "10.1021/acsanm.4c01444",
+  "id": "41583940",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Fentanyl capture/SERS; illicit drug/forensic, not clinical care."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c05756",
+  "id": "41587369",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Listeria in meat; food safety."
+ },
+ {
+  "key": "10.1039/d5an01043h",
+  "id": "41589465",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Micro/nanoplastics in vegetables; food safety."
+ },
+ {
+  "key": "10.1021/acssensors.5c04143",
+  "id": "41592231",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Wearable SERS for sweat/breath biomarkers; no disease context."
+ },
+ {
+  "key": "10.1016/j.talanta.2026.129456",
+  "id": "41605072",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Difenoconazole in tomatoes; food safety."
+ },
+ {
+  "key": "10.1021/acsami.5c22395",
+  "id": "41606435",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "C@TiO2 SERS/photocatalysis materials study; no disease."
+ },
+ {
+  "key": "10.1016/j.talanta.2026.129440",
+  "id": "41610529",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "AI-SERS on-site analysis review; general, no disease focus."
+ },
+ {
+  "key": "10.1002/adma.202515510",
+  "id": "41622843",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "In2O3 microcavity SERS biosensor; no disease context."
+ },
+ {
+  "key": "10.1016/j.jpha.2025.101349",
+  "id": "41626560",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Optical biosensor review; SERS one of many mechanisms, not SERS-focused."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c07045",
+  "id": "41637639",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "beta2AR allosteric ligand assay for drug discovery; no disease context."
+ },
+ {
+  "key": "10.1007/s00604-025-07829-z",
+  "id": "41642409",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "diagnostic",
+  "reason": "SERS POC determination of deltamethrin/metabolite for poisoning diagnosis."
+ },
+ {
+  "key": "10.1016/j.saa.2026.127579",
+  "id": "41678853",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "diagnostic",
+  "reason": "SERS detection of paraquat in plasma for poisoning diagnosis/treatment."
+ },
+ {
+  "key": "10.3390/s26030989",
+  "id": "41682506",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Broad NIRS/Raman review for food and health; SERS not primary."
+ },
+ {
+  "key": "10.1016/j.addr.2026.115810",
+  "id": "41692150",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Microfluidics for EVs review; SERS one of several optical techniques."
+ },
+ {
+  "key": "10.1186/s12951-026-04143-5",
+  "id": "41692759",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Oncology",
+  "intent": "other",
+  "reason": "SERS PARP1 trapping assay for screening clinically approved PARP inhibitors."
+ },
+ {
+  "key": "10.1021/acssensors.5c04741",
+  "id": "41698023",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "review",
+  "reason": "Review of multimodal SERS biosensing for biomarker detection and diagnostics."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c07212",
+  "id": "41699383",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "SERRS cytokine detection (IL-6/IL-1beta); no named disease or clinical condition."
+ },
+ {
+  "key": "10.1039/d5ay02098k",
+  "id": "41700848",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Silk residue immunoassay for artifacts; cultural heritage."
+ },
+ {
+  "key": "10.1080/17435889.2026.2629024",
+  "id": "41705412",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Au nanoisland photothermal/SERS on Vero cells; no human disease model."
+ },
+ {
+  "key": "10.1039/d5nr04376j",
+  "id": "41705787",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "PFAS detector review; environmental monitoring."
+ },
+ {
+  "key": "10.1039/d5nr04827c",
+  "id": "41705956",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "RGO-Ag nanowire SERS substrate; food/water/environment application, no disease."
+ },
+ {
+  "key": "10.1021/acs.analchem.5c08166",
+  "id": "41719051",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Malachite green in aquaculture water; aquaculture/environment."
+ },
+ {
+  "key": "10.1016/j.foodchem.2026.148429",
+  "id": "41719673",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Glucose detection in food; food safety."
+ },
+ {
+  "key": "10.1016/j.saa.2026.127610",
+  "id": "41722205",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Ag aerogel/ZIF-8 gas sensing of VOCs in air; environmental."
+ },
+ {
+  "key": "10.1016/j.jcis.2026.140137",
+  "id": "41722419",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Cu2O nanocube SERS substrate; general detection, no disease."
+ },
+ {
+  "key": "10.1016/j.jfp.2026.100729",
+  "id": "41722692",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Erythrosine in candy; food safety."
+ },
+ {
+  "key": "10.1016/j.ultsonch.2026.107777",
+  "id": "41723948",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Polysaccharide anti-GLMD study; SERS only structural characterization."
+ },
+ {
+  "key": "10.1021/acsomega.6c00157",
+  "id": "41726656",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Protein quantification by SERS (BSA); no disease context."
+ },
+ {
+  "key": "10.1021/acs.nanolett.5c05948",
+  "id": "41730517",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Synthetic breath VOC capture for diagnostics; no named disease, mouse fluid."
+ },
+ {
+  "key": "10.1039/d5lc01085c",
+  "id": "41738441",
+  "eligible": false,
+  "category": "non_sers",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "muPAD diagnostics review; SERS not a focus."
+ },
+ {
+  "key": "10.1016/j.saa.2026.127617",
+  "id": "41740401",
+  "eligible": false,
+  "category": "sers_no_human_disease",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Forensic blood species identification; not human disease."
+ },
+ {
+  "key": "10.1039/d5ay02128f",
+  "id": "41744328",
+  "eligible": false,
+  "category": "nonhuman_only",
+  "disease_system": "none",
+  "intent": "none",
+  "reason": "Sulfadimethoxine in milk/mutton; food safety."
+ },
+ {
+  "key": "10.1039/d5tb02751a",
+  "id": "41758348",
+  "eligible": true,
+  "category": "sers_human_disease",
+  "disease_system": "Other",
+  "intent": "review",
+  "reason": "SERS biosensing review toward clinical translation, quantitative diagnostics and POC testing."
+ }
+]

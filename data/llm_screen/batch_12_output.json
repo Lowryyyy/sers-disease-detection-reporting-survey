@@ -1,0 +1,848 @@
+[
+    {
+        "id":  "42272923",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "broad cancer nanotech review; SERS one of many modalities"
+    },
+    {
+        "id":  "37557063",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS antibiotic-metal complexation; in vitro antibacterial only"
+    },
+    {
+        "id":  "42937349",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS digital immunoassay of plasma cytokines in MDD patients"
+    },
+    {
+        "id":  "40892923",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "digital SERS enzyme assay in human CSF for dementia differentiation"
+    },
+    {
+        "id":  "41992279",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "smart contact-lens review; SERS only one diagnostic modality"
+    },
+    {
+        "id":  "42046341",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "trimodal SERS lateral-flow miRNA assay for cancer early diagnosis"
+    },
+    {
+        "id":  "37387227",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "drug-AgNP adsorption characterization; NSCLC only drug context"
+    },
+    {
+        "id":  "40715625",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS+ML diagnosis of peritoneal metastasis in gastric cancer patients"
+    },
+    {
+        "id":  "37793058",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS catalytic mechanism study; anticancer therapy only motivation"
+    },
+    {
+        "id":  "41512709",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "breast cancer protease biology review; no SERS"
+    },
+    {
+        "id":  "41756777",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS imaging of lysosomal pH during cancer cell invasion/metastasis"
+    },
+    {
+        "id":  "42218000",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "LC-MS-guided SERS serum metabolomics for Alzheimer disease"
+    },
+    {
+        "id":  "37366976",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "dopamine POC sensor; neuro/cardiovascular disease only closing motivation"
+    },
+    {
+        "id":  "38225756",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS nano-plasmonic sensing platform; no disease context"
+    },
+    {
+        "id":  "38075660",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "in vivo miR-21 SERS/PA imaging in tumor mice for cancer staging"
+    },
+    {
+        "id":  "38404336",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS microfluidic chip for NSCLC-associated miRNA detection"
+    },
+    {
+        "id":  "37703463",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "deep-learning SERS nucleic-acid assay validated on COVID-19 patients"
+    },
+    {
+        "id":  "39233482",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS droplet microfluidics for HER2 breast cancer exosomes; clinical samples"
+    },
+    {
+        "id":  "37607401",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS nanoplatform for H2S monitoring and DOX delivery in cancer cells"
+    },
+    {
+        "id":  "41603183",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "RSV biosensor systematic review; SERS only one modality"
+    },
+    {
+        "id":  "40308219",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "serum SERS+ML for multiple sclerosis diagnosis"
+    },
+    {
+        "id":  "36737140",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "CRISPR/Cas12a SERS assay for HBV DNA detection"
+    },
+    {
+        "id":  "37656042",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "flexible SERS biosensor for T1DM autoantibody biomarkers"
+    },
+    {
+        "id":  "IND609154034",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "intracellular H2S SERS probe; tumors only general motivation"
+    },
+    {
+        "id":  "37536108",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "AgNP SERS sensors for amyloid-beta aggregates in Alzheimer disease"
+    },
+    {
+        "id":  "40202797",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "sEV SERS assay; disease only generic, no named disease/clinical context"
+    },
+    {
+        "id":  "42613894",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "multiplex SERS immunoassay of cancer protein biomarkers"
+    },
+    {
+        "id":  "42843269",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS immunoassay for membrane proteins; no disease/clinical purpose"
+    },
+    {
+        "id":  "43097834",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS ONOO- probe applied to acetaminophen-induced hepatocellular injury"
+    },
+    {
+        "id":  "39866398",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS GSH detection review; disease links only general motivation"
+    },
+    {
+        "id":  "42574313",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS microneedles monitoring redox in IGT rat model during acupuncture"
+    },
+    {
+        "id":  "41100995",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "wearable sweat urea/lactate SERS patch; general wellness monitoring"
+    },
+    {
+        "id":  "42444903",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of SERS for respiratory virus detection and clinical translation"
+    },
+    {
+        "id":  "38466622",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "NIR plasmonic nanorattles for SERS imaging/photothermal therapy of cancer cells"
+    },
+    {
+        "id":  "41651244",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "TNBC drug-delivery study; SERS only for drug-loading characterization"
+    },
+    {
+        "id":  "IND609291939",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of SERS ALP biosensors for clinical diagnostics"
+    },
+    {
+        "id":  "41931248",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS biosensor for CTX-I osteoporosis biomarker in serum/urine"
+    },
+    {
+        "id":  "39962745",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "invited report on SERS for bacterial infection diagnostics"
+    },
+    {
+        "id":  "39161144",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "3D-printed cancer nanosensor review; SERS one of several modalities"
+    },
+    {
+        "id":  "38615459",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS EV integrin alpha6beta4 assay for breast cancer progression"
+    },
+    {
+        "id":  "38597213",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of SERS microdevices for disease IVD/POC diagnostics"
+    },
+    {
+        "id":  "38224075",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS microfluidic microbial quantification; no clinical/disease context"
+    },
+    {
+        "id":  "40101869",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "bioorthogonal SERS-bioluminescence imaging of TNBC metastasis in vivo"
+    },
+    {
+        "id":  "41277755",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "capillary SERS CRISPR/Cas13a assay for miR-221 in HCC patient serum"
+    },
+    {
+        "id":  "38748451",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS discrimination of clinical antibiotic-resistant strains from human urine"
+    },
+    {
+        "id":  "42424883",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "AI-Raman AST review; SERS only one of several Raman modalities"
+    },
+    {
+        "id":  "41979907",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "nanobiosensor/AI glycan-profiling review; SERS one of several modalities"
+    },
+    {
+        "id":  "40680353",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS biosensor for oral cancer diagnosis from breath/saliva"
+    },
+    {
+        "id":  "40552765",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "wearable SERS patch for prehospital acute myocardial infarction diagnosis"
+    },
+    {
+        "id":  "IND609240645",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "digital SERS serum diagnosis of rheumatoid arthritis"
+    },
+    {
+        "id":  "43120761",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "glucose SERS sensor in urine; no named disease/clinical context"
+    },
+    {
+        "id":  "39532023",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS prediction of neoadjuvant immunotherapy response in HNSCC patients"
+    },
+    {
+        "id":  "IND609306349",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS immunoassay for PSA in prostate cancer diagnostics"
+    },
+    {
+        "id":  "37569501",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "filtered-saliva SERS for oral cancer detection"
+    },
+    {
+        "id":  "39566779",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "urine metabolite/pH SERS; athlete/exercise monitoring, no disease context"
+    },
+    {
+        "id":  "36871528",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS nanotags for multiplex breast cancer biomarker grading in FFPE tissue"
+    },
+    {
+        "id":  "38134653",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS deep learning on patient serum for liver cancer detection"
+    },
+    {
+        "id":  "40349392",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "antifungal drug-AgNP SERS; in vitro Candida, no human disease context"
+    },
+    {
+        "id":  "39492140",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS microfluidic+ML phenotyping of clinical leukemia samples"
+    },
+    {
+        "id":  "40184880",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "AI bacterial diagnostics review; no SERS"
+    },
+    {
+        "id":  "39788668",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "IL-6 SERS aptasensor; inflammation only general motivation, spiked serum"
+    },
+    {
+        "id":  "42700637",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "EC-SERS microfluidic breast cancer miRNA panel; clinical serum"
+    },
+    {
+        "id":  "40090249",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS-AST for rapid clinical antibiotic susceptibility testing"
+    },
+    {
+        "id":  "41223498",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS detection of heart failure biomarkers in clinical blood"
+    },
+    {
+        "id":  "41740396",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "HDL/LDL profiling in clinical serum; CVD only background motivation"
+    },
+    {
+        "id":  "41265314",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "label-free SERS of salivary DNA for nasopharyngeal carcinoma screening"
+    },
+    {
+        "id":  "39252431",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "S. typhimurium SERS immunoassay; no human disease/clinical context"
+    },
+    {
+        "id":  "41600295",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "MOF-SERS review spanning agriculture/environment/biomedicine; not disease-focused"
+    },
+    {
+        "id":  "41746879",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "Raman CTC liquid-biopsy review; SERS one of several Raman techniques"
+    },
+    {
+        "id":  "41605081",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS pH/NTR needle probe; tumor hypoxia only motivation"
+    },
+    {
+        "id":  "38646710",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS substrate characterization; influenza A spike proteins as detection demo"
+    },
+    {
+        "id":  "41031851",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "composite hydrogel for SERS glucose monitoring and therapy of diabetic wounds"
+    },
+    {
+        "id":  "41249629",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS band assignment in human serum; no disease/clinical context"
+    },
+    {
+        "id":  "39277938",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS MIP assay for 5-HIAA, carcinoid tumor diagnosis biomarker"
+    },
+    {
+        "id":  "43025093",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "S. typhimurium SERS biosensor; no human disease/clinical context"
+    },
+    {
+        "id":  "40747940",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS aptasensor for Abeta40 in blood for Alzheimer screening"
+    },
+    {
+        "id":  "37677106",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "multicolor SERS tracking of nanoparticle delivery in tumor models"
+    },
+    {
+        "id":  "41243830",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS multiplex EV-biomarker assay for high-grade serous ovarian cancer"
+    },
+    {
+        "id":  "36909299",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS immunomagnetic assay for rapid H5N1 influenza diagnosis"
+    },
+    {
+        "id":  "40749509",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "tear glucose/pH SERS patch; no named disease/clinical context"
+    },
+    {
+        "id":  "38647233",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of SERS for uremic toxin monitoring in CKD/ESKD"
+    },
+    {
+        "id":  "38617613",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS substrate for uric acid/hyperuricemia detection in tears"
+    },
+    {
+        "id":  "41641524",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "MIP sensor review for ACS biomarkers; no SERS"
+    },
+    {
+        "id":  "41652548",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS uric acid assay in urine for gout/preeclampsia/kidney disorders"
+    },
+    {
+        "id":  "42010926",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS+ML quantification of 12 serum tumor biomarkers"
+    },
+    {
+        "id":  "41151419",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "nanozyme SERS sensor for VEGF in diabetic retinopathy model"
+    },
+    {
+        "id":  "42257285",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "high-throughput SERS of uremic metabolites in kidney failure patients"
+    },
+    {
+        "id":  "41247489",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "ratiometric SERS nanoprobe for VCAM-1 mRNA in atherosclerosis model"
+    },
+    {
+        "id":  "41207163",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of AI-SERS for clinical cancer diagnosis and therapy monitoring"
+    },
+    {
+        "id":  "40460566",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of ML-enhanced SERS diagnostics for human disease"
+    },
+    {
+        "id":  "41177004",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS seminal-plasma EV platform for azoospermia subtyping"
+    },
+    {
+        "id":  "42150257",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "feature-extracted SERS+DL screening of COVID-19 inpatients"
+    },
+    {
+        "id":  "40221192",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "AuAg nanoplate SERS substrate for chemical sensing/cell imaging; no disease context"
+    },
+    {
+        "id":  "40728278",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "CRISPR/Cas13a SERS lateral-flow assay for SARS-CoV-2; clinical validation"
+    },
+    {
+        "id":  "42033440",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "melanoma imaging scoping review; SERS one of 11 modalities"
+    },
+    {
+        "id":  "38262293",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "MSPE-SERS TDM of carbamazepine/clozapine in human serum"
+    },
+    {
+        "id":  "40252376",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS nanozyme sensor for D-amino acids in gastric cancer biofluids"
+    },
+    {
+        "id":  "42416720",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "Ag nanoflower SERS substrate for S. aureus; no clinical context"
+    },
+    {
+        "id":  "42766250",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "osteoarthritis systems-biology/nanomedicine roadmap; SERS only one component"
+    },
+    {
+        "id":  "41317171",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS nanoprobes for multiplex DNA detection incl. ApoE genotyping in Alzheimer risk"
+    },
+    {
+        "id":  "42764002",
+        "eligible":  false,
+        "category":  "nonhuman_only",
+        "reason":  "PFOA SERS sensor for environmental/fabric samples"
+    },
+    {
+        "id":  "37037174",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "sweat uric acid SERS; general healthcare monitoring, no disease context"
+    },
+    {
+        "id":  "38692050",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS tags tracking oral nanoparticle biodistribution in IBD models"
+    },
+    {
+        "id":  "42753451",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "chiral SERS bacterial detection/sterilization; no named disease or clinical context"
+    },
+    {
+        "id":  "37366648",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS mapping of nanoparticle localization in glioblastoma spheroids"
+    },
+    {
+        "id":  "40466446",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "glucose colorimetric/SERS sensor in saliva/urine; no named disease context"
+    },
+    {
+        "id":  "42691474",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of SERS for human-relevant virus detection"
+    },
+    {
+        "id":  "38150965",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "C. jejuni aptasensor; GI disease only one-line motivation"
+    },
+    {
+        "id":  "42054956",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS+deep learning differential diagnosis of ankylosing spondylitis vs osteoarthritis"
+    },
+    {
+        "id":  "IND609302549",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "aptamer-biosensor SARS-CoV-2 meta-analysis; SERS one of several platforms"
+    },
+    {
+        "id":  "40158313",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS bacterial discrimination/inactivation validated in human blood"
+    },
+    {
+        "id":  "39557950",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "Raman/SERS intracellular cholesterol in Niemann-Pick type C patient fibroblasts"
+    },
+    {
+        "id":  "42161118",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "exosomal biomarker biosensing review; SERS one of several modalities"
+    },
+    {
+        "id":  "40587908",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "drug-DNA binding mechanism study; cancer only drug context"
+    },
+    {
+        "id":  "41654008",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "phosphatase optical-biosensor review; SERS one of several modalities"
+    },
+    {
+        "id":  "41972604",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "isomeric SERS reporters for respiratory pathogen screening in clinical swabs"
+    },
+    {
+        "id":  "41883383",
+        "eligible":  false,
+        "category":  "nonhuman_only",
+        "reason":  "clinical isolates used for environmental ARB exposure surveillance"
+    },
+    {
+        "id":  "39030015",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "AuAg SERS assay for SARS-CoV-2 spike protein detection"
+    },
+    {
+        "id":  "42966518",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "Raman glioma diagnosis review; SERS one of several Raman modalities"
+    },
+    {
+        "id":  "40556875",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS/fluorescence study of stem-cell differentiation; no disease context"
+    },
+    {
+        "id":  "40525845",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "plasmonic ELISA review; SERS one of several emerging modalities"
+    },
+    {
+        "id":  "38138429",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "urine glucose SERS assay; diabetes only closing motivation"
+    },
+    {
+        "id":  "38436691",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS-HCR assay for HCV nucleic acid in hepatitis C diagnosis"
+    },
+    {
+        "id":  "38861826",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS serum + deep learning for systemic lupus erythematosus screening"
+    },
+    {
+        "id":  "38110769",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "Au nano-cone SERS for miR-21 in lymphoma patient serum"
+    },
+    {
+        "id":  "39924743",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "AI-SERS fingerprints for liver injury diagnosis and staging"
+    },
+    {
+        "id":  "42788327",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "cancer nanotheranostics review; SERS only one component"
+    },
+    {
+        "id":  "42445972",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "triple-mode SERS aptasensor for cardiac troponin I in AMI diagnosis"
+    },
+    {
+        "id":  "37358295",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "label-free SERS nanoprobe for cell/bacteria profiling; no disease context"
+    },
+    {
+        "id":  "42631167",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "TR-EC-SERS detection of P. aeruginosa pyocyanin for infection diagnosis"
+    },
+    {
+        "id":  "37476064",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS blood-drop diagnosis of atherosclerosis in ApoE-KO mouse model"
+    },
+    {
+        "id":  "37452161",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS DNA profiling to classify melanoma/colon tumor subtypes"
+    },
+    {
+        "id":  "42240411",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "multiplex SERS gout biomarker panel in human sweat"
+    },
+    {
+        "id":  "39180589",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS norovirus detection in clinical samples"
+    },
+    {
+        "id":  "36915228",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "DNA-guided plasmonic SERS assay for miRNA-155; cancer only closing motivation"
+    },
+    {
+        "id":  "42246243",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of SERS for dermatological disease diagnostics"
+    },
+    {
+        "id":  "37189565",
+        "eligible":  false,
+        "category":  "non_sers",
+        "reason":  "electrochemical IL-8 immunosensor; SERS only background mention"
+    },
+    {
+        "id":  "37499496",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "colorimetric/SERS immunochromatographic assay for monkeypox virus"
+    },
+    {
+        "id":  "42109240",
+        "eligible":  false,
+        "category":  "sers_no_human_disease",
+        "reason":  "SERS MDA probe for cellular oxidative stress; no disease context"
+    },
+    {
+        "id":  "42352905",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "SERS serum analysis of Crohns disease patients vs controls"
+    },
+    {
+        "id":  "40154051",
+        "eligible":  true,
+        "category":  "sers_human_disease",
+        "reason":  "review of SERS for antimicrobial therapeutic drug monitoring"
+    }
+]
