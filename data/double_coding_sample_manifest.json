@@ -1,0 +1,8 @@
+{
+  "corpus_sha256": "54fb1a6ac1f6ea17fd20803af423502f4e0506c4c20a605f3ceddf69eb41f642",
+  "corpus_rows": 2206,
+  "n_sample": 108,
+  "sample_ids_sha256": "16d42c225fc95757cfc79465edbc3ed2829a9cdc3d666911b7643e50aa47901f",
+  "seed": 20261221,
+  "frozen": true
+}

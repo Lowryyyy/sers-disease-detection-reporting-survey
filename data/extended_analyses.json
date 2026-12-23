@@ -1,0 +1,1219 @@
+{
+ "format_shares_primary": {
+  "labeled": {
+   "k": 495,
+   "n": 1354,
+   "pct": 36.6,
+   "ci95": [
+    34.0,
+    39.2
+   ]
+  },
+  "label-free": {
+   "k": 246,
+   "n": 1354,
+   "pct": 18.2,
+   "ci95": [
+    16.2,
+    20.3
+   ]
+  },
+  "mixed": {
+   "k": 33,
+   "n": 1354,
+   "pct": 2.4,
+   "ci95": [
+    1.7,
+    3.4
+   ]
+  },
+  "undetermined": {
+   "k": 580,
+   "n": 1354,
+   "pct": 42.8,
+   "ci95": [
+    40.2,
+    45.5
+   ]
+  }
+ },
+ "reporting_primary": {
+  "metric_reported": {
+   "k": 481,
+   "n": 1354,
+   "pct": 35.5,
+   "ci95": [
+    33.0,
+    38.1
+   ]
+  },
+  "lod_reported": {
+   "k": 529,
+   "n": 1354,
+   "pct": 39.1,
+   "ci95": [
+    36.5,
+    41.7
+   ]
+  },
+  "validation_any": {
+   "k": 84,
+   "n": 1354,
+   "pct": 6.2,
+   "ci95": [
+    5.0,
+    7.6
+   ]
+  },
+  "validation_external": {
+   "k": 27,
+   "n": 1354,
+   "pct": 2.0,
+   "ci95": [
+    1.4,
+    2.9
+   ]
+  },
+  "validation_internal": {
+   "k": 67,
+   "n": 1354,
+   "pct": 4.9,
+   "ci95": [
+    3.9,
+    6.2
+   ]
+  },
+  "reference_standard": {
+   "k": 323,
+   "n": 1354,
+   "pct": 23.9,
+   "ci95": [
+    21.7,
+    26.2
+   ]
+  },
+  "internal_standard": {
+   "k": 71,
+   "n": 1354,
+   "pct": 5.2,
+   "ci95": [
+    4.2,
+    6.6
+   ]
+  },
+  "rsd_reported": {
+   "k": 262,
+   "n": 1354,
+   "pct": 19.4,
+   "ci95": [
+    17.3,
+    21.5
+   ]
+  },
+  "blinded": {
+   "k": 22,
+   "n": 1354,
+   "pct": 1.6,
+   "ci95": [
+    1.1,
+    2.4
+   ]
+  },
+  "ci_reported": {
+   "k": 9,
+   "n": 1354,
+   "pct": 0.7,
+   "ci95": [
+    0.4,
+    1.3
+   ]
+  },
+  "preprocessing_reported": {
+   "k": 89,
+   "n": 1354,
+   "pct": 6.6,
+   "ci95": [
+    5.4,
+    8.0
+   ]
+  },
+  "sample_size_mentioned": {
+   "k": 131,
+   "n": 1354,
+   "pct": 9.7,
+   "ci95": [
+    8.2,
+    11.4
+   ]
+  }
+ },
+ "reporting_diagnostic": {
+  "metric_reported": {
+   "k": 436,
+   "n": 1129,
+   "pct": 38.6,
+   "ci95": [
+    35.8,
+    41.5
+   ]
+  },
+  "lod_reported": {
+   "k": 465,
+   "n": 1129,
+   "pct": 41.2,
+   "ci95": [
+    38.4,
+    44.1
+   ]
+  },
+  "validation_any": {
+   "k": 80,
+   "n": 1129,
+   "pct": 7.1,
+   "ci95": [
+    5.7,
+    8.7
+   ]
+  },
+  "validation_external": {
+   "k": 25,
+   "n": 1129,
+   "pct": 2.2,
+   "ci95": [
+    1.5,
+    3.2
+   ]
+  },
+  "validation_internal": {
+   "k": 64,
+   "n": 1129,
+   "pct": 5.7,
+   "ci95": [
+    4.5,
+    7.2
+   ]
+  },
+  "reference_standard": {
+   "k": 289,
+   "n": 1129,
+   "pct": 25.6,
+   "ci95": [
+    23.1,
+    28.2
+   ]
+  },
+  "internal_standard": {
+   "k": 55,
+   "n": 1129,
+   "pct": 4.9,
+   "ci95": [
+    3.8,
+    6.3
+   ]
+  },
+  "rsd_reported": {
+   "k": 227,
+   "n": 1129,
+   "pct": 20.1,
+   "ci95": [
+    17.9,
+    22.5
+   ]
+  },
+  "blinded": {
+   "k": 19,
+   "n": 1129,
+   "pct": 1.7,
+   "ci95": [
+    1.1,
+    2.6
+   ]
+  },
+  "ci_reported": {
+   "k": 9,
+   "n": 1129,
+   "pct": 0.8,
+   "ci95": [
+    0.4,
+    1.5
+   ]
+  },
+  "preprocessing_reported": {
+   "k": 72,
+   "n": 1129,
+   "pct": 6.4,
+   "ci95": [
+    5.1,
+    8.0
+   ]
+  },
+  "sample_size_mentioned": {
+   "k": 107,
+   "n": 1129,
+   "pct": 9.5,
+   "ci95": [
+    7.9,
+    11.3
+   ]
+  }
+ },
+ "clinical_specimen": {
+  "k": 903,
+  "n": 1354,
+  "pct": 66.7,
+  "ci95": [
+   64.1,
+   69.2
+  ]
+ },
+ "cascade": [
+  {
+   "stage": "base",
+   "k": 1129,
+   "n": 1129,
+   "pct_of_base": 100.0,
+   "ci95": [
+    99.7,
+    100.0
+   ]
+  },
+  {
+   "stage": "clinical",
+   "k": 787,
+   "n": 1129,
+   "pct_of_base": 69.7,
+   "ci95": [
+    67.0,
+    72.3
+   ]
+  },
+  {
+   "stage": "metric",
+   "k": 341,
+   "n": 1129,
+   "pct_of_base": 30.2,
+   "ci95": [
+    27.6,
+    32.9
+   ]
+  },
+  {
+   "stage": "reference",
+   "k": 90,
+   "n": 1129,
+   "pct_of_base": 8.0,
+   "ci95": [
+    6.5,
+    9.7
+   ]
+  },
+  {
+   "stage": "validation",
+   "k": 14,
+   "n": 1129,
+   "pct_of_base": 1.2,
+   "ci95": [
+    0.7,
+    2.1
+   ]
+  }
+ ],
+ "external_validation": {
+  "k": 22,
+  "n": 1129,
+  "pct": 1.9,
+  "ci95": [
+   1.3,
+   2.9
+  ]
+ },
+ "fulltext": {
+  "n_retrieved": 332,
+  "n_sampled": 333,
+  "rows": [
+   {
+    "item": "metric_reported",
+    "abstract": {
+     "k": 128,
+     "pct": 38.6,
+     "ci95": [
+      33.5,
+      43.9
+     ]
+    },
+    "fulltext": {
+     "k": 251,
+     "pct": 75.6,
+     "ci95": [
+      70.7,
+      79.9
+     ]
+    },
+    "diff_pp": 37.0,
+    "mcnemar_p": 6.139234950382771e-32
+   },
+   {
+    "item": "lod_reported",
+    "abstract": {
+     "k": 94,
+     "pct": 28.3,
+     "ci95": [
+      23.7,
+      33.4
+     ]
+    },
+    "fulltext": {
+     "k": 198,
+     "pct": 59.6,
+     "ci95": [
+      54.3,
+      64.8
+     ]
+    },
+    "diff_pp": 31.3,
+    "mcnemar_p": 3.62814386643445e-29
+   },
+   {
+    "item": "validation_any",
+    "abstract": {
+     "k": 27,
+     "pct": 8.1,
+     "ci95": [
+      5.6,
+      11.6
+     ]
+    },
+    "fulltext": {
+     "k": 147,
+     "pct": 44.3,
+     "ci95": [
+      39.0,
+      49.7
+     ]
+    },
+    "diff_pp": 36.1,
+    "mcnemar_p": 1.504632769052528e-36
+   },
+   {
+    "item": "validation_external",
+    "abstract": {
+     "k": 11,
+     "pct": 3.3,
+     "ci95": [
+      1.9,
+      5.8
+     ]
+    },
+    "fulltext": {
+     "k": 56,
+     "pct": 16.9,
+     "ci95": [
+      13.2,
+      21.3
+     ]
+    },
+    "diff_pp": 13.6,
+    "mcnemar_p": 4.355626970209414e-12
+   },
+   {
+    "item": "validation_internal",
+    "abstract": {
+     "k": 20,
+     "pct": 6.0,
+     "ci95": [
+      3.9,
+      9.1
+     ]
+    },
+    "fulltext": {
+     "k": 128,
+     "pct": 38.6,
+     "ci95": [
+      33.5,
+      43.9
+     ]
+    },
+    "diff_pp": 32.5,
+    "mcnemar_p": 6.162975822039155e-33
+   },
+   {
+    "item": "reference_standard",
+    "abstract": {
+     "k": 93,
+     "pct": 28.0,
+     "ci95": [
+      23.5,
+      33.1
+     ]
+    },
+    "fulltext": {
+     "k": 291,
+     "pct": 87.7,
+     "ci95": [
+      83.7,
+      90.8
+     ]
+    },
+    "diff_pp": 59.6,
+    "mcnemar_p": 1.445392669025426e-54
+   },
+   {
+    "item": "internal_standard",
+    "abstract": {
+     "k": 4,
+     "pct": 1.2,
+     "ci95": [
+      0.5,
+      3.1
+     ]
+    },
+    "fulltext": {
+     "k": 51,
+     "pct": 15.4,
+     "ci95": [
+      11.9,
+      19.6
+     ]
+    },
+    "diff_pp": 14.2,
+    "mcnemar_p": 1.4210854715202004e-14
+   },
+   {
+    "item": "rsd_reported",
+    "abstract": {
+     "k": 54,
+     "pct": 16.3,
+     "ci95": [
+      12.7,
+      20.6
+     ]
+    },
+    "fulltext": {
+     "k": 253,
+     "pct": 76.2,
+     "ci95": [
+      71.3,
+      80.5
+     ]
+    },
+    "diff_pp": 59.9,
+    "mcnemar_p": 5.58525733587864e-56
+   },
+   {
+    "item": "ci_reported",
+    "abstract": {
+     "k": 3,
+     "pct": 0.9,
+     "ci95": [
+      0.3,
+      2.6
+     ]
+    },
+    "fulltext": {
+     "k": 32,
+     "pct": 9.6,
+     "ci95": [
+      6.9,
+      13.3
+     ]
+    },
+    "diff_pp": 8.7,
+    "mcnemar_p": 3.725290298461914e-09
+   },
+   {
+    "item": "blinded",
+    "abstract": {
+     "k": 7,
+     "pct": 2.1,
+     "ci95": [
+      1.0,
+      4.3
+     ]
+    },
+    "fulltext": {
+     "k": 35,
+     "pct": 10.5,
+     "ci95": [
+      7.7,
+      14.3
+     ]
+    },
+    "diff_pp": 8.4,
+    "mcnemar_p": 2.463348209857941e-07
+   },
+   {
+    "item": "preprocessing_reported",
+    "abstract": {
+     "k": 19,
+     "pct": 5.7,
+     "ci95": [
+      3.7,
+      8.8
+     ]
+    },
+    "fulltext": {
+     "k": 240,
+     "pct": 72.3,
+     "ci95": [
+      67.2,
+      76.8
+     ]
+    },
+    "diff_pp": 66.6,
+    "mcnemar_p": 3.32344871101593e-65
+   },
+   {
+    "item": "sample_size_mentioned",
+    "abstract": {
+     "k": 36,
+     "pct": 10.8,
+     "ci95": [
+      7.9,
+      14.6
+     ]
+    },
+    "fulltext": {
+     "k": 210,
+     "pct": 63.3,
+     "ci95": [
+      57.9,
+      68.3
+     ]
+    },
+    "diff_pp": 52.4,
+    "mcnemar_p": 3.695932450674364e-51
+   }
+  ]
+ },
+ "reporting_score": {
+  "overall": {
+   "n": 1354,
+   "mean": 1.55,
+   "sd": 1.23,
+   "median": 1.0,
+   "q1": 1.0,
+   "q3": 2.0,
+   "dist": {
+    "0": 262,
+    "1": 485,
+    "2": 349,
+    "3": 162,
+    "4": 63,
+    "5": 25,
+    "6": 7,
+    "7": 1
+   }
+  },
+  "by_format": {
+   "labeled": {
+    "n": 495,
+    "mean": 1.56,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0
+   },
+   "label-free": {
+    "n": 246,
+    "mean": 1.58,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0
+   },
+   "mixed": {
+    "n": 33,
+    "mean": 1.21,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0
+   },
+   "undetermined": {
+    "n": 580,
+    "mean": 1.54,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0
+   }
+  },
+  "by_intent": {
+   "diagnostic": {
+    "n": 1129,
+    "mean": 1.64,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0
+   },
+   "other": {
+    "n": 225,
+    "mean": 1.1,
+    "median": 1.0,
+    "q1": 0.0,
+    "q3": 2.0
+   }
+  },
+  "fulltext": {
+   "n": 332,
+   "n_items": 12,
+   "mean": 5.7,
+   "sd": 2.09,
+   "median": 6.0,
+   "q1": 4.0,
+   "q3": 7.0,
+   "paired_abstract": {
+    "n_items": 12,
+    "mean": 1.49,
+    "median": 1.0
+   }
+  }
+ },
+ "reliability_fresh": {
+  "n": 120,
+  "agreement": [
+   {
+    "label": "recognition_format",
+    "n": 120,
+    "k_EF": 0.903,
+    "agree_EF_%": 94.2,
+    "k_rule_E": 0.396,
+    "k_rule_F": 0.435,
+    "agree_rule_E_%": 55.0,
+    "agree_rule_F_%": 58.3
+   },
+   {
+    "label": "recognition_element",
+    "n": 120,
+    "k_EF": 0.949,
+    "agree_EF_%": 97.5,
+    "k_rule_E": 0.1,
+    "k_rule_F": 0.093,
+    "agree_rule_E_%": 27.5,
+    "agree_rule_F_%": 27.5
+   },
+   {
+    "label": "intent",
+    "n": 120,
+    "k_EF": 0.955,
+    "agree_EF_%": 98.3,
+    "k_rule_E": 0.616,
+    "k_rule_F": 0.607,
+    "agree_rule_E_%": 84.2,
+    "agree_rule_F_%": 84.2
+   },
+   {
+    "label": "metric_reported",
+    "n": 120,
+    "k_EF": 0.925,
+    "agree_EF_%": 97.5,
+    "k_rule_E": 0.583,
+    "k_rule_F": 0.612,
+    "agree_rule_E_%": 83.3,
+    "agree_rule_F_%": 84.2,
+    "coder_E_%": 20.0,
+    "coder_F_%": 22.5,
+    "rule_%": 33.3,
+    "rule_k": 0.583,
+    "k_rule_mean": 0.597,
+    "k_rule_range": "0.58–0.61"
+   },
+   {
+    "label": "lod_reported",
+    "n": 120,
+    "k_EF": 0.983,
+    "agree_EF_%": 99.2,
+    "k_rule_E": 0.897,
+    "k_rule_F": 0.88,
+    "agree_rule_E_%": 95.0,
+    "agree_rule_F_%": 94.2,
+    "coder_E_%": 40.8,
+    "coder_F_%": 41.7,
+    "rule_%": 40.8,
+    "rule_k": 0.897,
+    "k_rule_mean": 0.889,
+    "k_rule_range": "0.88–0.90"
+   },
+   {
+    "label": "validation_any",
+    "n": 120,
+    "k_EF": 0.937,
+    "agree_EF_%": 99.2,
+    "k_rule_E": 0.645,
+    "k_rule_F": 0.697,
+    "agree_rule_E_%": 95.8,
+    "agree_rule_F_%": 96.7,
+    "coder_E_%": 7.5,
+    "coder_F_%": 6.7,
+    "rule_%": 5.0,
+    "rule_k": 0.645,
+    "k_rule_mean": 0.671,
+    "k_rule_range": "0.65–0.70"
+   },
+   {
+    "label": "validation_external",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 0.663,
+    "k_rule_F": 0.663,
+    "agree_rule_E_%": 99.2,
+    "agree_rule_F_%": 99.2,
+    "coder_E_%": 0.8,
+    "coder_F_%": 0.8,
+    "rule_%": 1.7,
+    "rule_k": 0.663,
+    "k_rule_mean": 0.663,
+    "k_rule_range": "0.66–0.66"
+   },
+   {
+    "label": "validation_internal",
+    "n": 120,
+    "k_EF": 0.937,
+    "agree_EF_%": 99.2,
+    "k_rule_E": 0.597,
+    "k_rule_F": 0.651,
+    "agree_rule_E_%": 95.8,
+    "agree_rule_F_%": 96.7,
+    "coder_E_%": 7.5,
+    "coder_F_%": 6.7,
+    "rule_%": 3.3,
+    "rule_k": 0.597,
+    "k_rule_mean": 0.624,
+    "k_rule_range": "0.60–0.65"
+   },
+   {
+    "label": "reference_standard",
+    "n": 120,
+    "k_EF": 0.891,
+    "agree_EF_%": 98.3,
+    "k_rule_E": 0.354,
+    "k_rule_F": 0.314,
+    "agree_rule_E_%": 84.2,
+    "agree_rule_F_%": 82.5,
+    "coder_E_%": 7.5,
+    "coder_F_%": 9.2,
+    "rule_%": 20.0,
+    "rule_k": 0.354,
+    "k_rule_mean": 0.334,
+    "k_rule_range": "0.31–0.35"
+   },
+   {
+    "label": "internal_standard",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 0.792,
+    "k_rule_F": 0.792,
+    "agree_rule_E_%": 98.3,
+    "agree_rule_F_%": 98.3,
+    "coder_E_%": 5.0,
+    "coder_F_%": 5.0,
+    "rule_%": 3.3,
+    "rule_k": 0.792,
+    "k_rule_mean": 0.792,
+    "k_rule_range": "0.79–0.79"
+   },
+   {
+    "label": "rsd_reported",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 0.77,
+    "k_rule_F": 0.77,
+    "agree_rule_E_%": 92.5,
+    "agree_rule_F_%": 92.5,
+    "coder_E_%": 17.5,
+    "coder_F_%": 17.5,
+    "rule_%": 23.3,
+    "rule_k": 0.77,
+    "k_rule_mean": 0.77,
+    "k_rule_range": "0.77–0.77"
+   },
+   {
+    "label": "blinded",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 1.0,
+    "k_rule_F": 1.0,
+    "agree_rule_E_%": 100.0,
+    "agree_rule_F_%": 100.0,
+    "coder_E_%": 1.7,
+    "coder_F_%": 1.7,
+    "rule_%": 1.7,
+    "rule_k": 1.0,
+    "k_rule_mean": 1.0,
+    "k_rule_range": "1.00–1.00"
+   },
+   {
+    "label": "ci_reported",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 1.0,
+    "k_rule_F": 1.0,
+    "agree_rule_E_%": 100.0,
+    "agree_rule_F_%": 100.0,
+    "coder_E_%": 0.0,
+    "coder_F_%": 0.0,
+    "rule_%": 0.0,
+    "rule_k": 1.0,
+    "k_rule_mean": 1.0,
+    "k_rule_range": "1.00–1.00"
+   },
+   {
+    "label": "preprocessing_reported",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 0.211,
+    "k_rule_F": 0.211,
+    "agree_rule_E_%": 94.2,
+    "agree_rule_F_%": 94.2,
+    "coder_E_%": 0.8,
+    "coder_F_%": 0.8,
+    "rule_%": 6.7,
+    "rule_k": 0.211,
+    "k_rule_mean": 0.211,
+    "k_rule_range": "0.21–0.21"
+   },
+   {
+    "label": "sample_size_mentioned",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 0.282,
+    "k_rule_F": 0.282,
+    "agree_rule_E_%": 87.5,
+    "agree_rule_F_%": 87.5,
+    "coder_E_%": 11.7,
+    "coder_F_%": 11.7,
+    "rule_%": 7.5,
+    "rule_k": 0.282,
+    "k_rule_mean": 0.282,
+    "k_rule_range": "0.28–0.28"
+   },
+   {
+    "label": "clinical_specimen",
+    "n": 120,
+    "k_EF": 1.0,
+    "agree_EF_%": 100.0,
+    "k_rule_E": 0.463,
+    "k_rule_F": 0.463,
+    "agree_rule_E_%": 71.7,
+    "agree_rule_F_%": 71.7,
+    "coder_E_%": 41.7,
+    "coder_F_%": 41.7,
+    "rule_%": 66.7,
+    "rule_k": 0.463,
+    "k_rule_mean": 0.463,
+    "k_rule_range": "0.46–0.46"
+   }
+  ],
+  "calibration": {
+   "n_rule_undetermined": 56,
+   "E": {
+    "label-free": 39,
+    "labeled": 10,
+    "undetermined": 7
+   },
+   "F": {
+    "label-free": 37,
+    "undetermined": 10,
+    "labeled": 9
+   },
+   "both_label_free": 37,
+   "label_free_share_E": 0.696,
+   "label_free_share_F": 0.661,
+   "consensus_n": 113,
+   "consensus_dist": {
+    "label-free": 55,
+    "labeled": 47,
+    "undetermined": 8,
+    "mixed": 3
+   }
+  },
+  "coder_based_format": {
+   "E": {
+    "n": 107,
+    "label-free": {
+     "n": 58,
+     "metric_%": 50.0,
+     "lod_%": 34.5,
+     "validation_any_%": 6.9
+    },
+    "labeled": {
+     "n": 49,
+     "metric_%": 18.4,
+     "lod_%": 55.1,
+     "validation_any_%": 2.0
+    }
+   },
+   "F": {
+    "n": 104,
+    "label-free": {
+     "n": 55,
+     "metric_%": 50.9,
+     "lod_%": 32.7,
+     "validation_any_%": 7.3
+    },
+    "labeled": {
+     "n": 49,
+     "metric_%": 16.3,
+     "lod_%": 57.1,
+     "validation_any_%": 2.0
+    }
+   }
+  },
+  "coder_rates": {
+   "metric_reported": {
+    "E": 20.0,
+    "F": 22.5,
+    "mean": 21.2,
+    "rule": 33.3
+   },
+   "lod_reported": {
+    "E": 40.8,
+    "F": 41.7,
+    "mean": 41.2,
+    "rule": 40.8
+   },
+   "validation_any": {
+    "E": 7.5,
+    "F": 6.7,
+    "mean": 7.1,
+    "rule": 5.0
+   },
+   "validation_external": {
+    "E": 0.8,
+    "F": 0.8,
+    "mean": 0.8,
+    "rule": 1.7
+   },
+   "validation_internal": {
+    "E": 7.5,
+    "F": 6.7,
+    "mean": 7.1,
+    "rule": 3.3
+   },
+   "reference_standard": {
+    "E": 7.5,
+    "F": 9.2,
+    "mean": 8.4,
+    "rule": 20.0
+   },
+   "internal_standard": {
+    "E": 5.0,
+    "F": 5.0,
+    "mean": 5.0,
+    "rule": 3.3
+   },
+   "rsd_reported": {
+    "E": 17.5,
+    "F": 17.5,
+    "mean": 17.5,
+    "rule": 23.3
+   },
+   "blinded": {
+    "E": 1.7,
+    "F": 1.7,
+    "mean": 1.7,
+    "rule": 1.7
+   },
+   "ci_reported": {
+    "E": 0.0,
+    "F": 0.0,
+    "mean": 0.0,
+    "rule": 0.0
+   },
+   "preprocessing_reported": {
+    "E": 0.8,
+    "F": 0.8,
+    "mean": 0.8,
+    "rule": 6.7
+   },
+   "sample_size_mentioned": {
+    "E": 11.7,
+    "F": 11.7,
+    "mean": 11.7,
+    "rule": 7.5
+   }
+  }
+ },
+ "earlier_round_CD": {
+  "n": 62,
+  "items": [
+   {
+    "item": "metric_reported",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 0.567,
+    "k_rule_D": 0.567,
+    "coderC_%": 25.8,
+    "coderD_%": 25.8
+   },
+   {
+    "item": "lod_reported",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 0.934,
+    "k_rule_D": 0.934,
+    "coderC_%": 41.9,
+    "coderD_%": 41.9
+   },
+   {
+    "item": "validation_any",
+    "n": 62,
+    "k_CD": 0.9,
+    "agree_CD_%": 98.4,
+    "k_rule_C": 0.9,
+    "k_rule_D": 0.782,
+    "coderC_%": 9.7,
+    "coderD_%": 8.1
+   },
+   {
+    "item": "validation_external",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 1.0,
+    "k_rule_D": 1.0,
+    "coderC_%": 1.6,
+    "coderD_%": 1.6
+   },
+   {
+    "item": "validation_internal",
+    "n": 62,
+    "k_CD": 0.9,
+    "agree_CD_%": 98.4,
+    "k_rule_C": 0.9,
+    "k_rule_D": 0.782,
+    "coderC_%": 9.7,
+    "coderD_%": 8.1
+   },
+   {
+    "item": "reference_standard",
+    "n": 62,
+    "k_CD": 0.914,
+    "agree_CD_%": 98.4,
+    "k_rule_C": 0.312,
+    "k_rule_D": 0.259,
+    "coderC_%": 11.3,
+    "coderD_%": 9.7
+   },
+   {
+    "item": "internal_standard",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 1.0,
+    "k_rule_D": 1.0,
+    "coderC_%": 8.1,
+    "coderD_%": 8.1
+   },
+   {
+    "item": "rsd_reported",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 0.857,
+    "k_rule_D": 0.857,
+    "coderC_%": 11.3,
+    "coderD_%": 11.3
+   },
+   {
+    "item": "blinded",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 1.0,
+    "k_rule_D": 1.0,
+    "coderC_%": 0.0,
+    "coderD_%": 0.0
+   },
+   {
+    "item": "ci_reported",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 1.0,
+    "k_rule_D": 1.0,
+    "coderC_%": 0.0,
+    "coderD_%": 0.0
+   },
+   {
+    "item": "preprocessing_reported",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 0.0,
+    "k_rule_D": 0.0,
+    "coderC_%": 0.0,
+    "coderD_%": 0.0
+   },
+   {
+    "item": "sample_size_mentioned",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 0.371,
+    "k_rule_D": 0.371,
+    "coderC_%": 16.1,
+    "coderD_%": 16.1
+   },
+   {
+    "item": "clinical_specimen",
+    "n": 62,
+    "k_CD": 1.0,
+    "agree_CD_%": 100.0,
+    "k_rule_C": 0.609,
+    "k_rule_D": 0.609,
+    "coderC_%": 51.6,
+    "coderD_%": 51.6
+   }
+  ]
+ },
+ "screening_validation": {
+  "pre_adjudication_included": {
+   "n": 200,
+   "ineligible": 37,
+   "ineligible_%": 18.5,
+   "ineligible_retained_in_final": 0,
+   "eligible_retained_in_final": 138,
+   "eligible_in_audit": 163
+  },
+  "final_included": {
+   "n": 200,
+   "ineligible": 3,
+   "ineligible_%": 1.5,
+   "pct_eligible": 98.5,
+   "ci95_ineligible": [
+    0.5,
+    4.3
+   ],
+   "est_fp": 22.0,
+   "non_sers": 0,
+   "nonhuman": 0
+  },
+  "overlap_eligible": 2,
+  "unscreened_excluded": {
+   "n": 189,
+   "eligible": 0,
+   "eligible_%": 0.0,
+   "ci95_eligible": [
+    0.0,
+    2.0
+   ],
+   "pool": 3148,
+   "est_missed": 0.0,
+   "overlap_already_recalled": 11,
+   "overlap_eligible": 2
+  },
+  "summary": {
+   "estimated_true_positives": 1477,
+   "estimated_false_positives": 22,
+   "estimated_missed_eligible": 0,
+   "estimated_sensitivity_%": 100.0,
+   "estimated_ppv_%": 98.5
+  }
+ }
+}

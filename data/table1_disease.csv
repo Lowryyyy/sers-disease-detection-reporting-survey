@@ -1,0 +1,11 @@
+disease_system,n,share_%,clinical_specimen_%,ML_%,median_year,reviews_%
+Oncology,732,48.8,66.7,29.1,2024.0,10.9
+Infectious,332,22.1,46.7,32.2,2025.0,6.9
+Neuro/psychiatric,110,7.3,80.9,18.2,2025.0,5.5
+Metabolic/endocrine,87,5.8,82.8,28.7,2025.0,3.4
+Other clinical,82,5.5,59.8,34.1,2025.0,35.4
+Cardiovascular,56,3.7,73.2,28.6,2025.0,3.6
+Hepatic/renal,49,3.3,85.7,36.7,2025.0,4.1
+Inflammatory/autoimmune,39,2.6,79.5,33.3,2025.0,0.0
+Oral/dermal/wound,8,0.5,62.5,0.0,2024.0,0.0
+Ophthalmic,4,0.3,100.0,25.0,2024.5,0.0

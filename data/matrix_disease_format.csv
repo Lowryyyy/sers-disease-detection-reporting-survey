@@ -1,0 +1,11 @@
+disease_system,labeled,label-free,mixed,undetermined
+Oncology,258,109,18,267
+Infectious,111,63,8,127
+Neuro/psychiatric,41,20,2,41
+Metabolic/endocrine,24,14,2,44
+Other clinical,7,13,2,31
+Cardiovascular,29,5,1,19
+Hepatic/renal,10,14,0,23
+Inflammatory/autoimmune,13,8,0,18
+Oral/dermal/wound,2,0,0,6
+Ophthalmic,0,0,0,4

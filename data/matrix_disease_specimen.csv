@@ -1,0 +1,11 @@
+disease_system,n,tissue,blood,exosome/EV,saliva,urine,other biofluid,cells,microbial culture,food/water/environment,not stated
+Oncology,732,165,232,40,24,13,15,55,0,9,179
+Infectious,332,9,72,3,37,12,23,0,3,14,159
+Neuro/psychiatric,110,10,62,1,5,3,9,0,0,1,19
+Metabolic/endocrine,87,8,39,0,6,10,10,0,0,0,14
+Other clinical,82,5,34,1,2,5,2,0,0,5,28
+Cardiovascular,56,1,37,0,2,2,0,1,0,0,13
+Hepatic/renal,49,5,23,1,2,10,1,1,0,3,3
+Inflammatory/autoimmune,39,12,14,0,0,2,3,0,0,0,8
+Oral/dermal/wound,8,1,2,0,2,0,0,0,0,1,2
+Ophthalmic,4,1,1,0,0,0,2,0,0,0,0

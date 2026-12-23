@@ -1,0 +1,193 @@
+{
+  "n": 1499,
+  "flow": {
+    "records_retrieved": 6752,
+    "duplicates_removed": 162,
+    "unique_records": 6590,
+    "rule_excluded_no_abstract": 69,
+    "rule_excluded_no_sers_term": 5,
+    "rule_excluded_no_disease_system": 4102,
+    "rule_excluded_food_water_environment": 314,
+    "rule_excluded_preprint": 58,
+    "rule_excluded_nonresearch": 10,
+    "rule_excluded_non_sers": 40,
+    "rule_excluded_nonhuman_application": 17,
+    "rule_excluded_protocol": 2,
+    "rule_excluded_total": 4617,
+    "rule_included_candidate": 1973,
+    "llm_excluded_total": 650,
+    "llm_excluded_by_category": {
+      "sers_no_human_disease": 331,
+      "non_sers": 249,
+      "nonhuman_only": 69,
+      "nonresearch": 1
+    },
+    "recall_screened": 1469,
+    "recall_recovered": 176,
+    "included": 1499,
+    "check_sum": 6590
+  },
+  "counts": {
+    "total": 1499,
+    "primary": 1354,
+    "diagnostic_primary": 1129,
+    "other_primary": 225,
+    "reviews": 145,
+    "clinical_specimen_primary": 903,
+    "clinical_specimen_all": 976,
+    "uses_AI_primary": 371
+  },
+  "elements": {
+    "labelled_or_integrated_n": 575,
+    "any_stated": 229,
+    "none_stated": 346,
+    "aptamer_only": 75,
+    "antibody_only": 113,
+    "both_aptamer_antibody": 11,
+    "enzyme_signal_amplification": 68,
+    "aptamer_first": {
+      "not specified": 346,
+      "antibody": 113,
+      "aptamer": 86,
+      "peptide": 21,
+      "DNA probe": 8,
+      "MIP": 1
+    },
+    "antibody_first": {
+      "not specified": 346,
+      "antibody": 124,
+      "aptamer": 75,
+      "peptide": 21,
+      "DNA probe": 8,
+      "MIP": 1
+    }
+  },
+  "reporting_primary": {
+    "n": 1354,
+    "metric_reported": 481,
+    "metric_reported_%": 35.5,
+    "lod_reported": 529,
+    "lod_reported_%": 39.1,
+    "validation_any": 84,
+    "validation_any_%": 6.2,
+    "validation_external": 27,
+    "validation_external_%": 2.0,
+    "validation_internal": 67,
+    "validation_internal_%": 4.9,
+    "reference_standard": 323,
+    "reference_standard_%": 23.9,
+    "internal_standard": 71,
+    "internal_standard_%": 5.2,
+    "rsd_reported": 262,
+    "rsd_reported_%": 19.4,
+    "blinded": 22,
+    "blinded_%": 1.6,
+    "ci_reported": 9,
+    "ci_reported_%": 0.7,
+    "preprocessing_reported": 89,
+    "preprocessing_reported_%": 6.6,
+    "sample_size_mentioned": 131,
+    "sample_size_mentioned_%": 9.7
+  },
+  "reporting_diagnostic": {
+    "n": 1129,
+    "metric_reported": 436,
+    "metric_reported_%": 38.6,
+    "lod_reported": 465,
+    "lod_reported_%": 41.2,
+    "validation_any": 80,
+    "validation_any_%": 7.1,
+    "validation_external": 25,
+    "validation_external_%": 2.2,
+    "validation_internal": 64,
+    "validation_internal_%": 5.7,
+    "reference_standard": 289,
+    "reference_standard_%": 25.6,
+    "internal_standard": 55,
+    "internal_standard_%": 4.9,
+    "rsd_reported": 227,
+    "rsd_reported_%": 20.1,
+    "blinded": 19,
+    "blinded_%": 1.7,
+    "ci_reported": 9,
+    "ci_reported_%": 0.8,
+    "preprocessing_reported": 72,
+    "preprocessing_reported_%": 6.4,
+    "sample_size_mentioned": 107,
+    "sample_size_mentioned_%": 9.5
+  },
+  "cascade": [
+    [
+      "Diagnostic-intent primary studies",
+      1129
+    ],
+    [
+      "+ human clinical specimen",
+      787
+    ],
+    [
+      "+ discrimination metric reported",
+      341
+    ],
+    [
+      "+ reference standard described",
+      90
+    ],
+    [
+      "+ validation design described",
+      14
+    ]
+  ],
+  "cascade_definition": {
+    "population": "diagnostic-intent primary studies",
+    "base_n": 1129,
+    "manual_excluded": []
+  },
+  "external_validation": {
+    "population": "diagnostic-intent primary studies",
+    "population_n": 1129,
+    "n": 22,
+    "pct": 1.9,
+    "primary_n": 27,
+    "primary_pct": 2.0,
+    "raw_diagnostic_n": 25,
+    "manual_excluded": [
+      "37476064",
+      "42437820",
+      "42979499"
+    ]
+  },
+  "clinical_flag": {
+    "primary_n": 903,
+    "primary_pct": 66.7,
+    "diagnostic_n": 787,
+    "diagnostic_pct": 69.7,
+    "animal_terms_among_flagged": 88
+  },
+  "venues": {
+    "top_primary": {
+      "Anal Chem": 164,
+      "Biosens Bioelectron": 120,
+      "Spectrochim Acta A Mol Biomol Spectrosc": 109,
+      "ACS Sens": 83,
+      "Talanta": 76,
+      "Anal Chim Acta": 60
+    },
+    "top_all": {
+      "Anal Chem": 167,
+      "Biosens Bioelectron": 122,
+      "Spectrochim Acta A Mol Biomol Spectrosc": 113,
+      "Talanta": 89,
+      "ACS Sens": 87,
+      "Anal Chim Acta": 62
+    },
+    "no_journal_primary": 0,
+    "no_journal_all": 0
+  },
+  "yearly": {
+    "2023": 332,
+    "2024": 378,
+    "2025": 409,
+    "2026": 380
+  }
+}

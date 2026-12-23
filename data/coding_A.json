@@ -1,0 +1,962 @@
+[
+  {
+    "id": "38668189",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42543850",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40757000",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37555368",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "39431088",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38345242",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41762904",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "36934597",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40062420",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38601887",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42565721",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41608566",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42339585",
+    "recognition_format": "labeled",
+    "recognition_element": "enzyme",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "39094291",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "40756646",
+    "recognition_format": "labeled",
+    "recognition_element": "aptamer",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38295581",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "40633465",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39496288",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42508312",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41002350",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37759773",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40916558",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41943932",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "40127308",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "38404336",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "39094446",
+    "recognition_format": "mixed",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38106450",
+    "recognition_format": "labeled",
+    "recognition_element": "aptamer",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "42076237",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42127673",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37025057",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "40337141",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40925373",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41673135",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42741697",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "38770535",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37079901",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "39375975",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41722413",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41854378",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41885059",
+    "recognition_format": "labeled",
+    "recognition_element": "enzyme",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37273592",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39441128",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41295602",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41200402",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "yes",
+    "lod_reported": "no"
+  },
+  {
+    "id": "36812753",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42944700",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42395817",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "36964142",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "yes",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41892063",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37506334",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41252910",
+    "recognition_format": "labeled",
+    "recognition_element": "MIP",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "43110482",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40568790",
+    "recognition_format": "labeled",
+    "recognition_element": "aptamer",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38846269",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41568619",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40846168",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "43120761",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42600304",
+    "recognition_format": "mixed",
+    "recognition_element": "aptamer",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "36683237",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42002340",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "40876315",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "42645045",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39393260",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42702469",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "yes",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41511053",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39763625",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "42673755",
+    "recognition_format": "labeled",
+    "recognition_element": "enzyme",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37702133",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42071458",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42949705",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41634978",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40026091",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40839054",
+    "recognition_format": "labeled",
+    "recognition_element": "aptamer",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "39798513",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "36974989",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "37174032",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41223498",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "37234664",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "PPR714630",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42118283",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41417053",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39636776",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39161280",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41439094",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "IND609306349",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "42143801",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40569257",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41863959",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41550799",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38248410",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "36877048",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "yes",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42164487",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "yes",
+    "lod_reported": "no"
+  },
+  {
+    "id": "43077855",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "PPR1342379",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "yes",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40945008",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38749157",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41942171",
+    "recognition_format": "label-free",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39420643",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "38759294",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "40087025",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41147423",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37750467",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41198313",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "36633233",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "40602708",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "38711134",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "41284614",
+    "recognition_format": "labeled",
+    "recognition_element": "antibody",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42858739",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41592238",
+    "recognition_format": "labeled",
+    "recognition_element": "none",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "39569133",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "PPR1211952",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37243598",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "37827617",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "other",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "38962211",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "42190059",
+    "recognition_format": "labeled",
+    "recognition_element": "aptamer",
+    "intent": "diagnostic",
+    "validation_any": "yes",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "41247489",
+    "recognition_format": "labeled",
+    "recognition_element": "DNA probe",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "39277938",
+    "recognition_format": "label-free",
+    "recognition_element": "MIP",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "38680347",
+    "recognition_format": "label-free",
+    "recognition_element": "n/a",
+    "intent": "diagnostic",
+    "validation_any": "no",
+    "lod_reported": "yes"
+  },
+  {
+    "id": "42312929",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  },
+  {
+    "id": "38868076",
+    "recognition_format": "undetermined",
+    "recognition_element": "n/a",
+    "intent": "review",
+    "validation_any": "no",
+    "lod_reported": "no"
+  }
+]

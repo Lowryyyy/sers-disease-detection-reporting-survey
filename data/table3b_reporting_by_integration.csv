@@ -1,0 +1,4 @@
+integration_format,n,metric_reported_%,lod_reported_%,validation_any_%,validation_external_%,validation_internal_%,reference_standard_%,internal_standard_%,rsd_reported_%,blinded_%,ci_reported_%,preprocessing_reported_%,sample_size_mentioned_%
+none,1192,36.0,35.8,6.6,2.2,5.3,22.5,5.5,18.7,1.8,0.8,6.8,9.1
+lfa,80,31.2,76.2,3.8,0.0,3.8,36.2,2.5,22.5,1.2,0.0,6.2,20.0
+microfluidic,82,32.9,50.0,2.4,1.2,1.2,31.7,3.7,25.6,0.0,0.0,3.7,8.5

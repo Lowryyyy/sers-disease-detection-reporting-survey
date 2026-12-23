@@ -1,0 +1,5 @@
+rule,discordant,label-free,labeled,mixed,undetermined
+label-free,1,17,0,0,0
+labeled,2,1,39,0,1
+mixed,0,0,0,3,0
+undetermined,4,37,8,0,7

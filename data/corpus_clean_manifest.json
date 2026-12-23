@@ -1,0 +1,21 @@
+{
+  "corpus_csv_sha256": "d928c703f38281b684f212c57ecde1ac4e1a808e7e33569c57607269d8ae72ab",
+  "n_records": 1973,
+  "flow": {
+    "records_retrieved": 6752,
+    "duplicates_removed": 162,
+    "unique_records": 6590,
+    "excluded_no_abstract": 69,
+    "excluded_no_sers_term": 5,
+    "excluded_no_disease_system": 4102,
+    "excluded_food_water_environment": 314,
+    "excluded_preprint": 58,
+    "excluded_nonresearch": 10,
+    "excluded_non_sers": 40,
+    "excluded_nonhuman_application": 17,
+    "excluded_protocol": 2,
+    "included": 1973,
+    "check_sum": 6590
+  },
+  "screening_review_sha256": "60adada1b3c56af3a775f6ce94e67b8aa8eab6024100bdafea85d9e23e2f0808"
+}

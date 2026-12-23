@@ -1,0 +1,5 @@
+recognition_format,n,share_%,clinical_specimen_%,ML_%,disease_top
+labeled,495,36.6,60.8,7.3,Oncology
+label-free,246,18.2,75.6,52.4,Oncology
+mixed,33,2.4,69.7,48.5,Oncology
+undetermined,580,42.8,67.8,32.8,Oncology

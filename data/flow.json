@@ -1,0 +1,27 @@
+{
+  "records_retrieved": 6752,
+  "duplicates_removed": 162,
+  "unique_records": 6590,
+  "rule_excluded_no_abstract": 69,
+  "rule_excluded_no_sers_term": 5,
+  "rule_excluded_no_disease_system": 4102,
+  "rule_excluded_food_water_environment": 314,
+  "rule_excluded_preprint": 58,
+  "rule_excluded_nonresearch": 10,
+  "rule_excluded_non_sers": 40,
+  "rule_excluded_nonhuman_application": 17,
+  "rule_excluded_protocol": 2,
+  "rule_excluded_total": 4617,
+  "rule_included_candidate": 1973,
+  "llm_excluded_total": 650,
+  "llm_excluded_by_category": {
+    "sers_no_human_disease": 331,
+    "non_sers": 249,
+    "nonhuman_only": 69,
+    "nonresearch": 1
+  },
+  "recall_screened": 1469,
+  "recall_recovered": 176,
+  "included": 1499,
+  "check_sum": 6590
+}

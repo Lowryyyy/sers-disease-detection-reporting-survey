@@ -1,0 +1,439 @@
+{
+ "n": 120,
+ "agreement": [
+  {
+   "label": "recognition_format",
+   "n": 120,
+   "k_EF": 0.903,
+   "agree_EF_%": 94.2,
+   "k_rule_E": 0.396,
+   "k_rule_F": 0.435,
+   "agree_rule_E_%": 55.0,
+   "agree_rule_F_%": 58.3
+  },
+  {
+   "label": "recognition_element",
+   "n": 120,
+   "k_EF": 0.949,
+   "agree_EF_%": 97.5,
+   "k_rule_E": 0.1,
+   "k_rule_F": 0.093,
+   "agree_rule_E_%": 27.5,
+   "agree_rule_F_%": 27.5
+  },
+  {
+   "label": "intent",
+   "n": 120,
+   "k_EF": 0.955,
+   "agree_EF_%": 98.3,
+   "k_rule_E": 0.616,
+   "k_rule_F": 0.607,
+   "agree_rule_E_%": 84.2,
+   "agree_rule_F_%": 84.2
+  },
+  {
+   "label": "metric_reported",
+   "n": 120,
+   "k_EF": 0.925,
+   "agree_EF_%": 97.5,
+   "k_rule_E": 0.583,
+   "k_rule_F": 0.612,
+   "agree_rule_E_%": 83.3,
+   "agree_rule_F_%": 84.2,
+   "coder_E_%": 20.0,
+   "coder_F_%": 22.5,
+   "rule_%": 33.3,
+   "rule_k": 0.583,
+   "k_rule_mean": 0.597,
+   "k_rule_range": "0.58–0.61"
+  },
+  {
+   "label": "lod_reported",
+   "n": 120,
+   "k_EF": 0.983,
+   "agree_EF_%": 99.2,
+   "k_rule_E": 0.897,
+   "k_rule_F": 0.88,
+   "agree_rule_E_%": 95.0,
+   "agree_rule_F_%": 94.2,
+   "coder_E_%": 40.8,
+   "coder_F_%": 41.7,
+   "rule_%": 40.8,
+   "rule_k": 0.897,
+   "k_rule_mean": 0.889,
+   "k_rule_range": "0.88–0.90"
+  },
+  {
+   "label": "validation_any",
+   "n": 120,
+   "k_EF": 0.937,
+   "agree_EF_%": 99.2,
+   "k_rule_E": 0.645,
+   "k_rule_F": 0.697,
+   "agree_rule_E_%": 95.8,
+   "agree_rule_F_%": 96.7,
+   "coder_E_%": 7.5,
+   "coder_F_%": 6.7,
+   "rule_%": 5.0,
+   "rule_k": 0.645,
+   "k_rule_mean": 0.671,
+   "k_rule_range": "0.65–0.70"
+  },
+  {
+   "label": "validation_external",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 0.663,
+   "k_rule_F": 0.663,
+   "agree_rule_E_%": 99.2,
+   "agree_rule_F_%": 99.2,
+   "coder_E_%": 0.8,
+   "coder_F_%": 0.8,
+   "rule_%": 1.7,
+   "rule_k": 0.663,
+   "k_rule_mean": 0.663,
+   "k_rule_range": "0.66–0.66"
+  },
+  {
+   "label": "validation_internal",
+   "n": 120,
+   "k_EF": 0.937,
+   "agree_EF_%": 99.2,
+   "k_rule_E": 0.597,
+   "k_rule_F": 0.651,
+   "agree_rule_E_%": 95.8,
+   "agree_rule_F_%": 96.7,
+   "coder_E_%": 7.5,
+   "coder_F_%": 6.7,
+   "rule_%": 3.3,
+   "rule_k": 0.597,
+   "k_rule_mean": 0.624,
+   "k_rule_range": "0.60–0.65"
+  },
+  {
+   "label": "reference_standard",
+   "n": 120,
+   "k_EF": 0.891,
+   "agree_EF_%": 98.3,
+   "k_rule_E": 0.354,
+   "k_rule_F": 0.314,
+   "agree_rule_E_%": 84.2,
+   "agree_rule_F_%": 82.5,
+   "coder_E_%": 7.5,
+   "coder_F_%": 9.2,
+   "rule_%": 20.0,
+   "rule_k": 0.354,
+   "k_rule_mean": 0.334,
+   "k_rule_range": "0.31–0.35"
+  },
+  {
+   "label": "internal_standard",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 0.792,
+   "k_rule_F": 0.792,
+   "agree_rule_E_%": 98.3,
+   "agree_rule_F_%": 98.3,
+   "coder_E_%": 5.0,
+   "coder_F_%": 5.0,
+   "rule_%": 3.3,
+   "rule_k": 0.792,
+   "k_rule_mean": 0.792,
+   "k_rule_range": "0.79–0.79"
+  },
+  {
+   "label": "rsd_reported",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 0.77,
+   "k_rule_F": 0.77,
+   "agree_rule_E_%": 92.5,
+   "agree_rule_F_%": 92.5,
+   "coder_E_%": 17.5,
+   "coder_F_%": 17.5,
+   "rule_%": 23.3,
+   "rule_k": 0.77,
+   "k_rule_mean": 0.77,
+   "k_rule_range": "0.77–0.77"
+  },
+  {
+   "label": "blinded",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 1.0,
+   "k_rule_F": 1.0,
+   "agree_rule_E_%": 100.0,
+   "agree_rule_F_%": 100.0,
+   "coder_E_%": 1.7,
+   "coder_F_%": 1.7,
+   "rule_%": 1.7,
+   "rule_k": 1.0,
+   "k_rule_mean": 1.0,
+   "k_rule_range": "1.00–1.00"
+  },
+  {
+   "label": "ci_reported",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 1.0,
+   "k_rule_F": 1.0,
+   "agree_rule_E_%": 100.0,
+   "agree_rule_F_%": 100.0,
+   "coder_E_%": 0.0,
+   "coder_F_%": 0.0,
+   "rule_%": 0.0,
+   "rule_k": 1.0,
+   "k_rule_mean": 1.0,
+   "k_rule_range": "1.00–1.00"
+  },
+  {
+   "label": "preprocessing_reported",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 0.211,
+   "k_rule_F": 0.211,
+   "agree_rule_E_%": 94.2,
+   "agree_rule_F_%": 94.2,
+   "coder_E_%": 0.8,
+   "coder_F_%": 0.8,
+   "rule_%": 6.7,
+   "rule_k": 0.211,
+   "k_rule_mean": 0.211,
+   "k_rule_range": "0.21–0.21"
+  },
+  {
+   "label": "sample_size_mentioned",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 0.282,
+   "k_rule_F": 0.282,
+   "agree_rule_E_%": 87.5,
+   "agree_rule_F_%": 87.5,
+   "coder_E_%": 11.7,
+   "coder_F_%": 11.7,
+   "rule_%": 7.5,
+   "rule_k": 0.282,
+   "k_rule_mean": 0.282,
+   "k_rule_range": "0.28–0.28"
+  },
+  {
+   "label": "clinical_specimen",
+   "n": 120,
+   "k_EF": 1.0,
+   "agree_EF_%": 100.0,
+   "k_rule_E": 0.463,
+   "k_rule_F": 0.463,
+   "agree_rule_E_%": 71.7,
+   "agree_rule_F_%": 71.7,
+   "coder_E_%": 41.7,
+   "coder_F_%": 41.7,
+   "rule_%": 66.7,
+   "rule_k": 0.463,
+   "k_rule_mean": 0.463,
+   "k_rule_range": "0.46–0.46"
+  }
+ ],
+ "kappa_ci": {
+  "recognition_format": [
+   0.835,
+   0.959
+  ],
+  "recognition_element": [
+   0.881,
+   1.0
+  ],
+  "intent": [
+   0.883,
+   1.0
+  ],
+  "metric_reported": [
+   0.827,
+   1.0
+  ],
+  "lod_reported": [
+   0.947,
+   1.0
+  ],
+  "validation_any": [
+   0.757,
+   1.0
+  ],
+  "validation_external": [
+   1.0,
+   1.0
+  ],
+  "validation_internal": [
+   0.757,
+   1.0
+  ],
+  "reference_standard": [
+   0.698,
+   1.0
+  ],
+  "internal_standard": [
+   1.0,
+   1.0
+  ],
+  "rsd_reported": [
+   1.0,
+   1.0
+  ],
+  "blinded": [
+   1.0,
+   1.0
+  ],
+  "ci_reported": [
+   1.0,
+   1.0
+  ],
+  "preprocessing_reported": [
+   1.0,
+   1.0
+  ],
+  "sample_size_mentioned": [
+   1.0,
+   1.0
+  ],
+  "clinical_specimen": [
+   1.0,
+   1.0
+  ]
+ },
+ "calibration": {
+  "n_rule_undetermined": 56,
+  "E": {
+   "label-free": 39,
+   "labeled": 10,
+   "undetermined": 7
+  },
+  "F": {
+   "label-free": 37,
+   "undetermined": 10,
+   "labeled": 9
+  },
+  "both_label_free": 37,
+  "label_free_share_E": 0.696,
+  "label_free_share_F": 0.661,
+  "consensus_n": 113,
+  "consensus_dist": {
+   "label-free": 55,
+   "labeled": 47,
+   "undetermined": 8,
+   "mixed": 3
+  }
+ },
+ "coder_based_format": {
+  "E": {
+   "n": 107,
+   "label-free": {
+    "n": 58,
+    "metric_%": 50.0,
+    "lod_%": 34.5,
+    "validation_any_%": 6.9
+   },
+   "labeled": {
+    "n": 49,
+    "metric_%": 18.4,
+    "lod_%": 55.1,
+    "validation_any_%": 2.0
+   }
+  },
+  "F": {
+   "n": 104,
+   "label-free": {
+    "n": 55,
+    "metric_%": 50.9,
+    "lod_%": 32.7,
+    "validation_any_%": 7.3
+   },
+   "labeled": {
+    "n": 49,
+    "metric_%": 16.3,
+    "lod_%": 57.1,
+    "validation_any_%": 2.0
+   }
+  }
+ },
+ "coder_rates": {
+  "metric_reported": {
+   "E": 20.0,
+   "F": 22.5,
+   "mean": 21.2,
+   "rule": 33.3
+  },
+  "lod_reported": {
+   "E": 40.8,
+   "F": 41.7,
+   "mean": 41.2,
+   "rule": 40.8
+  },
+  "validation_any": {
+   "E": 7.5,
+   "F": 6.7,
+   "mean": 7.1,
+   "rule": 5.0
+  },
+  "validation_external": {
+   "E": 0.8,
+   "F": 0.8,
+   "mean": 0.8,
+   "rule": 1.7
+  },
+  "validation_internal": {
+   "E": 7.5,
+   "F": 6.7,
+   "mean": 7.1,
+   "rule": 3.3
+  },
+  "reference_standard": {
+   "E": 7.5,
+   "F": 9.2,
+   "mean": 8.4,
+   "rule": 20.0
+  },
+  "internal_standard": {
+   "E": 5.0,
+   "F": 5.0,
+   "mean": 5.0,
+   "rule": 3.3
+  },
+  "rsd_reported": {
+   "E": 17.5,
+   "F": 17.5,
+   "mean": 17.5,
+   "rule": 23.3
+  },
+  "blinded": {
+   "E": 1.7,
+   "F": 1.7,
+   "mean": 1.7,
+   "rule": 1.7
+  },
+  "ci_reported": {
+   "E": 0.0,
+   "F": 0.0,
+   "mean": 0.0,
+   "rule": 0.0
+  },
+  "preprocessing_reported": {
+   "E": 0.8,
+   "F": 0.8,
+   "mean": 0.8,
+   "rule": 6.7
+  },
+  "sample_size_mentioned": {
+   "E": 11.7,
+   "F": 11.7,
+   "mean": 11.7,
+   "rule": 7.5
+  }
+ },
+ "element_rule_applicable_n": 46
+}

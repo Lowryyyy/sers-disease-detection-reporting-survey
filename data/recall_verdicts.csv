@@ -1,0 +1,1470 @@
+key,id,eligible,category,disease_system,intent,reason,batch
+10.1002/adma.202200902,36479741,False,sers_no_human_disease,none,none,SERS neural probe for neurotransmitters; no disease context,01
+10.1039/d2sm00769j,36524592,False,sers_no_human_disease,none,none,Ag@Au SERS substrate; no disease application,01
+10.1038/s41598-022-27294-5,36596835,False,non_sers,none,none,plasma jet nanoparticle processing; SERS effect only characterized,01
+10.1002/anie.202216450,36599807,False,non_sers,none,none,Na-ion battery SEI; SERS only incidental characterization,01
+10.1021/acsami.2c18999,36602431,False,sers_no_human_disease,none,none,"Au-Si hybrid nanomaterial; SERS/photothermal/anticounterfeit, no disease",01
+10.1002/open.202200192,36627171,True,sers_human_disease,Other,review,review of SERS+ML biosensors for medical/disease diagnosis,01
+10.1021/acs.langmuir.2c03145,36635089,False,sers_no_human_disease,none,none,HSA-gold nanorod corona; no disease,01
+10.1016/j.talanta.2023.124256,36641996,False,nonhuman_only,none,none,histamine detection in fish; food analysis,01
+10.1186/s12951-022-01756-4,36647107,False,sers_no_human_disease,none,none,"ZnO/Ti3C2Tx SERS substrate; general bioanalysis, no disease",01
+10.1002/dta.3440,36648419,False,sers_no_human_disease,none,none,nitazene screening in seized tablets; forensic,01
+10.3760/cma.j.cn112150-20220220-00158,36655267,False,non_sers,none,none,CRISPR/Cas biosensor review; SERS only one signal mode,01
+10.1016/j.aca.2023.340803,36657875,False,sers_no_human_disease,none,none,MDA SERS assay in serum; only general disease association,01
+10.3390/bios13010093,36671928,False,non_sers,none,none,chitosan hydrogel bioelectronics review; SERS incidental,01
+10.1007/s44211-023-00268-x,36680670,False,nonhuman_only,none,none,NaSCN detection in milk; food analysis,01
+10.1007/s00604-023-05640-2,36690871,False,nonhuman_only,none,none,antibiotics in chicken meat; food analysis,01
+10.1021/acsami.2c19354,36693010,False,sers_no_human_disease,none,none,nanopaper microfluidics; SERS only RhB proof-of-concept,01
+10.1021/acs.analchem.2c03779,36701560,False,sers_no_human_disease,none,none,SERS nanoparticle quantitation model; analytical method,01
+10.1002/jbm.b.35225,36715221,False,sers_no_human_disease,none,none,Pt nanostructure SERS/TERS; no disease,01
+10.1021/acs.analchem.2c05098,36715730,False,sers_no_human_disease,none,none,ALP biomarker SERS sensor; no named disease or clinical use,01
+10.1016/j.bios.2023.115083,36716572,True,sers_human_disease,Other,diagnostic,SERS detection of diquat in patient urine/gastric juice for clinical diagnosis and rescue,01
+10.1088/1361-6528/acb7f9,36724504,False,sers_no_human_disease,none,none,"plasma-treated Ag films; SERS optical study, no disease",01
+10.1021/acs.analchem.2c04658,36729376,False,sers_no_human_disease,none,none,"carotenoid SERS; cell culture, no disease",01
+10.1073/pnas.2210061120,36745806,False,nonhuman_only,none,none,heavy metal sensing in water; environmental,01
+10.1016/j.foodchem.2023.135553,36745944,False,nonhuman_only,none,none,Salmonella detection in foods; food safety,01
+10.1007/s00604-023-05668-4,36746801,True,sers_human_disease,Hepatic/renal,diagnostic,SERS substrate for serum bilirubin in clinical diagnosis,01
+10.1021/acs.analchem.2c05211,36752236,True,sers_human_disease,Other,diagnostic,SERS quantification of fentanyl in serum/urine for clinical diagnosis/patient care,01
+10.1039/d3nh00008g,36752733,False,sers_no_human_disease,none,none,chiral SERS enantiomer recognition; no disease,01
+10.1016/j.jhazmat.2023.130912,36758436,False,nonhuman_only,none,none,veterinary drug residues; food/veterinary,01
+10.1016/j.foodchem.2023.135420,36764211,False,nonhuman_only,none,none,veterinary drug residues in food; food safety,01
+10.1002/cplu.202200464,36781389,False,non_sers,none,none,"gold nanoprism review; SERS incidental, no disease",01
+10.1080/07391102.2023.2180433,36803175,False,nonhuman_only,none,none,Morus alba geographic origin; plant analysis,01
+10.1021/acsami.2c22607,36808908,False,sers_no_human_disease,none,none,fentanyl in urine; forensic drug classification,01
+10.1016/j.saa.2023.122513,36812752,True,sers_human_disease,Cardiovascular,diagnostic,thrombin-activated SERS/fluorescence probe for diagnosis of thrombin-related diseases,01
+10.1039/d2cc06582g,36815668,False,sers_no_human_disease,none,none,organoid pH SERS; no named disease,01
+10.1364/oe.481784,36823938,False,nonhuman_only,none,none,crystal violet on aquatic products; food safety,01
+10.3390/bios13020181,36831947,False,non_sers,none,none,wearable optical sensor review; SERS one of many,01
+10.3390/bios13020182,36831948,True,sers_human_disease,Infectious,diagnostic,SERS-tag detection of pathogenic bacteria proposed for medical diagnostics,01
+10.3390/bios13020273,36832039,False,sers_no_human_disease,none,none,oxidative stress markers in saliva; no disease context,01
+10.3390/bios13020296,36832062,False,nonhuman_only,none,none,SERS review of food contaminants; food safety,01
+10.3390/diagnostics13040619,36832107,True,sers_human_disease,Hepatic/renal,diagnostic,serum SERS classification of gallbladder stones/polyps in patients,01
+10.14202/vetworld.2023.204-214,36855369,False,nonhuman_only,none,none,antibiotics in pig urine; veterinary,01
+10.1111/1541-4337.13118,36856528,False,nonhuman_only,none,none,SERS review of foodborne pathogens; food safety,01
+10.1021/acsami.2c19390,36857292,False,nonhuman_only,none,none,pyrene in seawater; environmental,01
+10.1007/s00216-023-04620-y,36864313,False,sers_no_human_disease,none,none,SERS chemometrics/ML review; not disease-focused,01
+10.1016/j.talanta.2023.124408,36871516,False,nonhuman_only,none,none,dye detection in lake water; environmental,01
+10.1016/j.bios.2023.115173,36878067,True,sers_human_disease,Infectious,diagnostic,SERS capture/detection of invasive fungi from clinical specimens,01
+10.1021/acsami.2c22003,36890693,False,sers_no_human_disease,none,none,"antibacterial/plasmonic surfaces; surface contamination, not clinical diagnosis",01
+10.1007/s00604-023-05705-2,36894729,True,sers_human_disease,Oncology,other,SERS/fluorescence probe assessing anti-diabetic drug effects on EGFR in breast cancer cells,01
+10.1002/smll.202207984,36896998,False,non_sers,none,none,binary nanoparticle superlattices; no SERS study,01
+10.3390/molecules28052190,36903436,False,sers_no_human_disease,none,none,hybrid wetting SERS surface; no disease,01
+10.3390/molecules28052316,36903564,False,sers_no_human_disease,none,none,"porous Au nanocrystal SERS; R6G probe, no disease",01
+10.3390/nano13050923,36903801,True,sers_human_disease,Oncology,other,SERS sensor monitoring prostate cancer cell death for cancer treatment,01
+10.1016/j.saa.2023.122584,36913899,False,nonhuman_only,none,none,antibiotics in aquaculture; aquaculture/environment,01
+10.1039/d2an01876d,36920068,False,sers_no_human_disease,none,none,"methimazole in urine; model analyte, no TDM",01
+10.1016/j.envpol.2023.121441,36921660,False,nonhuman_only,none,none,triclosan in water; environmental,01
+10.1016/j.aca.2023.340956,36925275,False,sers_no_human_disease,none,none,cocaine/heroin in urine; law enforcement/forensic,01
+10.1039/d3na00008g,36926572,False,sers_no_human_disease,none,none,"Au superparticle synthesis; SERS/PTT demo, no disease",01
+10.1007/s00216-023-04621-x,36928580,True,sers_human_disease,Other,other,label-free SERS TDM of chlorpromazine and aminophylline in human serum,01
+10.1021/acs.est.3c00027,36934344,False,nonhuman_only,none,none,antibiotics in wastewater; environmental,01
+10.3389/fbioe.2023.1146111,36937763,True,sers_human_disease,Neuro/psychiatric,diagnostic,SERS detection of ferroptosis-related miRNAs in intracerebral hemorrhage patients,01
+10.1039/d3an00171g,36951197,True,sers_human_disease,Other,diagnostic,SERS immunoassay for ferritin in clinical serum for clinical immunoassays,01
+10.1016/j.jhazmat.2023.131195,36963196,True,sers_human_disease,Infectious,diagnostic,SERS CRISPR assay for SARS-CoV-2 with clinical swab validation,01
+10.1016/j.aca.2023.341097,36965996,False,nonhuman_only,none,none,ethephon detection in food; food safety,01
+10.1186/s12954-023-00764-3,36966319,False,non_sers,none,none,drug-checking perspective; SERS one of several instruments,01
+10.1021/acs.analchem.2c05473,36972417,True,sers_human_disease,Other,diagnostic,SERS/fluorescence quantification of lactoferrin and iron for early anemia diagnosis,01
+10.1002/smll.202207404,36974592,True,sers_human_disease,Other,other,portable SERS substrate for clinical applications incl. TDM,01
+10.1039/d2an01762h,36974935,False,sers_no_human_disease,none,none,monosaccharide differentiation; no disease,01
+10.3390/bios13030330,36979542,False,nonhuman_only,none,none,enrofloxacin in food; food safety,01
+10.3390/bios13030350,36979564,True,sers_human_disease,Infectious,review,SERS review of bacteria detection incl. infectious diagnosis and AST,01
+10.3390/pharmaceutics15031011,36986870,True,sers_human_disease,Oncology,other,SERS quantification of 5-FU release for colorectal cancer therapy,01
+10.1021/acs.analchem.2c05147,37000898,False,sers_no_human_disease,none,none,"genotoxicity marker SERS; drug impurity safety, no disease",01
+10.1021/acs.analchem.3c00209,37017607,False,sers_no_human_disease,none,none,"hydrogel SERS membrane; small molecules, no disease",01
+10.1016/j.saa.2023.122654,37019002,True,sers_human_disease,Other,diagnostic,serum SERS diagnosis and treatment evaluation in rat knee osteoarthritis,01
+10.1021/acs.analchem.3c00251,37031399,False,nonhuman_only,none,none,Salmonella in milk; food safety,01
+10.1016/j.chroma.2023.463953,37037052,False,nonhuman_only,none,none,histamine in fish; food safety,01
+10.1002/adhm.202300321,37037493,False,sers_no_human_disease,none,none,microneedle ISF nicotine monitoring in healthy volunteers; no disease/TDM,01
+10.1021/acssensors.2c02676,37043270,False,nonhuman_only,none,none,formaldehyde in smoke/indoor air; environmental,01
+10.3390/molecules28072980,37049740,False,nonhuman_only,none,none,antibiotics for food/environmental sensing,01
+10.3389/fchem.2023.1152947,37056354,False,non_sers,none,none,carbon membranes; SERS only potential future application,01
+10.1016/j.aca.2023.341152,37062566,False,nonhuman_only,none,none,enrofloxacin in food; food safety,01
+10.7150/ntno.81936,37064614,True,sers_human_disease,Other,review,review of Raman/SERS theranostic probes for disease detection and therapy,01
+10.1021/acsomega.3c00005,37065026,True,sers_human_disease,Other,diagnostic,SERS detection of coumatetralyl in urine for monitoring poisoned patients,01
+10.1007/s00216-023-04702-x,37071141,False,nonhuman_only,none,none,pesticide detection; environmental/agricultural,01
+10.1002/cphc.202200842,37071288,False,sers_no_human_disease,none,none,"Au nanoparticle synthesis; SERS substrates/nanozymes, no disease",01
+10.1038/s41598-023-33625-x,37076588,False,non_sers,none,none,green AgNPs; SERS only characterization,01
+10.1021/acs.analchem.2c05339,37076786,False,nonhuman_only,none,none,silver nanocoral substrate for food detection; food safety,01
+10.1016/j.talanta.2023.124544,37086683,False,sers_no_human_disease,none,none,hOGG1 SERS assay; generic clinical/pathology claim only,01
+10.1016/j.wasman.2023.04.023,37087787,False,non_sers,none,none,"landfill gas; SERs are subsurface exothermic reactions, not SERS",01
+10.1039/d2cs01004f,37092318,False,non_sers,none,none,MOF Raman review; SERS incidental,01
+10.1039/d3an00330b,37097282,False,nonhuman_only,none,none,saxitoxin (shellfish toxin) aptasensor; food/toxin monitoring,01
+10.1016/j.aca.2023.341159,37100472,False,nonhuman_only,none,none,food residue analysis; food safety,01
+10.1021/acsomega.3c00179,37125120,False,sers_no_human_disease,none,none,"flexible SERS substrate; organic dyes, no disease",01
+10.1364/ol.483760,37126278,False,sers_no_human_disease,none,none,fiber-optic SERS probe; no disease,01
+10.1002/asia.202300264,37129423,True,sers_human_disease,Other,review,review of SERS strategies in early disease diagnosis,01
+10.1007/978-1-0716-3203-1_2,37140786,False,sers_no_human_disease,none,none,exosome SERS protocol; only generic early-diagnosis claim,01
+10.1016/j.chemosphere.2023.138842,37142102,False,nonhuman_only,none,none,fluoroquinolones in water; environmental,01
+10.1039/d3cc00925d,37157999,True,sers_human_disease,Oncology,other,SERS/LA-ICP-MS mapping of cisplatin nanocarrier delivery in cells,01
+10.1021/acs.analchem.3c00466,37159411,False,sers_no_human_disease,none,none,pharmaceutical detection in serum; no clinical/TDM context,01
+10.1016/j.bios.2023.115369,37163878,False,sers_no_human_disease,none,none,"5-HTT ligand SERS screening; drug discovery, no disease",01
+10.1016/j.talanta.2023.124635,37167676,False,nonhuman_only,none,none,aminoglycosides in complex samples; food/water,01
+10.1038/s41467-023-38198-x,37169769,False,sers_no_human_disease,none,none,WO3-x/WSe2 SERS substrate; no disease,01
+10.1007/s00216-023-04731-6,37169938,False,non_sers,none,none,food/water E. coli biosensor review; SERS one of several methods,01
+10.3390/molecules28093926,37175335,False,non_sers,none,none,thiabendazole analytical review; SERS one method,01
+10.3390/ma16093342,37176223,False,non_sers,none,none,plasmonic nanoparticle review; SERS one application,01
+10.1039/d3an00343d,37183446,False,nonhuman_only,none,none,17beta-estradiol in milk; food safety,01
+10.3390/bios13040461,37185536,False,non_sers,none,none,nanozyme biosensing review; SERS one strategy,01
+10.1002/anie.202305299,37186430,False,sers_no_human_disease,none,none,yolk-shell MOF SERS; no disease,01
+10.1016/j.saa.2023.122801,37187146,True,sers_human_disease,Oncology,other,SERS detection of gefitinib in serum for clinical drug monitoring,01
+10.1016/j.foodchem.2023.136242,37196408,True,sers_human_disease,Infectious,diagnostic,SERS aptasensor for pneumonia pathogens in food and clinical samples,01
+10.1016/j.ab.2023.115161,37201773,False,sers_no_human_disease,none,none,"exosome isolation/CD81 SERS; generic biomarker, no disease",01
+10.1016/j.saa.2023.122877,37209479,False,nonhuman_only,none,none,pesticides on produce; food safety,01
+10.1111/1556-4029.15285,37212602,False,sers_no_human_disease,none,none,fentanyl EC-SERS; forensic case samples,01
+10.1016/j.aca.2023.341285,37225337,False,sers_no_human_disease,none,none,methamphetamine in biofluids; forensic drug testing,01
+10.1007/s11604-023-01446-7,37227584,False,non_sers,none,none,"esophageal cancer radiosensitivity; SERs are sensitization enhancement ratios, not SERS",01
+10.1016/j.saa.2023.122897,37229942,True,sers_human_disease,Neuro/psychiatric,other,SERS probe for benzodiazepines in serum for clinical drug concentration monitoring,01
+10.3390/bios13050499,37232860,True,sers_human_disease,Neuro/psychiatric,review,review of ZnO-based SERS biosensors for neurodegenerative disease biomarkers,01
+10.3390/bios13050507,37232868,False,non_sers,none,none,NTA-metal biosensor review; SERS one method,01
+10.1016/j.jcis.2023.05.117,37235933,True,sers_human_disease,Hepatic/renal,diagnostic,SERS platform for bilirubin in early diagnosis of jaundice/hepatobiliary diseases,01
+10.3390/pathogens12050643,37242313,False,non_sers,none,none,flavivirus detection review; SERS one of several methods,01
+10.1021/acs.jpclett.3c00619,37253105,False,sers_no_human_disease,none,none,adenine photoelectrochemistry; no disease,01
+10.1021/acs.jpcc.3c01561,37255925,False,sers_no_human_disease,none,none,nanoscale thermometry; no disease,01
+10.1039/d3ra01587d,37266501,False,non_sers,none,none,cysteine colorimetric assay; SERS only characterization,01
+10.1021/acssensors.3c00269,37276465,False,non_sers,none,none,COF electrochemical sensor review; SERS incidental,01
+10.1007/s00604-023-05809-9,37294367,False,sers_no_human_disease,none,none,"NADH in human serum; biomarker potential, no disease",01
+10.1016/j.saa.2023.122971,37295203,True,sers_human_disease,Oncology,other,SERS detection of imatinib in serum/whole blood for TDM,01
+10.1016/j.foodchem.2023.136569,37302312,False,non_sers,none,none,clenbuterol nanosensor review; SERS one of several methods,01
+10.1039/d3an00731f,37310360,False,nonhuman_only,none,none,melamine in milk and difloxacin in river water; food/environmental,01
+10.1021/acsanm.3c01249,37325012,False,sers_no_human_disease,none,none,"low-variance SERS substrate; benzenethiol, no disease",01
+10.1021/acs.analchem.3c00665,37329306,False,sers_no_human_disease,none,none,"MoS2/Ag nanopocket; antitumor drugs in serum, no TDM claim",01
+10.1016/j.saa.2023.122977,37329830,False,sers_no_human_disease,none,none,morphine in solutions/sewage; forensic/environmental,01
+10.1039/d3lc00136a,37338202,False,nonhuman_only,none,none,toxic gas SERS monitoring; environmental/security,01
+10.1002/advs.202301721,37340601,True,sers_human_disease,Oncology,diagnostic,SERS transmission Raman detection/localization of deep lesions and sentinel lymph nodes for perioperative navigation,01
+10.1016/j.saa.2023.123017,37354853,False,nonhuman_only,none,none,glyphosate herbicide detection; environmental/agricultural,01
+10.1021/acsnanoscienceau.2c00063,37360844,False,sers_no_human_disease,none,none,"Cu(II) SERS sensor; aqueous samples, no disease",01
+10.1016/j.foodchem.2023.136692,37364315,False,nonhuman_only,none,none,shellfish toxin DTX-1 in shellfish; food safety,02
+10.3390/bioengineering10060676,37370607,False,sers_no_human_disease,none,none,SERS-fluidic platform demo with R6G; no disease,02
+10.1080/21655979.2022.2095089,37377408,False,nonhuman_only,none,none,environmental monitoring biosensor review; no clinical context,02
+10.1016/j.biomaterials.2023.122211,37379685,True,sers_human_disease,Oncology,diagnostic,NIR-II SERS nanoprobes for in vivo tumor and lymph-node imaging in mice,02
+10.1016/j.jcis.2023.06.090,37385040,False,sers_no_human_disease,none,none,miRNA bioassay probe design; no named disease or clinical use,02
+10.1016/j.talanta.2023.124796,37385187,False,nonhuman_only,none,none,furfural in transformer mineral oil; industrial aging diagnosis,02
+10.1016/j.saa.2023.123056,37385202,False,nonhuman_only,none,none,quinolone antibiotics in aquaculture water; environmental/food,02
+10.1021/acssensors.3c00967,37411019,False,sers_no_human_disease,none,none,"Au nanogap SERS substrate; VOCs/paracetamol sensing, no disease",02
+10.1016/j.saa.2023.123082,37413919,False,sers_no_human_disease,none,none,antioxidant discrimination array; no disease context,02
+10.1007/s00604-023-05867-z,37415021,False,nonhuman_only,none,none,malachite green/crystal violet in tilapia; food safety,02
+10.1039/d3an00189j,37417475,False,nonhuman_only,none,none,water hardness titration; water analysis,02
+10.1016/j.saa.2023.123101,37423099,False,sers_no_human_disease,none,none,magnetic SERS substrate with crystal violet model; no disease,02
+10.1016/j.foodchem.2023.136798,37423106,False,nonhuman_only,none,none,pesticides in tea; food safety,02
+10.1016/j.talanta.2023.124861,37429252,False,nonhuman_only,none,none,glucose SERS nanoreactor applied to food samples,02
+10.3390/s23104641,37430555,True,sers_human_disease,Other,review,"review of PDA-based SERS biosensors for disease monitoring, diagnosis and treatment",02
+10.1039/d3ra03861k,37441041,False,sers_no_human_disease,none,none,multiplex DNA/RNA SERS in cells; no disease context,02
+10.1039/d3ra03050d,37441043,False,sers_no_human_disease,none,none,wearable SERS sensor proposal for patient monitoring; no specific disease,02
+10.1016/j.saa.2023.123094,37453385,False,nonhuman_only,none,none,foodborne pathogens in milk; food safety/POCT,02
+10.1016/j.bios.2023.115531,37473547,False,sers_no_human_disease,none,none,"MXene/Au SERS substrate; generic urine biomarker mention, no disease",02
+10.1364/oe.493760,37475333,False,sers_no_human_disease,none,none,Si nanorod SERS substrate with R6G; no disease,02
+10.1016/j.saa.2023.123154,37478705,False,sers_no_human_disease,none,none,"skin cortisol for psychological stress; sensor demo, no disease",02
+10.1016/j.talanta.2023.124936,37478765,False,sers_no_human_disease,none,none,DNA detection in serum/cells; no named disease,02
+10.1016/j.talanta.2023.124941,37478767,True,sers_human_disease,Metabolic/endocrine,diagnostic,SERS detection of urinary Cu(II) for Wilson's disease diagnosis,02
+10.1016/j.foodchem.2023.136944,37487389,False,nonhuman_only,none,none,core-shell NP biosensors for mycotoxins in food; review,02
+10.1080/08982104.2023.2239905,37493091,False,sers_no_human_disease,none,none,AuNP-lipid phase study; no disease model,02
+10.1016/j.talanta.2023.124966,37499361,True,sers_human_disease,Hepatic/renal,diagnostic,wearable SERS urinalysis of urea/creatinine/bilirubin at diagnostic thresholds,02
+10.1016/j.foodchem.2023.136954,37499513,False,nonhuman_only,none,none,enrofloxacin in food; food safety,02
+10.1080/00952990.2023.2226312,37506334,False,nonresearch,none,none,commentary/perspective on drug checking; SERS one example; no clinical disease,02
+10.1016/j.foodchem.2023.136883,37506657,False,nonhuman_only,none,none,MIP-SERS review for trace toxicants in food,02
+10.1021/acssensors.3c01345,37506677,True,sers_human_disease,Infectious,diagnostic,culture-independent SERS detection of ESBL-producing bacteria to guide treatment,02
+10.3390/molecules28145492,37513365,False,nonhuman_only,none,none,anti-diabetic drug adulteration in herbal products; food/forensic,02
+10.3390/ph16070992,37513904,False,non_sers,none,none,green synthesis of AgNPs; SERS only characterization; non-SERS study,02
+10.3390/s23146352,37514646,False,sers_no_human_disease,none,none,reusable SERS substrate for peptides/BSA; no disease,02
+10.1016/j.heliyon.2023.e18509,37520973,False,nonhuman_only,none,none,illicit adulterants in dietary supplements; forensic screening,02
+10.1016/j.saa.2023.123211,37531680,False,nonhuman_only,none,none,chloramphenicol in fish; food safety,02
+10.1016/j.jhazmat.2023.132131,37536157,False,nonhuman_only,none,none,sulfonamides in aquatic environments/hospital wastewater; environmental,02
+10.1016/j.saa.2023.123199,37544215,False,nonhuman_only,none,none,Shewanella species discrimination; environmental microbiology,02
+10.1021/acs.jpclett.3c01969,37560985,False,nonhuman_only,none,none,As5+ in solution; environmental testing,02
+10.1016/j.talanta.2023.125057,37562085,False,nonhuman_only,none,none,tryptamine/ofloxacin in aquatic products; food safety,02
+10.1039/d3lc00365e,37565337,False,non_sers,none,none,acoustic droplet manipulation; SERS only as future application,02
+10.1016/j.foodchem.2023.137163,37603998,False,nonhuman_only,none,none,antibiotics in egg; food safety,02
+10.1002/smll.202302531,37605460,False,sers_no_human_disease,none,none,dopamine/epinephrine sensing for precision health; no disease,02
+10.1016/j.jcis.2023.08.066,37607414,False,sers_no_human_disease,none,none,structural-color SERS membrane; no disease,02
+10.1039/d3ay00844d,37615701,False,non_sers,none,none,LFA design review; SERS one readout; no specific disease,02
+10.1021/acs.est.3c04001,37624741,True,sers_human_disease,Infectious,other,SERS monitoring of antibiotic-resistant P. aeruginosa/E. coli metabolites and resistance mechanisms,02
+10.1016/j.pbiomolbio.2023.08.003,37648087,False,sers_no_human_disease,none,none,broad SERS biomarker review incl. food/env; not disease-focused,02
+10.1016/j.jpba.2023.115671,37659267,False,non_sers,none,none,broad plasmonic nanosensor review; SERS one modality; no specific disease,02
+10.1039/d3an00636k,37671999,False,nonhuman_only,none,none,PAH pollutants in water; environmental,02
+10.1002/anie.202309610,37675645,False,sers_no_human_disease,none,none,chondroitin sulfate isomer recognition; no disease,02
+10.1021/acs.inorgchem.3c01600,37678159,False,nonhuman_only,none,none,VOC detection for environmental protection; no disease,02
+10.1016/j.saa.2023.123331,37688887,False,nonhuman_only,none,none,SPR-SERS sensor for glucose/thiram; soil/environmental focus,02
+10.1016/j.jhazmat.2023.132508,37690198,False,nonhuman_only,none,none,organic pollutants and degradation intermediates; environmental,02
+10.7759/cureus.43161,37692581,False,non_sers,none,none,SERS = Self-Esteem Rating Scale; non-Raman acronym,02
+10.1021/acs.analchem.3c02356,37695688,False,sers_no_human_disease,none,none,SERS detection of ampicillin; no disease/clinical context,02
+10.1016/j.pdpdt.2023.103796,37699467,False,sers_no_human_disease,none,none,insulin formulation stability characterization; diabetes as background,02
+10.1007/s00604-023-05968-9,37700165,False,nonhuman_only,none,none,silent-region SERS for food safety; review,02
+10.1039/d3ay00808h,37702073,False,nonhuman_only,none,none,pesticides on vegetables; food safety,02
+10.1016/j.saa.2023.123375,37703789,False,nonhuman_only,none,none,apramycin/kanamycin in beef and injection; food/drug quality,02
+10.1021/acsami.3c07792,37704185,False,sers_no_human_disease,none,none,phantom lesion localization in porcine tissue; no disease model,02
+10.1016/j.aca.2023.341739,37709471,False,nonhuman_only,none,none,nicotine in tobacco/smoke; tobacco/environmental,02
+10.1364/oe.498205,37710809,False,sers_no_human_disease,none,none,fiber SERS probe with R6G; no disease,02
+10.1021/acs.analchem.3c02620,37713587,True,sers_human_disease,Other,diagnostic,"plasma SERS assay for DNA oxidative-damage biomarker, proposed for disease diagnosis/POC",02
+10.1016/j.talanta.2023.125208,37717540,False,nonhuman_only,none,none,sulfamethazine in milk; food safety,02
+10.1039/d3cc03788f,37718643,False,sers_no_human_disease,none,none,miRNA lateral flow SERS assay; no named disease,02
+10.1016/bs.afnr.2023.03.007,37722771,False,nonhuman_only,none,none,Raman/SERS food safety chapter; food contaminants,02
+10.1039/d3ay00736g,37724459,False,nonhuman_only,none,none,arsenic species in groundwater; environmental,02
+10.1016/j.foodchem.2023.137469,37729780,False,nonhuman_only,none,none,SERS fruits/vegetables safety review; food,02
+10.1007/s00604-023-05981-y,37737867,False,nonhuman_only,none,none,capillary SERS for environmental pollutants/antibiotics,02
+10.1016/j.saa.2023.123427,37741100,False,sers_no_human_disease,none,none,Cd2+ exposure monitoring incl. plasma; no disease diagnosis,02
+10.1016/j.forsciint.2023.111817,37741179,False,non_sers,none,none,forensic drink-spiking coaster evaluation; SERS only reagent identification,02
+10.1021/acsomega.3c03690,37744797,False,sers_no_human_disease,none,none,"paper coffee-ring SERS platform; POC diagnostics generic, bacterial demo",02
+10.1039/d3an00821e,37750326,False,nonhuman_only,none,none,thiram detection; pesticide,02
+10.3390/molecules28186565,37764341,False,non_sers,none,none,ALP-linked optical immunoassay review; SERS one modality; no specific disease,02
+10.3390/nano13182531,37764560,False,sers_no_human_disease,none,none,botulinum toxin A sensor; no explicit clinical/disease context,02
+10.1021/acsami.3c10174,37769194,False,sers_no_human_disease,none,none,plasma fentanyl/alprazolam detection; no clinical TDM framing,02
+10.1016/j.foodchem.2023.137586,37774622,False,nonhuman_only,none,none,tetracycline antibiotics in honey; food safety,02
+10.1021/acsami.3c10565,37796748,True,sers_human_disease,Oncology,diagnostic,SERS aldehyde-VOC sensor for lung cancer early-diagnosis biomarkers,02
+10.1002/smtd.202301049,37817364,False,non_sers,none,none,nanozyme biosensor review; SERS one readout; no specific disease,02
+10.1016/j.talanta.2023.125281,37832450,False,sers_no_human_disease,none,none,"bacterial SERS review; broad food/env/medical scope, not disease-focused",02
+10.3390/nano13192617,37836258,False,sers_no_human_disease,none,none,CNW/Ag SERS substrate with R6G; no disease,02
+10.1039/d3cc04154a,37850470,False,sers_no_human_disease,none,none,3D-printed recyclable SERS substrates; no disease,02
+10.1021/acs.jafc.3c05166,37862248,False,nonhuman_only,none,none,foodborne virus biosensor review; food safety,02
+10.1016/j.saa.2023.123536,37862841,True,sers_human_disease,Oncology,diagnostic,SERS mapping/chemometrics for methotrexate TDM in patient samples,02
+10.1007/s00604-023-06006-4,37864774,False,sers_no_human_disease,none,none,hypochlorite in serum/cells; no disease context,02
+10.1039/d3ay01205k,37870766,False,nonhuman_only,none,none,As(III) SERS immunostrip; environmental heavy-metal testing,02
+10.1021/acsami.3c08819,37878252,True,sers_human_disease,Infectious,diagnostic,resonant-cavity SERS + deep learning for SARS-CoV-2 in clinical samples,02
+10.1021/acs.langmuir.3c02563,37901970,False,sers_no_human_disease,none,none,aromatic thiol adsorption on AuNPs; no disease,02
+10.1177/00037028231209053,37908079,True,sers_human_disease,Other,diagnostic,SERS miRNA biomarker detection with interpretable ML for biomedical diagnosis,02
+10.1007/s12033-023-00926-5,37914863,False,nonhuman_only,none,none,bacteriophage pathogen detection review; water/food/environment,02
+10.1016/j.saa.2023.123587,37918093,False,sers_no_human_disease,none,none,SERS metabolite spectral database in serum; no disease,02
+10.1016/j.talanta.2023.125370,37924804,False,sers_no_human_disease,none,none,"Ag nanosheet SERS substrate; R6G/melamine, no disease",02
+10.1021/acs.analchem.3c03259,37931018,True,sers_human_disease,Infectious,diagnostic,purine internal standard for SERS antibiotic susceptibility testing,02
+10.1039/d3an00910f,37933547,False,sers_no_human_disease,none,none,anti-fouling SERS coating for biofluids; no disease,02
+10.1021/acs.analchem.3c02641,37934619,False,sers_no_human_disease,none,none,SERS hydrogel for 3D Vero cell culture/imaging; no disease,02
+10.1038/s41467-023-42943-7,37938571,False,sers_no_human_disease,none,none,single-protein SERS with DNA origami; biodiagnostics future only,02
+10.1007/s44211-023-00455-w,37943496,False,sers_no_human_disease,none,none,H2O2/glucose sensor; SERS only for H2O2; no disease,02
+10.1016/j.bios.2023.115817,37944354,False,sers_no_human_disease,none,none,"intracellular GSH sensing; 'many diseases' generic, no named disease",02
+10.3390/nano13212853,37947698,False,non_sers,none,none,AAO sensor review; SERS not a focus; no disease,02
+10.3390/nano13212902,37947746,False,non_sers,none,none,microrobot biosensor review; SERS one signal mode; no specific disease,02
+10.1016/j.saa.2023.123624,37948934,False,sers_no_human_disease,none,none,"flexible FPI@Ag SERS film; 4-ATP demo, no disease",02
+10.1016/j.chemosphere.2023.140677,37949183,False,nonhuman_only,none,none,nitrofurantoin on meat; food safety,02
+10.1016/j.cis.2023.103024,37952364,False,non_sers,none,none,WS2 nanosystem review; SERS peripheral; no disease,02
+10.1021/acsnano.3c09101,37955967,False,nonhuman_only,none,none,bacterial species ID for environmental monitoring; no clinical context,02
+10.1039/d3ay01661g,37961002,True,sers_human_disease,Other,diagnostic,SERS molecular beacon for COPD-specific miRNA-183,02
+10.1039/d3an01466e,37966012,False,nonhuman_only,none,none,SERS review for Chinese herbal medicine quality control; no disease,02
+10.1021/acsami.3c12895,37971838,False,nonhuman_only,none,none,micromotor SERS for dyes/paraquat; environmental,02
+10.1016/j.saa.2023.123606,37976577,False,sers_no_human_disease,none,none,dopamine SERRS sensor; 'DA-related diseases' generic,02
+10.1016/j.ijbiomac.2023.128207,37979753,False,nonhuman_only,none,none,thiram in fruit juices; food safety,02
+10.1039/d3cc05297d,37982297,False,nonhuman_only,none,none,antibiotics in wastewater/tap water/milk; environmental/food,02
+10.1016/j.foodchem.2023.138026,37983993,False,nonhuman_only,none,none,chloramphenicol in tilapia; food safety,02
+10.1007/s00604-023-06031-3,37987841,False,nonhuman_only,none,none,foodborne bacterial spores; food safety,02
+10.1007/s00604-023-06071-9,37991569,False,nonhuman_only,none,none,sulfide in bacterial biofilms; environmental,02
+10.1016/j.saa.2023.123631,37995409,False,sers_no_human_disease,none,none,microfluidic urea detection; no disease/clinical sample,02
+10.1016/j.bios.2023.115844,38000309,True,sers_human_disease,Other,diagnostic,SERS TDM of ritonavir and ibrutinib in serum for clinical drug monitoring,02
+10.1021/acsami.3c14487,38001021,False,sers_no_human_disease,none,none,combinatorial AuNP assemblies for SERS; no disease,02
+10.3390/s23229015,38005403,False,nonhuman_only,none,none,SERS food safety review (Oltrepò Pavese),02
+10.1021/acsami.3c11627,38016084,False,sers_no_human_disease,none,none,"microcylinder SERS; pyocyanin in saliva demo, no disease context",02
+10.1039/d3sc04650h,38023499,True,sers_human_disease,Other,review,review of SERS detection/mapping of cellular biomarkers for clinical diagnosis,02
+10.2147/ijn.s435087,38026519,False,sers_no_human_disease,none,none,Raman drug-delivery uptake review; SERS one technique; no disease,02
+10.1093/nsr/nwad106,38027246,False,non_sers,none,none,open-channel droplet array biosensing review; SERS one output,02
+10.1039/d3an01449e,38032357,False,nonhuman_only,none,none,thiram/ciprofloxacin in water; environmental,02
+10.1007/s00604-023-06085-3,38036694,True,sers_human_disease,Neuro/psychiatric,diagnostic,label-free SERS TDM of lamotrigine in human serum within clinical window,02
+10.1021/acsnano.3c10405,38038995,False,sers_no_human_disease,none,none,micromotor exosome capture/SERS; no disease context,02
+10.1021/acs.langmuir.3c02628,38039385,False,non_sers,none,none,AuNP vesicular self-assembly; SERS only potential application,02
+10.1016/j.talanta.2023.125462,38039671,False,nonhuman_only,none,none,contaminant detection in aquatic products; food safety review,02
+10.1007/s00604-023-06047-9,38040940,False,sers_no_human_disease,none,none,adenine in human urine; no disease context,02
+10.1016/j.foodchem.2023.138110,38043282,False,nonhuman_only,none,none,triazole pesticides on produce; food/environmental,02
+10.1021/acs.analchem.3c03604,38044549,False,nonhuman_only,none,none,purines in tablets and beer; drug quality/food,02
+10.3791/65595,38047576,False,nonhuman_only,none,none,pesticides on apples; food safety,02
+10.1039/d3an01669b,38051259,False,sers_no_human_disease,none,none,noble-metal-free SERS review; no disease focus,02
+10.1021/acssensors.3c01863,38051949,False,sers_no_human_disease,none,none,"wearable sweat lactate/urea sensor; health monitoring, no disease",02
+10.1007/s00604-023-06086-2,38052768,False,sers_no_human_disease,none,none,paper-based SERS substrate review; clinical diagnosis one prospect,02
+10.3390/ijms242316685,38069007,False,sers_no_human_disease,none,none,"Si NW/Au SERS platform; generic disease motivation, MB demo",02
+10.1002/lsm.23746,38073098,False,sers_no_human_disease,none,none,SERS enhancement in healthy donor saliva; no disease,02
+10.1007/s00604-023-06075-5,38087069,False,nonhuman_only,none,none,SERS substrate for antibiotics in egg samples; food safety only,03
+10.1021/acs.nanolett.3c03734,38088915,False,sers_no_human_disease,none,none,general confined-SERS method; biomedical diagnosis only aspirational,03
+10.1021/acsmaterialsau.2c00069,38089722,False,sers_no_human_disease,none,none,intracellular pH/H2O2 nanosensor; no specific disease or clinical application,03
+10.1007/s00604-023-06105-2,38093122,False,nonhuman_only,none,none,foodborne pathogens in beverages; food safety,03
+10.1021/acssensors.3c01648,38100727,False,sers_no_human_disease,none,none,single-particle SERS cellular uptake imaging; no disease context,03
+10.1021/jacs.3c11102,38103175,False,non_sers,none,none,CO2 plasma chemistry; SERS only ex situ product characterization,03
+10.1021/acsomega.3c07167,38107931,False,sers_no_human_disease,none,none,reusable SERS substrate fabrication; no disease application,03
+10.1039/d3an01658g,38109075,False,sers_no_human_disease,none,none,SERS/TERS of erythrocyte membranes and EVs; disease diagnosis only future direction,03
+10.1177/00037028231219721,38112337,False,sers_no_human_disease,none,none,substrate cleaning method for SERS; no disease application,03
+10.1021/acsami.3c13512,38113293,False,sers_no_human_disease,none,none,SERS immunoassay for ATP; no disease context,03
+10.1021/acs.analchem.3c03852,38113377,False,nonhuman_only,none,none,Lactobacillus identification for brewing industry,03
+10.1016/j.colsurfb.2023.113688,38128360,False,sers_no_human_disease,none,none,antidepressant membrane permeability biophysics; no disease/clinical purpose,03
+10.3390/bios13121016,38131777,False,sers_no_human_disease,none,none,exosome/bodily-fluid SERS biosensing method; no named disease or clinical purpose,03
+10.1016/j.saa.2023.123798,38134660,False,sers_no_human_disease,none,none,dextromethorphan detection in serum; no clinical TDM/disease framing,03
+10.1016/j.bios.2023.115946,38141443,False,nonhuman_only,none,none,SARS-CoV-2 detection in environmental dust; environmental surveillance only,03
+10.1016/j.saa.2023.123790,38142496,False,nonhuman_only,none,none,ofloxacin in beef; food safety,03
+10.1021/acsmeasuresciau.3c00037,38145020,False,sers_no_human_disease,none,none,general SERS reproducibility review; disease only in passing,03
+10.1021/acs.chemrestox.3c00368,38146714,False,sers_no_human_disease,none,none,ammonia toxicity mechanism in dermal fibroblasts; no disease/clinical purpose,03
+10.1016/j.talanta.2023.125554,38150967,False,nonhuman_only,none,none,antioxidant capacity in fruit juices; food,03
+10.1021/acs.langmuir.3c02635,38153039,False,sers_no_human_disease,none,none,MoS2/Au SERS substrate for crystal violet; no disease,03
+10.1021/acs.langmuir.3c03032,38159065,False,sers_no_human_disease,none,none,curcumin AuNP-HSA protein corona study; no disease context,03
+10.1016/j.envpol.2023.123229,38159632,False,nonhuman_only,none,none,antibiotics in wastewater; environmental,03
+10.1016/j.envpol.2024.123296,38182010,False,nonhuman_only,none,none,microplastic release from masks in water; environmental,03
+10.1016/j.aca.2023.342067,38182374,False,sers_no_human_disease,none,none,TCM quality control; no disease context,03
+10.1021/acssensors.3c02537,38195409,False,nonhuman_only,none,none,tobacco mosaic virus in plants; plant pathology,03
+10.1016/j.talanta.2024.125636,38211356,False,nonhuman_only,none,none,Shiga toxin in milk; food safety,03
+10.1016/j.ijbiomac.2024.129381,38218275,True,sers_human_disease,Other,diagnostic,SERS biosensor for GJB2 mutations causing hereditary deafness,03
+10.1016/j.foodchem.2024.138374,38219366,False,nonhuman_only,none,none,nitrofurazone metabolites in honey/milk/chicken; food safety,03
+10.1016/j.bios.2024.116022,38219468,False,nonhuman_only,none,none,sarafloxacin in aquatic environment; environmental/food,03
+10.1016/j.aca.2023.342093,38220267,False,nonhuman_only,none,none,glucose sensor tested in food samples; food,03
+10.1021/acssensors.3c02007,38221769,False,sers_no_human_disease,none,none,"SERS biochip for CRP; method development, no disease/clinical framing",03
+10.1364/boe.505004,38223175,False,sers_no_human_disease,none,none,wearable sweat urea/lactate sensor; no disease context,03
+10.1021/acsanm.3c04696,38229662,False,nonhuman_only,none,none,histamine/parvalbumin in canned fish; food safety,03
+10.1021/acsami.3c15338,38230648,False,non_sers,none,none,NaK battery SEI study; SERS only characterization,03
+10.1021/acsami.3c15076,38239067,False,sers_no_human_disease,none,none,"methamphetamine detection in water; forensic, no clinical context",03
+10.3390/bios14010017,38248394,False,sers_no_human_disease,none,none,"sweat biomarker sensing review; SERS one method, no disease focus",03
+10.3390/bios14010019,38248396,False,nonhuman_only,none,none,hypersaline lake water monitoring; environmental,03
+10.1080/10408347.2023.2300660,38252119,False,nonhuman_only,none,none,MOF food-safety sensor review; food,03
+10.1007/s00604-023-06172-5,38252139,False,sers_no_human_disease,none,none,"fentanyl in urine; forensic drug sensing, no clinical TDM framing",03
+10.1002/smll.202311712,38258404,False,non_sers,none,none,nanocrystal synthesis; SERS only probe-molecule demonstration,03
+10.1039/d3an02030d,38259149,False,nonhuman_only,none,none,pesticides in chrysanthemum; food/plant,03
+10.1039/d3ay02147e,38259224,False,sers_no_human_disease,none,none,"CRISPR optical biosensor review; SERS one technique, no disease focus",03
+10.1016/j.saa.2024.123914,38266600,False,sers_no_human_disease,none,none,SERS substrate fabrication and sulfadiazine detection; no disease,03
+10.1002/smll.202309502,38282176,False,nonhuman_only,none,none,tetracycline in food/environment; food safety,03
+10.1007/s00604-024-06193-8,38286863,False,nonhuman_only,none,none,antibiotic residues on fish; food/aquaculture,03
+10.1002/chem.202303987,38294096,False,sers_no_human_disease,none,none,magnetic-plasmonic SERS substrate review; disease only in passing,03
+10.1016/j.talanta.2024.125697,38295449,True,sers_human_disease,Infectious,other,clinical TDM of ceftriaxone in plasma and microdialysate,03
+10.1021/acssensors.3c02519,38299870,True,sers_human_disease,Oncology,diagnostic,SERS detection of aldehydes as colorectal cancer biomarkers in simulated exhaled breath,03
+10.1016/j.scib.2024.01.009,38302331,False,non_sers,none,none,PEMFC CO-tolerance catalysis; SERS only characterization,03
+10.1021/acs.analchem.3c04299,38305857,False,sers_no_human_disease,none,none,bacterial quorum sensing SERS profiling; no human disease,03
+10.1016/j.saa.2024.123967,38309008,False,sers_no_human_disease,none,none,capillary SERS substrate; no disease application,03
+10.1016/j.aca.2024.342255,38309848,True,sers_human_disease,Other,diagnostic,SERS biosensor for miR-210 as a beta-thalassemia screening biomarker,03
+10.1016/j.saa.2024.123983,38330760,True,sers_human_disease,Other,other,SERS sensor for therapeutic drug monitoring of 6-mercaptopurine,03
+10.3390/nano14030268,38334538,False,sers_no_human_disease,none,none,metal-embedded silica NP review; no disease focus,03
+10.1021/acs.analchem.3c04801,38335969,True,sers_human_disease,Oncology,diagnostic,SERS nanozyme assay for serum tumor markers AFP and CEA,03
+10.1016/j.bios.2024.116076,38340580,False,sers_no_human_disease,none,none,"sEV detection ML review; SERS one of several techniques, no disease focus",03
+10.1039/d3ay02217j,38344759,False,nonhuman_only,none,none,environmental pathogen biosensor review; no human clinical focus,03
+10.1039/d3an02125d,38347805,False,sers_no_human_disease,none,none,3D-printed SERS flow cell; no disease application,03
+10.1021/acs.langmuir.3c03340,38354289,False,sers_no_human_disease,none,none,flexible SERS tape for pesticide/dye residues; no disease,03
+10.1039/d3nr05984g,38358089,False,nonhuman_only,none,none,cysteine enantiomers in food; food analysis,03
+10.1039/d3an02108d,38373007,False,sers_no_human_disease,none,none,"lectin SERS nanotags for glycans; probe characterization, no disease",03
+10.1016/j.saa.2024.123974,38377639,False,nonhuman_only,none,none,grouper epidermal mucus; aquaculture/veterinary,03
+10.1016/j.watres.2024.121307,38377930,False,nonhuman_only,none,none,sulfamethazine in water; environmental,03
+10.1039/d3cs00793f,38380656,False,sers_no_human_disease,none,none,"plasmonic NP review; broad biomedical, not SERS/disease-focused",03
+10.1016/j.jenvman.2024.120326,38387349,False,non_sers,none,none,pesticide mitigation review; no SERS study,03
+10.1016/j.scitotenv.2024.171154,38387568,False,nonhuman_only,none,none,antibiotic residues in fish/fishpond; environment/aquaculture,03
+10.1177/00037028241233016,38389424,True,sers_human_disease,Other,other,clinical TDM of aminophylline in human serum,03
+10.3390/ijms25042080,38396756,True,sers_human_disease,Other,review,review of SERS immunoassays and their clinical diagnostic performance,03
+10.1016/j.aca.2024.342291,38401925,False,sers_no_human_disease,none,none,"SERS microfluidic review; broad applications, no human disease focus",03
+10.1039/d3ra06366f,38414989,True,sers_human_disease,Metabolic/endocrine,diagnostic,"SERS assay for human prolactin, a clinical hormone elevated in pathological conditions",03
+10.1039/d3an02246c,38415724,False,nonhuman_only,none,none,crystal violet on fish scales; food safety,03
+10.1039/d3ra08667d,38419676,True,sers_human_disease,Infectious,other,SERS evaluation of E. coli biofilm response to antimicrobial candidate in GI-disease/healthcare context,03
+10.1021/jacsau.3c00758,38425902,False,sers_no_human_disease,none,none,MXene SERS substrate for chloramphenicol; no disease context,03
+10.1016/j.jhazmat.2024.133868,38447363,False,nonhuman_only,none,none,thiram pesticide detection; food/environment,03
+10.1038/s41467-024-46097-y,38448412,False,sers_no_human_disease,none,none,reusable SERS sensor regeneration; medical diagnostics only aspirational,03
+10.1021/acs.analchem.3c05189,38450646,False,sers_no_human_disease,none,none,"amphetamine SERS for law enforcement; forensic, no clinical context",03
+10.1021/acs.est.3c10311,38452107,False,nonhuman_only,none,none,SARS-CoV-2 SERS-LFT in environmental dust; environmental surveillance,03
+10.1016/j.jhazmat.2024.133893,38452684,False,sers_no_human_disease,none,none,VOC gas SERS sensor; respiratory diagnosis only aspirational,03
+10.1016/j.saa.2024.124137,38479225,False,sers_no_human_disease,none,none,paper chromatography-SERS for R6G; no disease application,03
+10.1039/d3ay02027d,38482559,False,nonhuman_only,none,none,microplastics in seawater; environmental,03
+10.1016/j.saa.2024.124126,38490122,False,nonhuman_only,none,none,fuel biodesulfurization; industrial,03
+10.1021/acsami.3c17385,38491944,False,sers_no_human_disease,none,none,endogenous H2S in serum; no disease context,03
+10.1021/acs.analchem.3c05356,38494753,False,sers_no_human_disease,none,none,parallel-stranded DNA characterization; no disease,03
+10.1002/anie.202317463,38503689,True,sers_human_disease,Oncology,diagnostic,SERS tracking of ATP and membrane biomarkers in PL45 pancreatic cancer cells,03
+10.1038/s41378-023-00624-x,38505466,False,nonhuman_only,none,none,tetracycline degradation/SERS in water; environmental,03
+10.1021/acsami.3c18959,38507685,False,sers_no_human_disease,none,none,"optimization of SERS NP targeting to EGFR/HER2; methods, no disease/clinical purpose stated",03
+10.1016/j.foodchem.2024.139041,38507945,False,sers_no_human_disease,none,none,oxytetracycline probe; no disease context,03
+10.1039/d4ay00018h,38511545,False,nonhuman_only,none,none,bacterial detection microfluidic SERS; food/environment,03
+10.1021/acs.nanolett.4c00083,38513221,False,sers_no_human_disease,none,none,SERS substrate for amino acids/proteins; no disease,03
+10.1038/s41467-024-46838-z,38519477,False,sers_no_human_disease,none,none,SERS taxonomy of cerebrosides; no explicit disease context,03
+10.1016/j.foodchem.2024.139019,38520903,False,nonhuman_only,none,none,food safety nanozyme biosensor review; food,03
+10.1016/j.foodchem.2024.139051,38522300,False,nonhuman_only,none,none,food contaminant MOF sensor review; food,03
+10.1021/acsami.3c18980,38531041,False,nonhuman_only,none,none,antibiotic residue on shrimp; aquaculture/food,03
+10.1016/j.jare.2024.03.016,38531495,False,nonhuman_only,none,none,antibiotics in water; environmental,03
+10.1021/acs.langmuir.3c03739,38551809,False,nonhuman_only,none,none,nitrosamine detection in food/water; food safety,03
+10.1016/j.bios.2024.116227,38552524,False,nonhuman_only,none,none,bacteria in food; food safety,03
+10.1016/j.biomaterials.2024.122538,38564889,True,sers_human_disease,Oncology,diagnostic,NIR-II SERS nanotags for breast sentinel lymph node identification in preclinical models,03
+10.1002/jbio.202400024,38566479,True,sers_human_disease,Other,diagnostic,SERS/SERRS of synovial fluid for osteoarthritis staging and diagnosis,03
+10.1021/acs.analchem.4c00229,38577912,False,nonhuman_only,none,none,sample pretreatment for weak acids/bases in water/beverages; food/environment,03
+10.1021/acssensors.4c00006,38593209,False,sers_no_human_disease,none,none,urease in saliva; no explicit disease context,03
+10.1021/acs.jpclett.4c00747,38593364,False,sers_no_human_disease,none,none,"SERS thermometry of plasma activation; physical chemistry, no disease",03
+10.3390/ijms25073720,38612534,False,sers_no_human_disease,none,none,Au/Ag NP biosensor surface chemistry; no disease context,03
+10.1007/s10895-024-03716-7,38613710,False,nonhuman_only,none,none,perovskite SERS for plant metabolites; plant,03
+10.1039/d4an00272e,38623605,False,sers_no_human_disease,none,none,SERS bioanalytical review; no human disease focus,03
+10.1038/s41586-024-07218-1,38632399,False,sers_no_human_disease,none,none,digital colloid-enhanced Raman method; disease markers only aspirational,03
+10.1177/00037028241246010,38634156,False,sers_no_human_disease,none,none,"fentanyl analog differentiation; forensic, no clinical context",03
+10.1016/j.aca.2024.342552,38637053,False,sers_no_human_disease,none,none,GSH in human serum; no named disease,03
+10.1002/smtd.202400119,38639023,False,sers_no_human_disease,none,none,NPoLM SERS sensor architecture; no disease,03
+10.1016/j.saa.2024.124300,38640626,False,nonhuman_only,none,none,pesticide residues on grape; food,03
+10.62958/j.cjap.2023.001,38651237,False,sers_no_human_disease,none,none,"silver nanocluster theranostics review; SERS one aspect, no disease focus",03
+10.3762/bjnano.15.38,38655542,False,sers_no_human_disease,none,none,DES-synthesized Ag NPs for antibiotic residues; no disease context,03
+10.1021/acssensors.4c00279,38659220,True,sers_human_disease,Other,other,SERS pH microsensors in cystic fibrosis patient-derived airway cultures,03
+10.1080/10408347.2024.2333059,38662629,False,sers_no_human_disease,none,none,"targeted gel media bioanalysis review; SERS one aspect, no disease",03
+10.1016/j.saa.2024.124335,38663130,True,sers_human_disease,Other,diagnostic,"serum SERS differential diagnosis of pancytopenia-related diseases (AA, MDS, SRP)",03
+10.3390/molecules29081751,38675571,False,non_sers,none,none,polysaccharide characterization; SERS only structural technique,03
+10.1002/smtd.202301215,38678536,False,sers_no_human_disease,none,none,electrode fabrication for glucose/SERS; no disease context,03
+10.1021/acsomega.4c01163,38680347,True,sers_human_disease,Other,diagnostic,portable SERS POCT for paraquat poisoning in urine and gastric juice,03
+10.1039/d4ay00401a,38683672,False,sers_no_human_disease,none,none,cortisol SERS in serum/urine; no named disease/clinical application,03
+10.1186/s40580-024-00424-7,38687445,True,sers_human_disease,Other,review,review of SERS microfluidics for disease diagnostics,03
+10.1039/d4ra00476k,38690106,False,sers_no_human_disease,none,none,dopamine SERS; brain disorders only generic,03
+10.1364/ol.522183,38691730,False,sers_no_human_disease,none,none,"MXene SERS substrate; prohibited drugs, no disease context",03
+10.1146/annurev-anchem-061622-012448,38701442,False,sers_no_human_disease,none,none,SERS nanoendoscopy/optophysiology review; not disease-focused,03
+10.1007/s00216-024-05322-9,38702448,True,sers_human_disease,Metabolic/endocrine,diagnostic,capillary SERS sensor for galactose in early galactosemia diagnosis,03
+10.1016/j.saa.2024.124295,38703407,False,sers_no_human_disease,none,none,transformer identification of SERS spectra for drugs; no disease,03
+10.1016/j.cis.2024.103164,38703455,False,nonhuman_only,none,none,antibiotic residues in milk/dairy review; food,03
+10.1021/acsmaterialslett.3c01613,38726043,False,sers_no_human_disease,none,none,piezoelectric peptide SERS substrate; no disease,03
+10.1007/s00604-024-06405-1,38727732,False,sers_no_human_disease,none,none,miRNA SERS assay; no named disease,03
+10.1039/d4nr00049h,38738933,False,non_sers,none,none,plasmonic catalysis; SERS only reaction monitoring,03
+10.1016/j.aca.2024.342616,38740451,False,nonhuman_only,none,none,bacterial spores in cooked meat; food,03
+10.1016/j.jhazmat.2024.134525,38743978,False,sers_no_human_disease,none,none,"cocaine in plasma; forensic drug detection, no clinical purpose",03
+10.1016/j.talanta.2024.126234,38749161,False,sers_no_human_disease,none,none,GSH in serum; no named disease,03
+10.1016/j.saa.2024.124390,38749203,False,sers_no_human_disease,none,none,serum SERS protocol standardization; no disease context,03
+10.1021/acsami.4c01657,38758246,False,non_sers,none,none,block copolymer lithography; non-SERS study,03
+10.1016/j.aca.2024.342668,38772655,False,sers_no_human_disease,none,none,photocatalytic/SERS substrate for harmful molecules; no disease,03
+10.3390/bioengineering11050482,38790349,False,sers_no_human_disease,none,none,AI interpretation of SERS spectra for protein/amino-acid composition; no human disease context,04
+10.3390/molecules29102383,38792245,False,nonhuman_only,none,none,Au-MXene SERS substrate for carbendazim pesticide detection; no disease context,04
+10.1039/d4cp01621a,38804814,False,sers_no_human_disease,none,none,SERS composite substrate physics/characterization (R6G); no disease application,04
+10.1016/j.saa.2024.124487,38805989,False,sers_no_human_disease,none,none,SERS assay for L-cysteine in spiked serum; no disease or clinical context,04
+10.1039/d4tb00488d,38809058,False,nonhuman_only,none,none,SERS detection of food-borne bacteria; food/environmental application,04
+10.1039/d4an00617h,38842276,True,sers_human_disease,Oncology,diagnostic,SERS/SESORS detection and localisation of glioblastoma in a live chicken-egg embryo tumour model,04
+10.1021/acssynbio.4c00070,38842483,False,non_sers,none,none,Broad optical-biosensor review for AMR; SERS only one of several modalities,04
+10.1016/j.scitotenv.2024.173773,38844237,False,nonhuman_only,none,none,Antarctic plastic biofilm ecology; SERS only used for chemical characterization,04
+10.1002/smll.202402235,38845530,True,sers_human_disease,Other,review,Review of NIR-II SERS nanoprobes for biomedical/clinical imaging and diagnostics,04
+10.1016/j.saa.2024.124595,38850828,False,nonhuman_only,none,none,SERS quantification of antibiotics in milk; food analysis,04
+10.1007/s00216-024-05366-x,38852120,False,sers_no_human_disease,none,none,"SERS detection of phthalate plasticizers in tear/serum; exposure biomonitoring, no disease",04
+10.1016/j.fochx.2024.101507,38855098,False,nonhuman_only,none,none,"Antibiotic residues in human milk; food-safety/infant exposure, no disease",04
+10.1364/boe.519093,38855654,False,sers_no_human_disease,none,none,SERS-CNN identification of stem-cell differentiation stages; no disease context,04
+10.1021/acsami.4c03661,38864267,False,sers_no_human_disease,none,none,Plasmonic MOF interfacial SERS for bacterial quorum sensing/dyes; no human disease context,04
+10.1002/advs.202401437,38868917,False,sers_no_human_disease,none,none,Review of MOF-based SERS for VOCs; medical diagnosis only a minor topic,04
+10.1021/acs.analchem.4c01437,38869249,False,sers_no_human_disease,none,none,"SERS study of biomimetic PAH metabolism; mechanistic toxicology, no disease application",04
+10.3390/nano14110987,38869612,False,nonhuman_only,none,none,Cellulose SERS substrate for thiram on apple surfaces; food/pesticide analysis,04
+10.1021/acs.analchem.4c01347,38875020,True,sers_human_disease,Oncology,diagnostic,"SERS CRISPR biosensor for P53 DNA, a cancer biomarker, aimed at disease diagnosis",04
+10.1016/j.bios.2024.116471,38878695,False,nonhuman_only,none,none,SERS nanosensor for miRNA in intact plant cells; plant/biofuel application,04
+10.1016/j.saa.2024.124534,38878718,False,nonhuman_only,none,none,SERS monitoring of bacterial biodesulfurization; industrial/environmental microbiology,04
+10.1021/acsomega.4c01872,38882113,False,non_sers,none,none,Broad optical-biosensor review; SERS one of several modalities,04
+10.1002/adma.202406081,38886842,False,sers_no_human_disease,none,none,Isotope-enriched SERS nanostructures for biomolecular sensing; no disease context,04
+10.1021/acs.analchem.4c01212,38888085,False,nonhuman_only,none,none,Flexible SERS substrate for phenolic pollutants; environmental/food analysis,04
+10.1371/journal.pone.0305418,38889139,False,sers_no_human_disease,none,none,"Single-vesicle SERS of extracellular vesicles; methodology, no specific disease context",04
+10.1002/cplu.202400210,38895895,False,non_sers,none,none,Broad review of plasmonic cross-reactive sensor arrays; SERS one of several spectroscopies,04
+10.1016/j.talanta.2024.126433,38901195,False,sers_no_human_disease,none,none,SERS determination of sulfonamide antibiotics in urine/saliva; no clinical or disease purpose,04
+10.1021/acssensors.4c01052,38913420,False,sers_no_human_disease,none,none,"SERS vertical-flow immunoassay for human IgG; generic POC platform, no disease context",04
+10.1186/s40580-024-00431-8,38918255,False,non_sers,none,none,Broad nanoplasmonic EV/bacterial-vesicle sensor review; SERS one component,04
+10.1016/j.scitotenv.2024.174252,38942304,False,nonhuman_only,none,none,Review of nanomaterial SERS substrates for sustainable agriculture,04
+10.1007/s00604-024-06492-0,38942915,False,nonhuman_only,none,none,SERS detection of pathogens in drinking water; water analysis,04
+10.1016/j.talanta.2024.126414,38950500,False,sers_no_human_disease,none,none,"SERS/PS-MS for illicit drug detection; forensic, no disease context",04
+10.1007/s00604-024-06522-x,38955823,True,sers_human_disease,Other,diagnostic,"SERS biosensor for transferrin, a clinical biomarker for disease diagnosis and treatment monitoring",04
+10.1021/acssensors.4c00857,38958469,False,sers_no_human_disease,none,none,Facemask SERS of exhaled-breath-condensate nitrite for health/exposure monitoring; no explicit disease,04
+10.1016/j.foodchem.2024.140231,38959803,False,nonhuman_only,none,none,SERS detection of aflatoxin B1 in food; food safety,04
+10.1021/acs.langmuir.4c01622,38967248,False,sers_no_human_disease,none,none,Nanosphere monolayer substrate fabrication with SERS characterization; no disease application,04
+10.1038/s41598-024-66562-4,38969785,False,nonhuman_only,none,none,Wheat PGPR biofilm study; SERS only biochemical characterization,04
+10.1016/j.jhazmat.2024.135171,39002481,False,nonhuman_only,none,none,SERS sensor for explosives tracing; security/environmental application,04
+10.1002/adma.202403373,39004880,False,sers_no_human_disease,none,none,Enantioselective SERS for chiral molecules; no human disease context,04
+10.1039/d4cc02963a,39005066,False,nonhuman_only,none,none,SERS of sulfonamide antibiotics and nanoplastics; environmental contaminants,04
+10.1007/s00449-024-03065-6,39014172,False,nonhuman_only,none,none,"Bacteriocin production in whey permeate; SERS characterization, food/industrial fermentation",04
+10.1021/acs.analchem.4c01271,39016148,False,sers_no_human_disease,none,none,SERS drug-checking of illicit opioid adulterants; no disease/clinical context,04
+10.1021/acsami.4c09535,39016554,False,sers_no_human_disease,none,none,SERS substrate development; disease diagnosis only a generic future claim,04
+10.1016/j.talanta.2024.126565,39018762,True,sers_human_disease,Infectious,diagnostic,"Portable SERS aptasensor for S. aureus, applied to an infected mouse wound model",04
+10.1016/j.talanta.2024.126547,39018951,False,nonhuman_only,none,none,AuNPs/COF SERS for macrolide antibiotics; environmental/food safety,04
+10.1364/boe.522376,39022543,False,sers_no_human_disease,none,none,Deep autoencoder for Raman/EV-mixture analysis; no disease context,04
+10.1016/j.aca.2024.342911,39030011,False,sers_no_human_disease,none,none,SERS assay for natural-product binding to alpha-glucosidase; drug screening without explicit disease context,04
+10.1016/j.foodchem.2024.140486,39032478,False,nonhuman_only,none,none,SERS detection of pesticide residues in fruit juices; food analysis,04
+10.1021/acs.analchem.4c01474,39037392,False,nonhuman_only,none,none,dCas9 SERS assay for Salmonella; food-safety application,04
+10.1002/adma.202405576,39039736,False,nonhuman_only,none,none,Plant-wearable SERS for agrochemical residues; agriculture,04
+10.1002/cbdv.202401326,39041292,False,non_sers,none,none,Broad review of nanozyme biosensors for theranostics; SERS one of several transduction modes,04
+10.1021/acs.analchem.4c02582,39045809,False,sers_no_human_disease,none,none,SERS-encoded detection of bioamines; no disease context,04
+10.1016/j.jpba.2024.116371,39047466,False,non_sers,none,none,Review of protein-drug interaction methods; SERS one of many techniques,04
+10.1016/j.talanta.2024.126566,39047627,True,sers_human_disease,Other,diagnostic,Portable SERS quantification of blood glutathione for neonatology/newborn clinical monitoring,04
+10.1039/d4an00778f,39051914,False,nonhuman_only,none,none,CRISPR/Cas12a SERS for nucleic acids in food/drinking water; food/water analysis,04
+10.1016/j.heliyon.2024.e33647,39055796,False,nonhuman_only,none,none,SERS microfluidic chip for pesticide detection; crop/food analysis,04
+10.3390/ijms25147675,39062920,False,nonhuman_only,none,none,SERS biosensor for S. typhimurium in food; food safety,04
+10.3390/molecules29143338,39064915,False,sers_no_human_disease,none,none,Review of SERS DNA sensors; medical diagnostics only mentioned generically,04
+10.1016/j.saa.2024.124879,39067360,False,nonhuman_only,none,none,SERS detection of illegal food additives; food safety,04
+10.1016/j.foodchem.2024.140566,39067423,False,nonhuman_only,none,none,SERS/colorimetric detection of tetrodotoxin in fish; food safety,04
+10.1039/d4mh00613e,39086255,True,sers_human_disease,Oral/dermal/wound,diagnostic,SERS diagnosis of seborrheic skin using clinical sebum samples,04
+10.1016/j.saa.2024.124861,39089071,False,sers_no_human_disease,none,none,SERS substrate for gallic acid detection; no disease context,04
+10.1021/acsnano.4c09578,39093951,False,sers_no_human_disease,none,none,SERS platform for active protein delivery/detection; no disease or clinical context,04
+10.1177/00037028241267898,39094008,False,sers_no_human_disease,none,none,Method concept for deep-tissue SERS contrast; no specific disease or clinical application,04
+10.1016/j.saa.2024.124885,39096678,False,nonhuman_only,none,none,Ag@MgO SERS for organic pollutants; environmental remediation,04
+10.1016/j.bios.2024.116612,39096763,False,sers_no_human_disease,none,none,Wearable sweat glucose/lactate sensor for wellness/exercise monitoring; no disease,04
+10.1016/j.talanta.2024.126615,39096787,False,non_sers,none,none,Review of solid-state nanochannel electro-optical sensors; SERS one combination,04
+10.1016/j.talanta.2024.126664,39098238,False,sers_no_human_disease,none,none,TiO2 SERS substrate for urea; urine/clinical comparison but no disease purpose,04
+10.1039/d4cc01503g,39099372,False,non_sers,none,none,Review of photonic-crystal chemical sensors; SERS one sensing mode,04
+10.3390/ijms25158148,39125718,False,non_sers,none,none,Broad vibrational-spectroscopy/bacteriophage review; SERS one of several techniques,04
+10.1016/j.talanta.2024.126640,39128272,False,sers_no_human_disease,none,none,Review of reusable SERS substrates for trace analysis; no disease focus,04
+10.1016/j.aca.2024.343034,39142776,False,nonhuman_only,none,none,SERS detection of B. cereus spore biomarker for food safety,04
+10.1186/s40580-024-00443-4,39154073,False,sers_no_human_disease,none,none,Review of SERS quantification/validation; medical diagnostics only mentioned generically,04
+10.1021/acsomega.4c04592,39157076,False,sers_no_human_disease,none,none,SERS substrate for designer-drug detection; no disease context,04
+10.1039/d4an00854e,39158008,True,sers_human_disease,Infectious,diagnostic,SERS monitoring of vaginal Lactobacillus for clinical vaginal-microbiome assessment,04
+10.1038/s41587-024-02342-9,39169265,False,non_sers,none,none,"Substrate-free SICTERS Raman imaging (not SERS); vasculature imaging, no disease context",04
+10.1016/j.heliyon.2024.e35597,39170301,False,nonhuman_only,none,none,SERS pigment analysis of a Raffaello painting; cultural heritage,04
+10.1002/cbic.202400562,39174489,False,non_sers,none,none,BODIPY@Au phototherapy study; SERS only structural characterization,04
+10.1016/j.jpba.2024.116392,39180896,False,sers_no_human_disease,none,none,"TLC-UV-SERS for sildenafil in falsified herbal products; drug quality, no disease",04
+10.1016/j.bios.2024.116710,39190969,False,sers_no_human_disease,none,none,SERS point-of-care microplatform for ATP; no disease/clinical context,04
+10.3390/bios14080375,39194603,False,sers_no_human_disease,none,none,Review of SERS bacterial detection across clinical/food/environment; not disease-focused,04
+10.3390/molecules29163977,39203054,False,nonhuman_only,none,none,TLC-SERS limit test for sulfonamide residues in food; food safety,04
+10.3390/s24165102,39204798,False,non_sers,none,none,SER = space-station scientific experimental rack; non-Raman acronym,04
+10.1021/acs.analchem.4c02822,39206680,True,sers_human_disease,Metabolic/endocrine,diagnostic,SERS sensor array for urinary phenylketone biomarkers and newborn PKU diagnosis,04
+10.1007/s00604-024-06649-x,39230601,False,non_sers,none,none,Broad review of molecularly imprinted polymer sensors; SERS one signal mode,04
+10.1016/j.bios.2024.116725,39232434,True,sers_human_disease,Other,other,SERS TDM of methotrexate and lamotrigine in patient serum samples,04
+10.1021/acs.nanolett.4c02890,39234992,True,sers_human_disease,Other,other,SERS monitoring of trimetazidine levels in clinical samples (drug/TDM monitoring),04
+10.1097/xcs.0000000000001205,39235100,False,non_sers,none,none,SERS = safety event reporting system; non-Raman acronym,04
+10.1039/d4cp02723j,39239670,False,sers_no_human_disease,none,none,"SERS substrate fabrication; malachite green detection, no disease",04
+10.1016/j.talanta.2024.126813,39255621,True,sers_human_disease,Other,other,SERS TDM of tacrolimus in human serum,04
+10.1007/s00604-024-06652-2,39256238,False,nonhuman_only,none,none,SERS detection of African swine fever virus; veterinary application,04
+10.1039/d4cp00778f,39257371,False,non_sers,none,none,Plasmonics modeling perspective; SERS only one mentioned application,04
+10.1039/d4md00391h,39263684,False,non_sers,none,none,TNBC phytochemistry/apoptosis study; SERS only incidental characterization,04
+10.1038/s41467-024-52205-9,39266504,True,sers_human_disease,Metabolic/endocrine,diagnostic,SERS LipoGold tags detect GM1 alterations in patients with infantile GM1 gangliosidosis,04
+10.1021/acsami.4c10253,39268841,False,sers_no_human_disease,none,none,"Multimodal wearable; ALS/neuromuscular context tied to strain sensing, SERS biomolecules not disease-specific",04
+10.1007/s00604-024-06681-x,39269496,False,nonhuman_only,none,none,SERS detection of water pollutants; environmental analysis,04
+10.3390/ijms25179534,39273480,False,nonhuman_only,none,none,SERS aptasensor for mycotoxins in wheat; food/agriculture,04
+10.1021/acs.analchem.4c03467,39284018,True,sers_human_disease,Hepatic/renal,diagnostic,SERS protein detection differentiating proteinuria-affected urine; proteinuria/hemoglobinuria diagnostics,04
+10.1039/d4ay01374c,39291482,True,sers_human_disease,Other,diagnostic,SERS clinical assay for alkaline phosphatase in human serum for treatment monitoring,04
+10.55730/1300-0527.3687,39296784,False,sers_no_human_disease,none,none,SERS identification of blood at simulated crime scenes; forensic,04
+10.1007/s00604-024-06669-7,39305299,False,nonhuman_only,none,none,SERS detection of foodborne pathogens on egg surfaces; food safety,04
+10.1016/j.talanta.2024.126918,39305763,False,nonhuman_only,none,none,Review of MOF-based sensors for foodborne bacteria; food safety,04
+10.1080/07388551.2024.2399560,39307577,False,non_sers,none,none,CRISPR/dx review; SERS nanoprobes one of many approaches,04
+10.1039/d4ay01396d,39308306,False,nonhuman_only,none,none,SERS nitrite sensor in river water; environmental application,04
+10.1021/acsphotonics.4c00912,39310299,False,sers_no_human_disease,none,none,Fiber SERS probe development including serotonin; no disease/clinical context,04
+10.1021/acs.nanolett.4c03783,39311749,False,sers_no_human_disease,none,none,SERS screening of His-tagged proteins; no human disease context,04
+10.1021/acsami.4c05885,39313356,False,sers_no_human_disease,none,none,SERS detection of dopamine/tyrosine in aqueous solution; no disease context,04
+10.1021/acsami.4c08298,39316462,False,sers_no_human_disease,none,none,GQD SERS for amino acids; no disease context,04
+10.1021/acs.langmuir.4c02165,39320080,False,nonhuman_only,none,none,MXene SERS for environmental pollutants and food safety; no disease application,04
+10.1021/acs.jafc.4c06311,39327911,False,nonhuman_only,none,none,SERS detection of E. coli O157:H7 in food; food safety,04
+10.1016/j.saa.2024.125181,39332182,False,nonhuman_only,none,none,SERS determination of cysteamine in meat products; food safety,04
+10.3390/molecules29184287,39339282,False,nonhuman_only,none,none,3D gold nanostructure for water evaporation/purification and SERS; energy/water,04
+10.3389/fpls.2024.1411859,39345978,False,nonhuman_only,none,none,Review of vibrational spectroscopy for plant stress/phenotyping; plant/agriculture,04
+10.1039/d4an00868e,39350716,False,sers_no_human_disease,none,none,Multimodal vibrational spectroscopy of cerumen; POC potential but no specific disease,04
+10.1021/acs.analchem.4c03793,39360675,False,sers_no_human_disease,none,none,SERS detection of beta-blockers in urine; antidoping/illicit-drug screening,04
+10.1016/j.talanta.2024.126936,39362039,False,non_sers,none,none,Broad review of gold-nanochip biosensing/IVD; SERS one of three optical modalities,04
+10.3390/chemosensors11110554,39371047,False,sers_no_human_disease,none,none,"Au-ZnO SERS substrate for exosome detection; generic disease-diagnostics claim, no named disease",04
+10.1039/d4ay01523a,39373099,False,sers_no_human_disease,none,none,SERS microtips for pH of semi-solid pharmaceutical preparations; wound demo only,04
+10.1021/acs.analchem.4c03549,39373888,False,sers_no_human_disease,none,none,SERS detection of methamphetamine in urine; forensic drug testing,04
+10.1016/j.saa.2024.125237,39378830,False,sers_no_human_disease,none,none,SERS detection of ciprofloxacin; no clinical/TDM samples or disease purpose,04
+10.1021/acs.analchem.4c02701,39380359,False,nonhuman_only,none,none,SERS toxicity study of aged nanoplastics; environmental toxicology,04
+10.1021/acssensors.4c01623,39383499,False,sers_no_human_disease,none,none,SERS detection of clenbuterol/higenamine in urine; sports-doping testing,04
+10.1016/j.saa.2024.125239,39383546,False,sers_no_human_disease,none,none,"Li-ZrO2 SERS for norfloxacin; TDM only motivational, formulation analysis",04
+10.1016/j.talanta.2024.126979,39383718,True,sers_human_disease,Hepatic/renal,diagnostic,SERS of raw bile from 46 patients for choledocholithiasis diagnosis and recurrence prediction,04
+10.1080/10408398.2024.2413656,39388195,False,nonhuman_only,none,none,Review of SERS nanoassemblies for harmful substances in food; food safety,04
+10.1007/s00604-024-06756-9,39395133,False,sers_no_human_disease,none,none,SERS detection of methamphetamine/ketamine/morphine; illicit-drug detection,04
+10.1016/j.foodchem.2024.141574,39396471,False,nonhuman_only,none,none,Microcystin-LR detection in drinking water; water/food safety,04
+10.1021/acsomega.4c05118,39398117,False,sers_no_human_disease,none,none,SERS mechanism/substrate study with rose-extract AuNPs; no disease context,04
+10.1016/j.cca.2024.119984,39401653,False,non_sers,none,none,Broad review of electrochemical/optical biosensors for E. coli; SERS one method,04
+10.1021/acs.analchem.4c04607,39402710,False,non_sers,none,none,EV cargo-isolation study; Raman/SERS only characterization,04
+10.3390/molecules29194551,39407482,False,non_sers,none,none,Broad review of dual-signal immunoassays; SERS one modality,04
+10.1016/j.saa.2024.125271,39418680,False,nonhuman_only,none,none,SERS detection of pollutants/dyes in river water; environmental,04
+10.1021/acs.analchem.4c01977,39422226,False,sers_no_human_disease,none,none,Surface-enhanced low-frequency Raman for pharmaceutical polymorph characterization; no disease,04
+10.1039/d4nr03665d,39431523,False,sers_no_human_disease,none,none,Hybrid nanoparticle self-assembly with SERS detection; no disease context,04
+10.1021/acs.analchem.4c03533,39445382,False,sers_no_human_disease,none,none,SERS substrate for wastewater pollutants/nucleobases; clinical-urine adenine demo without disease context,04
+10.1021/acs.analchem.4c03733,39450828,False,sers_no_human_disease,none,none,Ionophore SERS sensing of electrolyte cations; no disease context,05
+10.3390/bios14100477,39451690,False,non_sers,none,none,Illicit-drug immunosensor review; SERS only listed among methods,05
+10.3390/nano14201654,39452990,False,sers_no_human_disease,none,none,Non-noble-metal SERS review; broad biomedical and contaminant scope,05
+10.3390/biomedicines12102268,39457581,False,non_sers,none,none,Lateral-flow assay review; no SERS content,05
+10.1016/j.saa.2024.125296,39461080,False,nonhuman_only,none,none,SERS identification of fermentation bacteria and yeasts in foods,05
+10.1039/d4cc05052e,39465655,False,sers_no_human_disease,none,none,WO3 SERS substrate for antibiotic detection; no disease context,05
+10.1021/acs.analchem.4c02471,39467171,False,sers_no_human_disease,none,none,SERS acetylcholine sensor in serum; no disease context,05
+10.1111/1541-4337.70024,39468939,False,nonhuman_only,none,none,SERS review of antibiotics in dairy products,05
+10.1021/cbmi.3c00095,39473463,False,non_sers,none,none,Single-EV optical imaging review; SERS one of several methods,05
+10.7150/thno.100298,39479453,True,sers_human_disease,Other,other,SERS monitoring of dendritic-cell maturation for vaccine/immunotherapy efficacy,05
+10.1021/acsnano.4c06972,39480022,False,sers_no_human_disease,none,none,PBA-based SERS substrates; no disease application,05
+10.1016/j.talanta.2024.127133,39488159,False,nonhuman_only,none,none,Antibiotic detection in water,05
+10.1016/j.aca.2024.343290,39489971,False,sers_no_human_disease,none,none,Chiral SERS sensing of glucose; no disease context,05
+10.1039/d4ay01555j,39494559,False,nonhuman_only,none,none,SERS assay for E. coli in food quality control,05
+10.1021/acs.jpcc.4c04006,39502800,False,sers_no_human_disease,none,none,Mini-review on drug discovery and personalized medicine; no disease-specific clinical focus,05
+10.1080/10408347.2024.2424232,39503994,False,sers_no_human_disease,none,none,SERS review of natural-product analysis and quality control,05
+10.1021/acsami.4c13893,39512135,True,sers_human_disease,Hepatic/renal,diagnostic,SERS detection of uremic toxins for CKD and dialysis monitoring,05
+10.3390/nano14211728,39513809,False,sers_no_human_disease,none,none,3D SERS substrates in solution; generic diagnostics potential,05
+10.3390/nano14211750,39513830,False,nonhuman_only,none,none,SERS review for food safety detection,05
+10.1021/acs.langmuir.4c03042,39514697,True,sers_human_disease,Neuro/psychiatric,diagnostic,SERS microfluidic screening of β-amyloid (Aβ1-42) in simulated CSF (Alzheimer's),05
+10.3390/molecules29215216,39519857,False,nonhuman_only,none,none,MoTe2 SERS detection of prohibited fish drug (aquaculture),05
+10.1111/1556-4029.15652,39526510,False,sers_no_human_disease,none,none,Forensic SERS detection of fentanyl in illicit drug mixtures,05
+10.1016/j.foodchem.2024.141949,39531971,False,nonhuman_only,none,none,SERS detection of antibiotic residues in milk,05
+10.1016/j.aca.2024.343308,39532406,False,nonhuman_only,none,none,SERS detection of chloramphenicol in aquatic environments,05
+10.1016/j.aca.2024.343330,39532415,False,sers_no_human_disease,none,none,Ti3C2Tx/AgNP SERS substrate; no disease application,05
+10.1007/s00216-024-05638-6,39535559,False,sers_no_human_disease,none,none,Mitochondrial pH SERS nanosensor in ferroptosis; only generic disease association,05
+10.1021/acs.est.4c06737,39537382,False,nonhuman_only,none,none,ML-assisted SERS review for environmental applications,05
+10.1016/j.saa.2024.125417,39541643,False,nonhuman_only,none,none,SERS antibiotic detection in poultry-farm context,05
+10.1016/j.talanta.2024.127221,39550809,False,nonhuman_only,none,none,"SERS detection of microplastics in water, soil and air",05
+10.1021/acsomega.4c06734,39554449,False,sers_no_human_disease,none,none,Forensic SERS analysis of dyes on hair,05
+10.1016/j.talanta.2024.127222,39556973,False,sers_no_human_disease,none,none,Intracellular ROS SERS sensing; only generic disease-diagnosis mention,05
+10.1021/acs.analchem.4c05728,39572373,False,nonhuman_only,none,none,SERS detection of pesticides and nanoplastics in fruit and water,05
+10.1016/j.talanta.2024.127248,39579493,False,nonhuman_only,none,none,SERS/PEC detection of kanamycin in milk,05
+10.1016/j.aca.2024.343376,39580159,False,sers_no_human_disease,none,none,Bacterial isolate identification; only generic medical-diagnosis mention,05
+10.1016/j.talanta.2024.127264,39581107,False,sers_no_human_disease,none,none,"Fentanyl biochip; drug-abuse detection, no clinical TDM context",05
+10.1016/j.fochx.2024.101958,39582646,False,nonhuman_only,none,none,SERS detection of Hg2+ in foods,05
+10.1016/j.talanta.2024.127266,39586213,False,nonhuman_only,none,none,SERS detection of bacteria in ballast water,05
+10.1038/s41598-024-74528-9,39587134,False,sers_no_human_disease,none,none,"Cotinine SERS detection in urine/saliva; nicotine exposure, no disease",05
+10.1038/s41598-024-80655-0,39587282,False,sers_no_human_disease,none,none,"Ag/PEDOT fiber SERS substrate; R6G sensing, no disease context",05
+10.1039/d4nr03929g,39588608,False,sers_no_human_disease,none,none,"Plasma-induced AuNP assembly; SERS physics, no disease context",05
+10.3390/bios14110535,39589994,True,sers_human_disease,Cardiovascular,diagnostic,SERS lateral-flow assay for preeclampsia screening (miR-17-5p),05
+10.3390/jfb15110340,39590545,False,non_sers,none,none,Iron-oxide nanoparticle review; SERS only one biosensing application,05
+10.3390/nano14221774,39591017,False,nonhuman_only,none,none,Veterinary drug residue detection in fish,05
+10.3390/nano14221839,39591079,False,sers_no_human_disease,none,none,"SERS nanoprobe review spanning biomedical, food and environmental fields",05
+10.1021/acs.analchem.4c05084,39591559,False,sers_no_human_disease,none,none,Protein-corona effects on melamine SERS; no disease context,05
+10.1016/j.talanta.2024.127224,39591861,False,sers_no_human_disease,none,none,Intracellular H2O2 SERS nanoprobe; no disease context,05
+10.3390/foods13223688,39594103,False,nonhuman_only,none,none,Foodborne bacteria classification in beef,05
+10.1021/acsami.4c14701,39600035,False,sers_no_human_disease,none,none,SERS enantiomer discrimination; no disease context,05
+10.1016/j.talanta.2024.127269,39603020,False,nonhuman_only,none,none,SERS imaging of pesticide transport in plants,05
+10.1016/j.bios.2024.116970,39603214,False,sers_no_human_disease,none,none,Raman/SERS review of extracellular vesicles; no explicit human disease,05
+10.1016/j.saa.2024.125514,39622119,False,nonhuman_only,none,none,Paraquat SERS sensor in agricultural water and soil,05
+10.1515/nanoph-2023-0659,39633674,False,nonhuman_only,none,none,SERS detection/degradation of antibiotics in the environment,05
+10.1021/acs.analchem.4c04544,39635851,True,sers_human_disease,Oncology,diagnostic,SERS H2O2 sensor discriminating cancerous vs healthy cells,05
+10.1016/j.saa.2024.125509,39637569,False,sers_no_human_disease,none,none,AgNP/AgNP hot-spot SERS substrate; no disease application,05
+10.1016/j.aca.2024.343470,39643319,False,nonhuman_only,none,none,SERS detection of antibiotic residues in milk and honey,05
+10.1016/j.aca.2024.343471,39643322,False,nonhuman_only,none,none,SERS microfluidic detection of geosmin in aquatic environment,05
+10.1016/j.talanta.2024.127328,39644675,True,sers_human_disease,Oncology,diagnostic,SERS hydrogel patch for H2O2 in body fluids and cancerous cells,05
+10.1016/j.saa.2024.125525,39644818,False,sers_no_human_disease,none,none,Sweat glucose/lactate SERS sensing; no disease context stated,05
+10.1016/j.talanta.2024.127351,39657522,True,sers_human_disease,Infectious,diagnostic,SERS lateral-flow immunoassay for influenza A virus antibodies,05
+10.1016/j.bios.2024.117036,39657552,False,sers_no_human_disease,none,none,Digital microfluidic SERS bioanalysis; no disease context,05
+10.1007/s44211-024-00695-4,39661318,False,sers_no_human_disease,none,none,ML classification of antibiotic SERS spectra; no disease context,05
+10.1016/j.saa.2024.125566,39667058,False,nonhuman_only,none,none,SERS detection/degradation of drugs in wastewater,05
+10.1016/j.saa.2024.125565,39667059,False,sers_no_human_disease,none,none,EC-SERS structure of urotensin II peptide; no disease context,05
+10.1016/j.jenvman.2024.123561,39673859,False,nonhuman_only,none,none,Chiral Au@Pt SERS for H2O2/Hg2+ environmental monitoring,05
+10.1016/j.addr.2024.115483,39675433,True,sers_human_disease,Other,review,Review of SERS monitoring of drugs and metabolites in clinical biofluids,05
+10.1515/nanoph-2023-0362,39678181,False,sers_no_human_disease,none,none,Review of SERS live-cell imaging; no disease focus,05
+10.1021/acs.analchem.4c05136,39695380,False,sers_no_human_disease,none,none,"SERS bisphosphonate dissolution testing; pharmaceutical QC, not clinical",05
+10.1186/s13287-024-04109-0,39696645,False,sers_no_human_disease,none,none,MSC expansion metabolic profiling; no disease context,05
+10.1021/jacs.4c11174,39705542,False,non_sers,none,none,Plasma hydrocarbon chemistry; SER denotes specific energy requirement,05
+10.1016/j.bios.2024.117053,39708494,False,nonhuman_only,none,none,SERS detection of Fusarium spores in agri-food,05
+10.1016/j.jhazmat.2024.136945,39708602,False,nonhuman_only,none,none,SERS detection of thiram on apple surfaces,05
+10.1038/s41378-024-00834-x,39715745,False,nonhuman_only,none,none,SERS detection of foodborne pathogens in raw poultry,05
+10.1002/advs.202412732,39716903,False,nonhuman_only,none,none,Plant VOC SERS sensor; plant and fungal infection study,05
+10.1007/s00604-024-06897-x,39718634,False,nonhuman_only,none,none,SERS aptasensor for sulfadimethoxine in food,05
+10.1021/acssensors.4c02651,39719049,False,sers_no_human_disease,none,none,SERS detection of explosives; no disease context,05
+10.1016/j.ab.2024.115753,39719190,False,non_sers,none,none,Plasmonic-sensor clinical review; SERS one of several modalities,05
+10.1016/j.saa.2024.125642,39721488,False,nonhuman_only,none,none,SERS detection of plastics in environmental water,05
+10.1002/smll.202409806,39726305,True,sers_human_disease,Oncology,diagnostic,Label-free SERS classification of cancerous vs normal cell-derived exosomes,05
+10.1002/open.202400017,39727228,False,non_sers,none,none,LSPR dark-field imaging review; SERS only incidental,05
+10.3390/bios14120564,39727829,False,sers_no_human_disease,none,none,Review of SERS for urinary metabolites; no named disease or clinical focus,05
+10.3390/bios14120591,39727856,False,nonhuman_only,none,none,SERS detection of melamine in milk,05
+10.3390/bios14120593,39727858,False,non_sers,none,none,Portable nanoplasmonic biosensor review; SERS one design class,05
+10.1136/bmjpo-2024-003187,39741002,False,non_sers,none,none,Myopia spectacle study; SER denotes spherical equivalent refraction,05
+10.1016/j.snb.2024.136811,39744119,False,sers_no_human_disease,none,none,"Thrombin/VEGF aptasensor; generic disease-biomarker framing, no named disease",05
+10.1021/acs.jafc.4c09799,39748628,False,nonhuman_only,none,none,SERS/PCR detection of S. aureus in milk,05
+10.1021/acssensors.4c02611,39749546,False,sers_no_human_disease,none,none,Functional-nucleic-acid SERS review; broad disease/environment/food scope,05
+10.1016/j.bios.2024.117114,39752887,False,nonhuman_only,none,none,SERS detection of tetracyclines in honey,05
+10.1016/j.talanta.2024.127458,39755075,False,nonhuman_only,none,none,SERS detection of S. aureus in food,05
+10.1016/j.saa.2024.125593,39756248,True,sers_human_disease,Other,diagnostic,SERS sensor for paraquat detection in poisoning cases,05
+10.1016/j.jpha.2024.02.013,39759973,False,sers_no_human_disease,none,none,LSPR/SERS analytical review; no human disease focus,05
+10.3390/foods13244125,39767067,False,non_sers,none,none,MIP mycotoxin review; SERS one of several sensing platforms,05
+10.3390/pathogens13121075,39770335,False,non_sers,none,none,Salmonella food-detection review; SERS one emerging method,05
+10.3390/v16121840,39772150,False,non_sers,none,none,Phage-based Salmonella food review; SERS one of several methods,05
+10.1021/acs.analchem.4c05745,39772455,False,sers_no_human_disease,none,none,Calixarene SERS for choline/succinylcholine; no disease context,05
+10.1021/acsnano.4c15509,39772468,False,sers_no_human_disease,none,none,"Review of SERS ROS detection; broad, no disease focus",05
+10.1007/s00604-024-06872-6,39786667,False,nonhuman_only,none,none,SERS detection of chloramphenicol in food,05
+10.1016/j.foodchem.2025.142800,39788011,False,nonhuman_only,none,none,SERS detection of E. coli in food,05
+10.1016/j.aca.2024.343264,39788643,False,sers_no_human_disease,none,none,SERS EV-biosensor review; no disease focus,05
+10.1016/j.saa.2025.125700,39793252,False,nonhuman_only,none,none,SERS detection of antibiotics in wastewater,05
+10.1007/s00216-024-05714-x,39794477,False,nonhuman_only,none,none,"SERS detection of ofloxacin in honey, milk and pork",05
+10.3390/molecules30010015,39795073,True,sers_human_disease,Other,review,Review of SERS for therapeutic drug monitoring,05
+10.1021/acssensors.4c02556,39808759,False,nonhuman_only,none,none,Microneedle SERS for meat spoilage amines (food safety),05
+10.1016/j.jhazmat.2025.137150,39808959,False,sers_no_human_disease,none,none,SERS detection of nerve agents on surfaces; no clinical context,05
+10.1021/acsami.4c20139,39817464,True,sers_human_disease,Oncology,other,SERS nanotags for intraoperative sentinel lymph node localization,05
+10.1016/j.jhazmat.2025.137197,39818057,False,nonhuman_only,none,none,SERS detection of pesticides on fruit,05
+10.1021/acs.nanolett.4c03703,39818848,False,nonhuman_only,none,none,"Wastewater-based bacterial surveillance; environmental, not clinical",05
+10.1136/bmjoq-2024-002880,39824526,False,non_sers,none,none,Healthcare safety-event report study; SER not SERS,05
+10.1016/j.talanta.2025.127604,39827478,False,nonhuman_only,none,none,SERS detection of anabolic steroids in water and food,05
+10.1016/j.aca.2024.343589,39832859,False,nonhuman_only,none,none,SERS detection/sterilization of foodborne pathogens,05
+10.1039/d4an01496k,39835803,False,sers_no_human_disease,none,none,SERS/IR detection of xylazine in illicit opioids; forensic,05
+10.1016/j.cca.2025.120148,39842651,False,sers_no_human_disease,none,none,Review of SERS for exosome detection; generic early-diagnosis framing,05
+10.1021/acssensors.4c03151,39847439,False,nonhuman_only,none,none,SERS detection of bacterial spores in milk/food,05
+10.1021/acs.langmuir.4c04105,39847450,False,nonhuman_only,none,none,SERS detection of textile dyes in wastewater,05
+10.1021/acs.jpclett.4c03478,39849911,False,sers_no_human_disease,none,none,SERS DNA structural analysis; no disease context,05
+10.3390/bios15010029,39852080,False,nonhuman_only,none,none,"Aptamer SERS review for pesticides, antibiotics and toxins",05
+10.3390/ijms26020709,39859423,False,sers_no_human_disease,none,none,Nanozyme SERS review; food/environment/biomedical broad scope,05
+10.3390/molecules30020231,39860101,True,sers_human_disease,Other,other,SERS monitoring of neuromuscular blocker-sugammadex complexation for anesthesia,05
+10.1016/j.jhazmat.2025.137283,39862783,False,sers_no_human_disease,none,none,SERS/ECL detection of bacterial lipopolysaccharide; no disease context,05
+10.1016/j.jcis.2025.01.129,39862849,False,nonhuman_only,none,none,Thermoresponsive SERS substrate for thiram on apple peel,05
+10.1016/j.jhazmat.2025.137279,39864195,False,nonhuman_only,none,none,SERS detection of antibiotics in frozen chicken,05
+10.1134/s000629792412006x,39865030,False,nonhuman_only,none,none,Aptamer-SERS detection of deoxynivalenol in wheat,05
+10.1021/acs.analchem.4c01844,39873317,False,sers_no_human_disease,none,none,Plasmonic slippery SERS surface; generic analytical applications,05
+10.1021/acsabm.4c01697,39889147,False,sers_no_human_disease,none,none,Ag nanomushroom SERS for trace proteins; no disease context,05
+10.1021/acs.analchem.4c06713,39893667,False,nonhuman_only,none,none,SERS detection of lomefloxacin in food,05
+10.1016/j.saa.2025.125797,39899965,False,sers_no_human_disease,none,none,SERS microfluidic review; broad bioanalytical scope,05
+10.1016/j.saa.2025.125818,39899967,False,nonhuman_only,none,none,SERS detection of enrofloxacin in pork,05
+10.1021/acs.analchem.4c06724,39901357,True,sers_human_disease,Other,other,SERS detection of multiple drugs in serum for TDM,05
+10.1021/acs.analchem.4c05999,39908397,False,sers_no_human_disease,none,none,"Fentanyl breath-aerosol SERS; drug-ingestion detection, no TDM/disease context",05
+10.1021/acs.analchem.5c00036,39914878,False,sers_no_human_disease,none,none,Chiral SERS sensing; generic disease-diagnosis mention only,05
+10.1016/j.bmcl.2025.130131,39923906,False,sers_no_human_disease,none,none,Molecular-beacon SERS with Fusarium DNA; no human disease,05
+10.1039/d4ra07718k,39926238,False,sers_no_human_disease,none,none,PIERS/Ag-TiO2 SERS technique; no disease application,05
+10.1021/acs.analchem.4c05906,39928859,False,sers_no_human_disease,none,none,SERS albumin quantification in endothelium permeability assay; no disease context,05
+10.1073/pnas.2422537122,39928861,False,sers_no_human_disease,none,none,PAH exposure monitoring in human placenta; no disease diagnosis or clinical care,05
+10.1007/s00604-025-07025-z,39934430,False,nonhuman_only,none,none,SERS detection of thiram and malachite green on fruit/water,05
+10.1016/j.saa.2025.125864,39938329,True,sers_human_disease,Infectious,diagnostic,Label-free SERS of patient serum for typhoid fever diagnosis and staging,06
+10.3390/molecules30030738,39942840,False,sers_no_human_disease,none,none,Review of fullerene Raman/SERS characterization; no human disease,06
+10.1021/acsomega.4c08791,39959079,False,sers_no_human_disease,none,none,Gold nanoraspberry SERS substrate optimization; no disease context,06
+10.1021/acssensors.4c02722,39960422,False,sers_no_human_disease,none,none,Aptamer-AuNP conjugation optimization for generic multifactorial-disease biomarkers; no named disease,06
+10.1016/j.bios.2025.117245,39965415,True,sers_human_disease,Infectious,diagnostic,SERS plus deep learning for open-set bacterial identification in medical/healthcare settings,06
+10.1016/j.saa.2025.125920,39983279,False,nonhuman_only,none,none,SERS detection of pesticide thiram on apple; food/environmental,06
+10.1002/jrs.6653,39991075,False,sers_no_human_disease,none,none,SERS nanoparticle spectral unmixing for imaging assays; no disease,06
+10.1038/s44328-025-00033-2,39991468,False,sers_no_human_disease,none,none,Perspective on AI in SERS sensing; no disease focus,06
+10.1021/acsami.4c21069,39991923,True,sers_human_disease,Metabolic/endocrine,diagnostic,Perovskite SERS substrate for cysteine detection proposed for hyperhomocysteinemia diagnosis,06
+10.1021/acsami.4c17502,39991932,False,sers_no_human_disease,none,none,Broad SERS biomedical applications review; no specific human disease,06
+10.1007/s00604-025-07045-9,39992489,False,nonhuman_only,none,none,SERS probe for peroxynitrite in environmental/bovine serum samples; no human disease,06
+10.3390/bios15020069,39996971,False,nonhuman_only,none,none,SERS pesticide monitoring in agrifood systems,06
+10.3390/bios15020115,39997017,False,sers_no_human_disease,none,none,Review of SERS micro/nanomachines for biosensing; no disease focus,06
+10.3390/nano15040266,39997829,False,sers_no_human_disease,none,none,SERS substrate for exosome detection; no named disease,06
+10.3390/s25041165,40006394,False,sers_no_human_disease,none,none,Simulated SERS biosensing platform; generic diagnostics only,06
+10.1002/cphc.202401008,40008947,False,sers_no_human_disease,none,none,"Spherical nucleic acid synthesis concept; SERS application general, no disease",06
+10.1002/smtd.202402056,40012410,False,sers_no_human_disease,none,none,Review of 2D-material SERS substrates; no disease focus,06
+10.1021/acsnano.4c15877,40014676,False,sers_no_human_disease,none,none,Review of SERS for biomolecular sensing and healthcare monitoring; no specific disease,06
+10.1016/j.aca.2025.343748,40015786,False,sers_no_human_disease,none,none,Label-free SERS tracking mitophagy in cells; no human disease context,06
+10.1016/j.saa.2025.125801,40023615,True,sers_human_disease,Other,other,SERS detection of methotrexate in patient serum for clinical drug monitoring,06
+10.1016/j.saa.2025.125957,40024086,False,sers_no_human_disease,none,none,"Review of wearable SERS for health management; generic early detection, no disease",06
+10.1021/acsami.4c21938,40025671,False,nonhuman_only,none,none,SERS detection of veterinary drug residues in meat; food application,06
+10.2533/chimia.2025.46,40026091,False,non_sers,none,none,"General handheld Raman instrumentation article; SERS incidental, no disease focus",06
+10.1007/s00604-025-07055-7,40029454,False,sers_no_human_disease,none,none,Review of MOF-SERS probes for biomarkers and pollutants; no specific disease,06
+10.1002/smll.202410250,40042411,False,sers_no_human_disease,none,none,In situ SERS imaging of intracellular CO2 reduction; no disease,06
+10.1007/s00604-025-07029-9,40050515,False,sers_no_human_disease,none,none,Review of SERS in pharmaceutical analysis; no human disease focus,06
+10.1039/d4na00942h,40052083,False,sers_no_human_disease,none,none,Flexible SERS substrate development; generic medical diagnostics only,06
+10.1016/j.talanta.2025.127869,40054215,False,sers_no_human_disease,none,none,SERS classification of DNA secondary structures; no disease context,06
+10.1021/acssensors.4c02391,40079413,False,sers_no_human_disease,none,none,COF nanoconfinement SERS single-molecule detection; no disease,06
+10.1038/s41538-025-00393-z,40089516,False,nonhuman_only,none,none,Review of SERS veterinary drug detection in animal products; food safety,06
+10.1016/j.saa.2025.126037,40090103,False,sers_no_human_disease,none,none,SERS detection of methamphetamine for law enforcement; not clinical,06
+10.1016/j.saa.2025.126051,40090104,True,sers_human_disease,Infectious,review,"Review of SERS for bacterial metabolism, antibiotic resistance and species ID in clinical microbiology",06
+10.1016/j.talanta.2025.127926,40090253,False,sers_no_human_disease,none,none,SERS substrate for folic acid and thiram; no human disease context,06
+10.3390/s25051367,40096150,False,sers_no_human_disease,none,none,"Review of wearable plasmonic SERS sensors; broad healthcare/environmental, no disease",06
+10.1016/j.envint.2025.109365,40101528,False,non_sers,none,none,Review of environmental pollutant detection for public health; SERS one of many tools,06
+10.1016/j.saa.2025.126055,40101644,False,sers_no_human_disease,none,none,MXene SERS detection of cyclophosphamide in aqueous media; no clinical context,06
+10.1016/j.bios.2025.117363,40107071,False,nonhuman_only,none,none,SERS detection of S. aureus in milk for food safety,06
+10.1016/j.talanta.2025.127931,40112588,False,nonhuman_only,none,none,SERS identification of medicinal/edible homologs for quality control; food/plant,06
+10.1016/j.envpol.2025.126083,40113206,False,nonhuman_only,none,none,Antibiotic SERS database for environmental monitoring; no human clinical study,06
+10.1016/j.talanta.2025.127979,40117871,True,sers_human_disease,Other,other,SERS detection of analgesics in clinical patient serum for perioperative drug monitoring,06
+10.1016/j.saa.2025.126085,40127614,False,sers_no_human_disease,none,none,"Decavanadate-modified AuNP SERS substrate; dye/antibiotic detection, no disease",06
+10.1039/d4an01576b,40130277,False,non_sers,none,none,"Review of optical sensors for microcystin-LR in water; SERS one modality, environmental",06
+10.3390/bios15030155,40136952,False,non_sers,none,none,"Review of CRISPR/Cas biosensors; SERS one of several readouts, no disease focus",06
+10.1021/acs.analchem.5c00240,40145874,False,nonhuman_only,none,none,Pathogenic E. coli sensor array validated in food; food safety focus,06
+10.1016/j.jhazmat.2025.138043,40147134,False,nonhuman_only,none,none,Sc-doped MoS2 SERS substrate tested on aspartame and thiabendazole; food/environment,06
+10.1016/j.saa.2025.126091,40147399,False,sers_no_human_disease,none,none,SERS/DFT study of 5-halouracils as biomarkers/water pollutants; no disease,06
+10.1016/j.talanta.2025.128002,40154046,False,nonhuman_only,none,none,SERS detection of diquat and dipterex in fruits and vegetables,06
+10.1016/j.talanta.2025.127957,40154048,False,non_sers,none,none,Review of nanozyme biosensors for pathogenic bacteria; SERS one of several modalities,06
+10.1021/acs.nanolett.5c01071,40177940,False,nonhuman_only,none,none,SERS monitoring of cell culture media for biomanufacturing; industrial application,06
+10.1021/acs.nanolett.5c01214,40179073,False,sers_no_human_disease,none,none,Single-molecule SERS of BSA unfolding; no disease context,06
+10.1016/j.saa.2025.126148,40184987,False,sers_no_human_disease,none,none,DFT/SERS study of cytosine adsorption on nanorings; no disease,06
+10.1016/j.colsurfb.2025.114676,40186924,False,nonhuman_only,none,none,SERS detection of dyes and bacteria in environment; nonhuman focus despite infection mention,06
+10.1016/j.aca.2025.343920,40187885,False,nonhuman_only,none,none,SERS detection of pharmaceutical pollutants in aquaculture wastewater,06
+10.1007/s00604-025-07118-9,40188415,False,nonhuman_only,none,none,Au-ZnO SERS substrate for antibiotic residue detection in water,06
+10.1016/j.saa.2025.126160,40188571,False,sers_no_human_disease,none,none,Au@Ag SERS biosensing of ergothioneine in fetal bovine serum; no disease,06
+10.1016/j.saa.2025.126171,40194369,False,nonhuman_only,none,none,SERS bacterial detection and sterilization for food safety,06
+10.1039/d4an00978a,40195691,False,sers_no_human_disease,none,none,ML-SERS glutathione redox ratio in aqueous solutions; generic disease mention only,06
+10.1002/adma.202503146,40200710,False,non_sers,none,none,Optical synaptic device study; SERS used only for charge-transfer characterization,06
+10.1021/acssensors.5c00020,40202271,False,non_sers,none,none,Review of nanomaterials-CRISPR optical detection; SERS one of several modalities,06
+10.1002/smsc.202200093,40212057,False,sers_no_human_disease,none,none,Microfluidic EC-SERS chip for neurotransmitters (ascorbic acid demo); no named disease,06
+10.1016/j.bios.2025.117462,40215697,True,sers_human_disease,Oncology,diagnostic,"Perovskite SERS aptasensor for neuron-specific enolase, a clinical tumor marker",06
+10.1016/j.saa.2025.126158,40222229,False,sers_no_human_disease,none,none,SERS detection of GABA in human serum; no disease context,06
+10.1039/d4bm01529k,40237173,False,sers_no_human_disease,none,none,3D-printed plasmonic hydrogel scaffolds for SERS biosensing; no disease,06
+10.3390/foods14071115,40238249,False,nonhuman_only,none,none,Review of SERS for food safety; food contaminants only,06
+10.1016/j.ijbiomac.2025.142658,40239778,False,sers_no_human_disease,none,none,Cellulose nanofiber/Ag Raman sensing study; no human disease,06
+10.1021/acs.nanolett.5c01177,40241681,False,sers_no_human_disease,none,none,Single-molecule SERS discrimination of proline/hydroxyproline; generic early-diagnosis claim,06
+10.1002/chem.202500915,40243621,False,sers_no_human_disease,none,none,SERS-active aggregates for biofluid biosensing; generic diagnostics only,06
+10.1016/j.saa.2025.126238,40267578,False,sers_no_human_disease,none,none,SERS monitoring of H2O2 and ascorbic acid in human serum; no disease,06
+10.1002/smll.202500881,40270294,False,non_sers,none,none,Laser microwelding study with SERS sensing demo; no disease,06
+10.1002/jdn.70017,40271837,False,non_sers,none,none,SERS = Self-Esteem Rating Scale (non-Raman acronym),06
+10.1039/d5dt00292c,40275730,False,non_sers,none,none,Single-molecule conductance study; SERS only supporting characterization,06
+10.1039/d5ra01238d,40275871,False,sers_no_human_disease,none,none,Photocatalytic SERS for 4-nitrophenol pesticide and urea; no disease,06
+10.3390/metabo15040233,40278362,False,non_sers,none,none,Review of veterinary drug residue detection in animal foods; SERS one technique,06
+10.1021/acs.nanolett.5c01375,40279475,False,sers_no_human_disease,none,none,NIR-SERS in vivo miRNA imaging probes; no named disease,06
+10.3390/foods14081393,40282794,False,nonhuman_only,none,none,Review of SERS for biotoxins in foods; food safety,06
+10.3390/s25082457,40285147,False,nonhuman_only,none,none,SERS immunochromatographic assay for E. coli O157:H7 in food,06
+10.3390/molecules30071585,40286164,True,sers_human_disease,Other,other,TLC-SERS measurement of local anesthetics in human plasma for patient medication safety,06
+10.1016/j.foodchem.2025.144474,40288336,False,nonhuman_only,none,none,SERS detection of malachite green in fish; food safety,06
+10.1039/d4tb02721c,40292513,True,sers_human_disease,Other,review,Review of SERS-LFIA for in vitro diagnosis of disease biomarkers,06
+10.1039/d5cc00931f,40293333,False,sers_no_human_disease,none,none,"Microneedle ISF miRNA detection; generic diagnostics, no named disease",06
+10.1016/j.saa.2025.126285,40294575,False,sers_no_human_disease,none,none,Review of SERS plus AI and microfluidics for biomedical applications; no disease focus,06
+10.1002/smll.202500770,40296372,False,sers_no_human_disease,none,none,"Wearable SERS patch for sweat chiral drug metabolites; health monitoring, no disease",06
+10.1021/acs.jpcb.5c00200,40298373,False,sers_no_human_disease,none,none,Single-base DNA SERS detection; generic genetic-disorder risk mention,06
+10.1016/j.talanta.2025.128223,40300474,False,non_sers,none,none,Review of CRISPR/Cas13a biosensors for ncRNA; SERS one of several signal modes,06
+10.1016/j.saa.2025.126314,40311255,False,nonhuman_only,none,none,Digital SERS aptasensor for E. coli in food samples,06
+10.1007/s00216-025-05887-z,40319166,False,sers_no_human_disease,none,none,Janus particle self-assembly SERS substrate; generic diagnostics,06
+10.1021/acsomega.5c00838,40321535,True,sers_human_disease,Neuro/psychiatric,diagnostic,SERS of urine extracellular vesicles with ML for Duchenne muscular dystrophy diagnosis and monitoring,06
+10.1039/d5nh00098j,40331775,False,non_sers,none,none,Review of aptasensors for infectious disease; SERS only one of many readouts,06
+10.1007/s00604-025-07181-2,40332633,False,non_sers,none,none,Review of MXene nanocomposites for biomedical use; SERS only one property,06
+10.1021/acs.analchem.5c00167,40340302,True,sers_human_disease,Other,review,Perspective on SERS breath-based diagnostics for human health conditions,06
+10.1021/acssensors.5c00656,40340371,False,sers_no_human_disease,none,none,Dual-mode nanoprobe for HSP90 mRNA/ONOO- in cells; generic disease mention,06
+10.1002/smtd.202500198,40342228,False,sers_no_human_disease,none,none,Elastomeric SERS substrate for R6G detection; no disease,06
+10.1039/d4cs00427b,40354162,False,non_sers,none,none,"Review of integrative plasmonics; SERS not a focus, molecular diagnostics generic",06
+10.1016/j.talanta.2025.128290,40354713,False,non_sers,none,none,Review of nanozyme biosensors for food contaminants; SERS one of several types,06
+10.1016/j.jcis.2025.137840,40359632,False,nonhuman_only,none,none,SERS detection of oxytetracycline in food,06
+10.3390/ijms26094218,40362455,False,nonhuman_only,none,none,SERS/ML detection of fungal and bacterial glycans; no human clinical context,06
+10.3390/molecules30091876,40363683,False,sers_no_human_disease,none,none,"SERS sperm quality discrimination; reproductive diagnostics, no disease",06
+10.1002/advs.202505714,40364671,False,sers_no_human_disease,none,none,Pickering emulsion SERS sensors for biofluids; no disease,06
+10.1039/d5ra02160j,40365223,False,nonhuman_only,none,none,TiO2@Gr-AuNP SERS substrate for pollutants and pesticides,06
+10.1007/s12088-024-01300-y,40371017,False,non_sers,none,none,Review of MIP-paper analytical devices; SERS one of several detection modes,06
+10.1007/s12088-024-01318-2,40371023,False,non_sers,none,none,"Review of graphene biosensors; SERS incidental, disease diagnosis generic",06
+10.1007/s12088-024-01331-5,40371044,False,non_sers,none,none,Review of AuNP OA biomarker detection; SERS one of several AuNP modalities,06
+10.1016/j.saa.2025.126376,40378484,False,sers_no_human_disease,none,none,SERS/colorimetric GSH detection; generic early-diagnosis claim,06
+10.1021/envhealth.4c00210,40400553,False,sers_no_human_disease,none,none,"SERS/SEM of microplastics in infusion fluids; exposure risk, no disease",06
+10.1039/d5nr01491c,40402131,False,nonhuman_only,none,none,EC-SERS for food adulterants and pharmaceutical additives; nonhuman,06
+10.1039/d5tb00298b,40405836,False,sers_no_human_disease,none,none,MXene SERS quantification of ciprofloxacin; generic diagnostic mention,06
+10.1016/j.saa.2025.126434,40408888,False,sers_no_human_disease,none,none,MOF/COF SERS detection of 17beta-estradiol in human serum; no named disease,06
+10.1016/j.talanta.2025.128368,40409001,False,nonhuman_only,none,none,"Magnetic SERS detection of salmonella in water, milk, shrimp",06
+10.1016/j.saa.2025.126442,40412235,False,nonhuman_only,none,none,SERS determination of scale inhibitor for petroleum industry,06
+10.7759/cureus.82973,40416254,False,non_sers,none,none,SERs = surgical emergency rooms (non-Raman acronym),06
+10.1039/d4tc05420b,40417182,False,sers_no_human_disease,none,none,Review of semiconductor SERS metasurfaces; no disease focus,06
+10.1002/smll.202501655,40420628,False,nonhuman_only,none,none,Metallic chalcogenide SERS substrate for metamitron herbicide in water,06
+10.1002/smll.202501338,40424064,False,nonhuman_only,none,none,SERS microfluidic platform for online chemical reaction process analysis,06
+10.1021/acsanm.5c01103,40432749,False,nonhuman_only,none,none,"Paper SERS substrate for environmental contaminants (dye, pesticides)",06
+10.1039/d5na00243e,40438667,False,sers_no_human_disease,none,none,Thermoresponsive AuNP SERS study; generic drug delivery/photothermal mention,06
+10.1002/smll.202501808,40442953,False,nonhuman_only,none,none,SERS wrapper for food quality monitoring and preservation,06
+10.1039/d5ay00299k,40443212,False,nonhuman_only,none,none,SERS detection of cypermethrin pesticide in environmental/agricultural monitoring,06
+10.1177/00368504251342977,40443291,True,sers_human_disease,Oncology,review,Review of SERS for COVID-19 and cancer diagnosis and therapy,06
+10.1002/chir.70039,40444569,False,non_sers,none,none,Colorimetric chiral drug sensor; SERS only characterization,06
+10.1007/s00604-025-07257-z,40445388,False,nonhuman_only,none,none,SERS detection of enrofloxacin in crayfish/aquaculture,06
+10.1016/j.bios.2025.117629,40446614,False,sers_no_human_disease,none,none,Sweat glucose/lactate SERS-colorimetric sensor; no named disease,06
+10.1016/j.saa.2025.126482,40446718,True,sers_human_disease,Other,diagnostic,Label-free serum SERS plus ML for diagnosis/classification of uterine diseases in patients,06
+10.1080/10408347.2025.2511136,40448700,False,non_sers,none,none,"Review of Hg2+ detection methods; SERS one signal mode, environmental",06
+10.3389/fchem.2025.1571986,40469938,False,sers_no_human_disease,none,none,Recycled-paper SERS substrate with violacein probe; no disease,06
+10.1039/d5ay00529a,40470889,False,nonhuman_only,none,none,SERS detection of foodborne pathogens; food safety,06
+10.1016/j.aca.2025.344133,40480713,False,nonhuman_only,none,none,CRISPR/Cas12a-SERS norovirus detection in water and food,06
+10.1080/19440049.2025.2512879,40489525,False,nonhuman_only,none,none,TLC-SERS detection of prohibited drug residues in shrimp,06
+10.1021/acs.analchem.5c01003,40493246,False,non_sers,none,none,"Perspective on microneedle ISF sensors; SERS one of several modalities, no specific disease",06
+10.1186/s13071-025-06831-x,40495220,False,nonhuman_only,none,none,SERS/ANN mosquito age estimation for vector control; not human clinical,06
+10.1016/j.saa.2025.126547,40499326,False,nonhuman_only,none,none,MoS2/MoOx SERS substrate for bright blue dyes; food safety,06
+10.1016/j.talanta.2025.128446,40499388,False,nonhuman_only,none,none,SERS/photocatalysis for tetracycline in milk; food/environment,06
+10.1007/s00464-025-11839-6,40500542,False,non_sers,none,none,Bariatric surgery ergonomics study; Sers is a cited author name,06
+10.1007/s00604-025-07255-1,40512407,False,sers_no_human_disease,none,none,Au/Ag PS sphere SERS substrate for BSA and malachite green; generic diagnostics,06
+10.1364/ol.564493,40512908,False,sers_no_human_disease,none,none,Optical fiber SERS probe for dyes and uric acid; no disease context,06
+10.1039/d5an00454c,40525348,False,nonhuman_only,none,none,foodborne pathogen SERS in raw meat; food safety only,07
+10.1002/adma.202502162,40534383,False,sers_no_human_disease,none,none,"urine drug-residue kit; generic clinical diagnosis, no named disease or TDM",07
+10.1039/d5nh00292c,40534580,False,non_sers,none,none,broad AuNP-lipid membrane review; SERS only incidental,07
+10.1021/acs.analchem.5c01454,40539989,True,sers_human_disease,Neuro/psychiatric,diagnostic,SERS dopamine assay in CSF/urine proposed for diagnosing and monitoring neurological disorders,07
+10.1021/acs.analchem.5c03127,40543088,False,sers_no_human_disease,none,none,"protein matrix effects on SERS; model analytes, no disease context",07
+10.1016/j.foodchem.2025.145193,40544590,False,nonhuman_only,none,none,quinolone antibiotics in milk; food safety,07
+10.3390/bios15060350,40558432,True,sers_human_disease,Other,review,review of microneedle-based SERS sampling for disease diagnosis and drug monitoring,07
+10.3390/bios15060363,40558445,False,nonhuman_only,none,none,hydrogel SERS review for food safety only,07
+10.3390/bios15060375,40558457,False,non_sers,none,none,nanozyme point-of-care review; SERS one of several modalities,07
+10.3390/bios15060378,40558460,False,non_sers,none,none,optical pathogen biosensor review; SERS one of several methods; food/environment settings,07
+10.3390/nano15120944,40559307,False,sers_no_human_disease,none,none,"antibiotic SERS substrate; food/water focus, generic medicine mention",07
+10.1016/j.foodchem.2025.145178,40561762,False,nonhuman_only,none,none,rapeseed fungal pathogen detection; agriculture,07
+10.1007/s00604-025-07323-6,40571768,False,nonhuman_only,none,none,pesticide residues on food surfaces; food safety,07
+10.3389/fchem.2025.1568867,40575464,False,non_sers,none,none,forensic sensor review; SERS one of several low-cost technologies,07
+10.1002/adma.202506426,40576498,False,nonhuman_only,none,none,Hg/methylmercury in solid matrices; environmental/food monitoring,07
+10.1021/acs.nanolett.5c02299,40586615,True,sers_human_disease,Metabolic/endocrine,diagnostic,intraoperative SERS plasma assessment of parathyroidectomy outcomes in patients,07
+10.1021/acs.langmuir.5c01229,40600622,False,nonhuman_only,none,none,fishery drug detection; aquaculture,07
+10.1007/s00604-025-07328-1,40601016,False,nonhuman_only,none,none,tetracycline detection for food/environmental monitoring,07
+10.1016/j.forsciint.2025.112550,40609226,False,non_sers,none,none,forensic illicit-drug nanotech review; SERS one of several approaches,07
+10.1186/s12951-025-03563-z,40615894,True,sers_human_disease,Other,other,SERS tracking of AuNP gene/photothermal therapy in osteoarthritis,07
+10.1016/j.bios.2025.117747,40617028,False,sers_no_human_disease,none,none,multidimensional SERS bacterial identification; no clinical disease context,07
+10.1007/s00604-025-07348-x,40627034,False,sers_no_human_disease,none,none,"aromatic amines in serum/urine; analytical method, no disease context",07
+10.1002/adma.202504436,40631669,False,sers_no_human_disease,none,none,single-polypeptide SERS readout; no disease context,07
+10.1016/j.saa.2025.126670,40639116,False,sers_no_human_disease,none,none,anti-doping anabolic steroid SERS; generic clinical toxicology mention,07
+10.1021/acs.analchem.5c01444,40643313,False,sers_no_human_disease,none,none,online ATP monitoring in CSF; no explicit disease context,07
+10.3390/s25133920,40648178,False,nonhuman_only,none,none,neomycin/chloramphenicol residues in chicken meat; food safety,07
+10.1016/j.jpba.2025.117042,40652809,False,non_sers,none,none,SPR/LSPR point-of-care sensor review; SERS not a focus,07
+10.1002/smsc.202400478,40657182,False,sers_no_human_disease,none,none,Ag dendrite substrate synthesis; no disease application,07
+10.1002/adma.202502171,40658895,False,non_sers,none,none,broad plasmonic nanomaterial review; SERS one of many topics,07
+10.1016/j.cis.2025.103594,40664096,True,sers_human_disease,Other,review,review of ML-assisted SERS for clinical diagnosis and health monitoring,07
+10.1016/j.foodchem.2025.145529,40669393,False,nonhuman_only,none,none,pesticide residues on food surfaces; food safety,07
+10.1016/j.foodchem.2025.145535,40675078,False,nonhuman_only,none,none,anabolic steroids in food/pharma products; anti-doping/quality control,07
+10.1016/j.saa.2025.126711,40700937,False,nonhuman_only,none,none,pesticide residue detection on apples; food safety,07
+10.1021/acsami.5c08361,40702643,False,nonhuman_only,none,none,foodborne bacterial LPS detection; food safety,07
+10.3390/bios15070464,40710113,False,nonhuman_only,none,none,Salmonella detection in foods/animals; food safety,07
+10.3390/toxins17070348,40711159,False,non_sers,none,none,mycotoxin lateral-flow assay review; SERS only supplementary,07
+10.1021/jacs.5c09123,40711259,False,sers_no_human_disease,none,none,in situ electrochemical SERS of ammonia oxidation catalysis,07
+10.1007/s00604-025-07370-z,40715547,False,nonhuman_only,none,none,antibiotics on chicken wing surfaces; food safety,07
+10.1111/tct.70162,40716782,False,non_sers,none,none,simulation escape rooms (SERs); non-Raman acronym,07
+10.1021/acsnano.5c00706,40720603,False,non_sers,none,none,extracellular vesicle diagnostics review; SERS one of many techniques,07
+10.1021/acs.analchem.5c02502,40720730,False,nonhuman_only,none,none,anthrax biomarker DPA in milk/water; food/water monitoring,07
+10.1111/febs.70202,40729538,False,non_sers,none,none,Mtb protein-DNA biophysics; SERS one incidental method,07
+10.1364/oe.567763,40734114,False,non_sers,none,none,LSPR nanoparticle tracking; SERS only future prospect,07
+10.1021/acs.analchem.5c03884,40741892,False,nonhuman_only,none,none,antibiotics in milk/water; food/environmental monitoring,07
+10.1021/acsomega.5c02322,40757291,False,sers_no_human_disease,none,none,sulfamethoxazole SERS/DFT binding study; no disease context,07
+10.1039/d5nr02062j,40758280,True,sers_human_disease,Metabolic/endocrine,diagnostic,SERS lateral-flow salivary cortisol assay for cortisol secretion disorders,07
+10.1021/acsnano.5c08044,40762145,False,sers_no_human_disease,none,none,plasmonic-photonic hydrogel SERS substrate; no disease context,07
+10.1021/acs.nanolett.5c03047,40763186,False,sers_no_human_disease,none,none,chiral discrimination of glucose in saliva; no disease context,07
+10.1021/acs.est.5c05580,40763331,False,nonhuman_only,none,none,free chlorine monitoring in wastewater; environmental,07
+10.1016/j.jcis.2025.138587,40763505,False,nonhuman_only,none,none,water contaminant detection; environmental,07
+10.1021/acs.est.5c07025,40764259,False,nonhuman_only,none,none,metal ion detection in water; environmental,07
+10.1039/d5an00428d,40765257,True,sers_human_disease,Infectious,review,review of SERS/EC-SERS bacterial detection including infectious disease diagnostics,07
+10.1515/nanoph-2025-0108,40771424,False,sers_no_human_disease,none,none,multi-antibiotic SERS substrate; generic clinical/environmental mention,07
+10.1016/j.scitotenv.2025.180182,40773804,False,nonhuman_only,none,none,antibiotic detection in the environment; environmental monitoring,07
+10.1016/j.cca.2025.120534,40774446,False,non_sers,none,none,aptasensor review for estradiol; SERS one of several platforms,07
+10.1002/adsr.202400155,40778194,True,sers_human_disease,Other,review,review of AI/ML SERS biosensing for biomedical diagnosis,07
+10.1021/acs.jpclett.5c01753,40778942,False,sers_no_human_disease,none,none,single-molecule SERS of phosphorylation; generic disease mention,07
+10.1002/advs.202507189,40788053,True,sers_human_disease,Other,diagnostic,SERS nanoantenna panel for microgravity-induced bone loss monitoring in mice,07
+10.1002/jbio.202500033,40796208,False,sers_no_human_disease,none,none,SERS/fluorescence tissue biodistribution in mice; no disease,07
+10.1364/oe.551641,40798121,False,sers_no_human_disease,none,none,"flexible plasmonic nanodisk SERS; BSA sensing, no disease",07
+10.1364/oe.555319,40798653,False,non_sers,none,none,VLC telecom study; SERs = symbol error rates,07
+10.1021/acs.jproteome.4c01075,40801658,False,non_sers,none,none,G. parasuis proteomics; SerS = seryl-tRNA synthetase,07
+10.1016/j.saa.2025.126809,40803133,False,nonhuman_only,none,none,bacterial detection in water/industrial waste; environmental,07
+10.3390/s25154629,40807793,False,sers_no_human_disease,none,none,bacterial adenine SERS under stress; basic microbiology,07
+10.1002/smll.202505001,40810634,False,nonhuman_only,none,none,heavy metals in seawater; environmental,07
+10.1021/acs.analchem.5c04008,40810673,False,nonhuman_only,none,none,whole-cell SERS biosensor for pollutants; environmental,07
+10.1039/d5ay00823a,40824113,False,sers_no_human_disease,none,none,"illicit drug screening; forensic, no disease",07
+10.1021/acs.nanolett.5c03513,40824184,False,sers_no_human_disease,none,none,His-tagged protein SERS screening; no disease context,07
+10.1021/acs.analchem.5c02017,40839542,True,sers_human_disease,Oncology,diagnostic,quantitative SERS internal standard for panobinostat therapeutic drug monitoring,07
+10.1007/s00216-025-06077-7,40847009,False,nonhuman_only,none,none,grapefruit decay detection; agriculture/food,07
+10.1021/acsami.5c13180,40853916,False,sers_no_human_disease,none,none,"AuNP superstructure SERS; sweat/MDA detection, no disease",07
+10.3390/bios15080477,40862938,False,nonhuman_only,none,none,pyrene in edible oil; food safety,07
+10.3390/nano15161230,40863810,False,sers_no_human_disease,none,none,QCM-SERS FKBP12 protein sensing; no disease context,07
+10.1021/acs.langmuir.5c02697,40873344,False,nonhuman_only,none,none,environmental pollutant/dye detection; environmental,07
+10.1021/acs.analchem.5c02791,40877114,False,sers_no_human_disease,none,none,"nanoplastic cellular GSH SERS; toxicology, no disease",07
+10.1039/d5ay01187f,40878101,False,non_sers,none,none,methamphetamine sensor review; SERS one of six modalities; forensic,07
+10.1016/j.colsurfb.2025.115040,40886686,False,sers_no_human_disease,none,none,cell sorting/SERS platform; no disease context in title/abstract,07
+10.1016/j.foodchem.2025.146085,40886689,False,nonhuman_only,none,none,tetrodotoxin in seawater/fish; marine food safety,07
+10.1177/00037028251377474,40887786,False,sers_no_human_disease,none,none,SERS-CNN quantification of short-chain fatty acids; no disease,07
+10.1021/acssensors.5c01058,40892429,False,sers_no_human_disease,none,none,explainable DL for SERS bioquantification; no named disease,07
+10.1088/1361-6528/ae01ab,40897203,False,sers_no_human_disease,none,none,"ZnO/Ag SERS substrate; R6G probe, no disease",07
+10.1039/d5ra01972a,40908987,False,non_sers,none,none,paper-based plasmonic sensor review; SERS one of several methods,07
+10.1016/j.bios.2025.117902,40916249,True,sers_human_disease,Infectious,review,review of SERS for viral detection and medical diagnosis,07
+10.1016/j.talanta.2025.128816,40921115,False,non_sers,none,none,food-spoilage paper-device review; SERS one of several mechanisms,07
+10.1007/s00604-025-07519-w,40921922,False,sers_no_human_disease,none,none,dopamine SERS in athlete serum; no disease context,07
+10.1007/s44211-025-00846-1,40924288,False,sers_no_human_disease,none,none,microfluidic SERS quantification of 4-ATP; no disease,07
+10.1021/acs.analchem.5c01908,40925611,True,sers_human_disease,Hepatic/renal,diagnostic,chiral gold nanostar SERS urine metabolomics for nephritis type diagnosis,07
+10.1002/smll.202506814,40928117,False,sers_no_human_disease,none,none,SERS metasurface for explosive/hazardous chemicals; security,07
+10.1016/j.foodchem.2025.146294,40934785,False,nonhuman_only,none,none,antibiotic detection in food/wastewater; food/environment review,07
+10.1021/acs.analchem.5c03632,40936186,False,sers_no_human_disease,none,none,cocaine SERS aptasensor; forensic,07
+10.3390/foods14173108,40941224,False,nonhuman_only,none,none,food contaminant SERS review; food safety,07
+10.1016/j.saa.2025.126919,40945011,False,sers_no_human_disease,none,none,platelet-rich plasma storage stability; no disease context,07
+10.1016/j.bios.2025.117988,40945109,False,sers_no_human_disease,none,none,drug detection in serum/urine; no explicit disease or TDM,07
+10.1039/d5na00597c,40949698,False,sers_no_human_disease,none,none,semiconductor photocatalyst SERS review; no human disease focus,07
+10.7150/ntno.106396,40959485,True,sers_human_disease,Other,review,"review of SERS biomedical analysis, bioimaging and diagnostics",07
+10.1021/acs.analchem.5c03361,40960788,True,sers_human_disease,Other,diagnostic,SERS breath aldehyde analysis discriminating patients from healthy controls (oxidative stress),07
+10.1021/acsami.5c12698,40961292,False,sers_no_human_disease,none,none,"Co-doped TiO2 SERS substrate; R6G, no disease",07
+10.1007/s00604-025-07525-y,40965754,False,nonhuman_only,none,none,kanamycin detection in food; food safety,07
+10.3390/s25113280,40968816,False,non_sers,none,none,6G VLC medical sensor network; SERs = symbol error rates,07
+10.1126/sciadv.ady2148,40971417,False,sers_no_human_disease,none,none,"WS2 nanopore SERS substrate; R6G, no disease",07
+10.1016/j.talanta.2025.128832,40972276,False,sers_no_human_disease,none,none,online SERS for melamine/6-thioguanine/histamine; no disease context,07
+10.1002/adhm.202504133,40985754,True,sers_human_disease,Hepatic/renal,other,SERS imaging of CaOx calcification for hypercalciuria-induced nephropathy therapy,07
+10.1016/j.talanta.2025.128868,40986929,True,sers_human_disease,Other,review,review of SERS exosome profiling for liquid biopsy/disease diagnosis,07
+10.1016/j.talanta.2025.128901,40992054,True,sers_human_disease,Other,review,review of SERS protein detection for disease diagnosis in body fluids,07
+10.3390/bios15090558,41002298,False,nonhuman_only,none,none,SARS-CoV-2 environmental temperature tolerance in sewage; environmental,07
+10.3390/bios15090586,41002326,False,non_sers,none,none,graphene biosensor review; SERS one of several techniques,07
+10.3390/bios15090611,41002350,False,non_sers,none,none,wearable optical biosensor review; SERS one of several mechanisms,07
+10.3390/nano15181393,41003029,False,sers_no_human_disease,none,none,"WO3 SERS substrate; R6G/MB/adenine, no disease",07
+10.1080/10408398.2025.2560674,41004316,False,nonhuman_only,none,none,SERS for dairy quality/safety review; food,07
+10.1016/j.talanta.2025.128907,41004945,False,sers_no_human_disease,none,none,"dopamine in human urine; generic clinical mention, no disease",07
+10.1016/j.foodchem.2025.146488,41004995,False,nonhuman_only,none,none,SERS hotspot review for food safety; food,07
+10.3390/s25185906,41013145,False,sers_no_human_disease,none,none,DUV lithography SERS substrate fabrication; no disease,07
+10.1021/acsomega.5c06412,41018652,False,nonhuman_only,none,none,triclosan in water/mouthwash; environmental/consumer product,07
+10.1039/d5ay00991j,41025218,False,nonhuman_only,none,none,piperine in herbal formulations; pharmaceutical quality control,07
+10.1038/s41598-025-01592-0,41027986,False,sers_no_human_disease,none,none,"nanoprism plasmonics simulation; SERS/photovoltaics, no disease",07
+10.1039/d5ay00931f,41032052,False,nonhuman_only,none,none,probiotics in yogurt; food,07
+10.1021/acs.jafc.5c06839,41051327,False,nonhuman_only,none,none,vibrational spectroscopy review for foodborne pathogens; food safety,07
+10.1039/d5tb01784j,41055043,False,sers_no_human_disease,none,none,pansy-petal SERS platform for erythrocytes; no disease context,07
+10.1007/s00604-025-07568-1,41057737,False,nonhuman_only,none,none,sulfonamides in water/milk; food/environmental,07
+10.1021/acssensors.5c03029,41059623,False,sers_no_human_disease,none,none,"wearable sweat SERS for lactate/urea; health monitoring, no disease",07
+10.1007/s00604-025-07585-0,41060456,False,sers_no_human_disease,none,none,"PFAS/nanoplastics in serum; exposure monitoring, no disease",07
+10.1021/acssensors.5c02335,41061140,True,sers_human_disease,Other,review,perspective on SERS microneedles for disease diagnosis and clinical monitoring,07
+10.1039/d5nr01728a,41064999,False,sers_no_human_disease,none,none,"BSA-stabilized SERS nanotags; pH stability, no disease",07
+10.1016/j.forsciint.2025.112679,41066912,False,sers_no_human_disease,none,none,fentanyl analog detection in counterfeit pills; forensic,07
+10.1016/j.aca.2025.344595,41072997,False,sers_no_human_disease,none,none,SERS lateral-flow test for adenine/IgG; no disease context,07
+10.1016/j.jhazmat.2025.140078,41086502,False,nonhuman_only,none,none,organic pollutant degradation/monitoring in water; environmental,07
+10.1038/s41467-025-64165-9,41087342,False,sers_no_human_disease,none,none,"single-nucleotide Raman identification; sequencing, no disease",07
+10.1021/acssensors.5c03396,41091047,False,sers_no_human_disease,none,none,Janus fabric SERS for sweat; no disease context,07
+10.3390/foods14193434,41097602,False,nonhuman_only,none,none,foodborne pathogens in beef; food safety,07
+10.1002/anie.202514816,41097845,False,non_sers,none,none,chiral plasmonic sensor review; SERS one of several modalities,07
+10.1021/acsnano.5c11124,41105861,False,sers_no_human_disease,none,none,Pd-Au SERS nanoprobes for small biomolecules; no disease,07
+10.1016/j.jhazmat.2025.140136,41106003,False,sers_no_human_disease,none,none,"nanoplastics in infusion products; contamination, no disease",07
+10.1021/acssensors.5c02616,41108287,False,sers_no_human_disease,none,none,Au@Pt nanozyme SERS for nitrite/GSH; no disease context,07
+10.1016/j.foodchem.2025.146747,41109186,False,nonhuman_only,none,none,tetracyclines in milk; food safety,07
+10.1021/acs.analchem.5c03222,41116247,False,sers_no_human_disease,none,none,Sulfonamide antibiotic detection in complex samples; no disease/clinical context.,08
+10.1021/acsami.5c17582,41128350,True,sers_human_disease,Other,other,SERS substrate for serum quantitation explicitly proposed for therapeutic drug monitoring.,08
+10.1016/j.aca.2025.344678,41135988,False,nonhuman_only,none,none,Folate analysis in food; no human disease application.,08
+10.1016/j.bios.2025.118131,41138445,False,nonhuman_only,none,none,Ampicillin residues in water and milk; food/environmental monitoring.,08
+10.3390/bios15100655,41149309,False,nonhuman_only,none,none,"Balneary salt-lake water monitoring; environmental, no disease.",08
+10.3390/bios15100682,41149334,False,non_sers,none,none,"Optical nanobiosensor review; SERS one of several modalities, not SERS-focused.",08
+10.1038/s41598-025-21536-y,41152362,False,sers_no_human_disease,none,none,Magneto-SERS substrate study with Rhodamine 6G; no disease context.,08
+10.3390/foods14203551,41154087,False,nonhuman_only,none,none,SERS for cereal food quality control; food only.,08
+10.1016/j.foodchem.2025.146824,41166807,False,nonhuman_only,none,none,SERS review of microcystins in water; environmental monitoring.,08
+10.1039/d5ra05258k,41169992,False,sers_no_human_disease,none,none,"PIERS substrate for dyes, pesticide and urea; general sensing, no disease.",08
+10.1016/j.talanta.2025.129033,41172697,False,nonhuman_only,none,none,Mercury ion sensor for environmental samples; no disease.,08
+10.1021/acssensors.5c03517,41175383,False,sers_no_human_disease,none,none,Mouse intracranial SERS endoscopy of S100beta under physiological stimulation; no disease model.,08
+10.1016/j.saa.2025.127086,41176858,False,sers_no_human_disease,none,none,Stimulant detection in spiked blood for doping/forensic control; not clinical.,08
+10.1016/j.bios.2025.118180,41183415,True,sers_human_disease,Other,diagnostic,SERS of synovial exosomes for osteoarthritis severity diagnosis.,08
+10.1016/j.talanta.2025.129042,41187480,False,nonhuman_only,none,none,Nanozyme dual-mode review for food/water bacterial pathogens; SERS one of several modes.,08
+10.1002/advs.202516240,41194434,False,nonhuman_only,none,none,Marine Vibrio screening platform for food/water/aquaculture; no clinical context.,08
+10.1021/acs.analchem.5c03219,41197013,False,sers_no_human_disease,none,none,Enantiomeric discrimination of amino alcohols; no disease context.,08
+10.1016/j.carbpol.2025.124498,41198313,False,sers_no_human_disease,none,none,"Methamphetamine/glucose detection in urine; forensic, no disease.",08
+10.1021/acs.analchem.5c06023,41204897,False,nonhuman_only,none,none,Salmonella detection in food; food safety only.,08
+10.1016/j.cca.2025.120704,41207599,False,non_sers,none,none,Optical exosome biosensor review; SERS one of several modalities.,08
+10.1016/j.fochx.2025.103156,41211148,False,nonhuman_only,none,none,Aptasensor review for foodborne bacteria; food monitoring.,08
+10.3390/nano15211627,41222338,False,non_sers,none,none,ZnO optical biosensor review; SERS only one minor scheme.,08
+10.1039/d5ra04284d,41235161,False,sers_no_human_disease,none,none,Cocaine detection in latent fingerprints; forensic.,08
+10.1007/s00604-025-07642-8,41239088,True,sers_human_disease,Other,diagnostic,CRISPR-SERS detection of beta-thalassemia mutant gene for diagnosis/screening.,08
+10.1016/j.aca.2025.344757,41241479,False,nonhuman_only,none,none,Chlortetracycline sensing in environmental matrices.,08
+10.1016/j.aca.2025.344789,41241498,False,sers_no_human_disease,none,none,"SERS of multiple drugs of abuse in water/saliva/blood; forensic, not TDM.",08
+10.1039/d5ay01585e,41251601,False,sers_no_human_disease,none,none,Vitamin B12 in blood for growth monitoring; no disease context.,08
+10.1007/s00604-025-07670-4,41251787,True,sers_human_disease,Other,review,Review of SERS for therapeutic drug monitoring in patient care.,08
+10.1016/j.talanta.2025.129119,41252910,False,sers_no_human_disease,none,none,Metformin sensing method; no TDM or clinical context stated.,08
+10.1021/acs.analchem.5c05040,41263298,False,nonhuman_only,none,none,Quinolone antibiotics across food/environmental ecosystem.,08
+10.1016/j.saa.2025.127166,41265107,False,nonhuman_only,none,none,Fishery drug residues in fish/shrimp; aquaculture.,08
+10.1002/bio.70362,41268694,False,non_sers,none,none,Forensic nanosensing review; SERS only one of many modalities.,08
+10.1016/j.jhazmat.2025.140520,41270419,False,nonhuman_only,none,none,SERS/ICP-MS nanoplastics uptake in garlic; plant/environmental.,08
+10.1016/j.bios.2025.118248,41275806,False,sers_no_human_disease,none,none,V. parahaemolyticus biosensor; no human disease/clinical context stated.,08
+10.1039/d5nr02849c,41277454,False,nonhuman_only,none,none,MoO3-x-COF SERS for dye/mancozeb in vegetables; food/environment.,08
+10.1021/acs.analchem.5c05150,41283712,False,sers_no_human_disease,none,none,Sweat creatinine/urea sensing; no disease context.,08
+10.1021/acs.analchem.5c06277,41288156,False,nonhuman_only,none,none,"Pathogen detection in chicken, milk and pond water; food/environment.",08
+10.1016/j.foodchem.2025.147204,41289898,False,nonhuman_only,none,none,Deoxynivalenol detection in food; food safety.,08
+10.1002/jbio.202500428,41292430,False,nonhuman_only,none,none,"Cervid prion (CWD) aggregation; veterinary/animal, not human disease.",08
+10.3390/bios15110740,41294751,True,sers_human_disease,Infectious,diagnostic,SERS typing of clinically relevant STEC serotypes for clinical microbiology diagnostics.,08
+10.3390/vetsci12111052,41295690,False,nonhuman_only,none,none,Avian influenza diagnosis in poultry; veterinary.,08
+10.1021/acs.analchem.5c05619,41296988,False,sers_no_human_disease,none,none,SERS gas sensor for bacterial viability; no disease context.,08
+10.1038/s41377-025-01989-6,41298381,False,sers_no_human_disease,none,none,SERS waveguide review for chemical/biological sensing; no disease focus.,08
+10.3390/foods14223807,41299965,False,nonhuman_only,none,none,MXene review for foodborne pathogen detection/sterilization; food safety.,08
+10.3390/s25226947,41305156,False,nonhuman_only,none,none,Nanofiber sensors for livestock food quality/safety; food/animal.,08
+10.3390/s25226982,41305190,False,sers_no_human_disease,none,none,"PCF-SERS sensor review; chemical/biological detection, no disease focus.",08
+10.1016/j.crfs.2025.101235,41312430,False,nonhuman_only,none,none,Microplastics in green tea; food safety.,08
+10.1021/acs.analchem.5c04697,41326311,False,sers_no_human_disease,none,none,Ln-CNP TRPL/SERS for tetracycline; no disease context.,08
+10.1007/s10741-025-10573-4,41329346,False,non_sers,none,none,BNP/NT-proBNP biosensor review; SERS only one of several modalities.,08
+10.1021/acscentsci.5c00785,41341062,False,sers_no_human_disease,none,none,SERS cheminformatics outlook; no disease context.,08
+10.1021/acsaenm.5c00716,41341888,False,nonhuman_only,none,none,SERS of CO2 moisture-swing sorbents; industrial/environmental.,08
+10.1016/j.saa.2025.127284,41344008,False,nonhuman_only,none,none,Monosultap pesticide SERS sensor; agricultural/food.,08
+10.1016/j.saa.2025.127245,41344010,False,nonhuman_only,none,none,E. coli/S. aureus detection for food safety; foodborne pathogens.,08
+10.1021/acs.langmuir.5c02991,41344334,False,sers_no_human_disease,none,none,Chiral Au films for amino acid enantiomers; no disease context.,08
+10.1021/acs.analchem.5c04919,41347696,False,sers_no_human_disease,none,none,"SERS of cell-released H2O2; generic ROS assay, no disease or clinical model.",08
+10.1016/j.aca.2025.344896,41352934,False,nonhuman_only,none,none,Multi-antibiotic identification in water; environmental.,08
+10.1016/j.bios.2025.118294,41353932,False,sers_no_human_disease,none,none,Live-cell plasmonic SERS sensing; no disease context.,08
+10.1038/s41467-025-67094-9,41354752,False,non_sers,none,none,Electrical double layer study; SERS only auxiliary validation.,08
+10.1021/acs.analchem.5c06377,41362247,False,nonhuman_only,none,none,Cr(VI) ion detection; environmental sensing.,08
+10.1016/j.cca.2025.120782,41371329,True,sers_human_disease,Other,review,SERS review of CRISPR-based molecular/point-of-care diagnostics.,08
+10.3390/foods14234111,41376048,False,nonhuman_only,none,none,MOF review for food safety/quality; food.,08
+10.1039/d5ra08452k,41384072,False,nonhuman_only,none,none,SERS review for precision agriculture/plant health.,08
+10.1007/s00604-025-07764-z,41389302,False,non_sers,none,none,Luteinizing hormone colorimetric assay for doping; SERS only confirmatory.,08
+10.1021/acs.analchem.5c05634,41397148,False,sers_no_human_disease,none,none,Electrolyte ion nanosensors in serum/cells; no disease context.,08
+10.1021/acs.nanolett.5c05298,41398714,False,sers_no_human_disease,none,none,EGFR/CD44 immunophenotyping in cultured cells; no explicit disease.,08
+10.1021/acsami.5c21789,41399877,False,nonhuman_only,none,none,Synthetic colorants in black tea; food safety.,08
+10.1016/j.foodchem.2025.147540,41406738,False,nonhuman_only,none,none,Pesticide residue review for food; food safety.,08
+10.1002/anie.202521361,41420333,False,sers_no_human_disease,none,none,AChE activity sensor; no named disease/clinical condition.,08
+10.1021/acssensors.5c03447,41427527,False,sers_no_human_disease,none,none,Microfluidic SERS substrate for EVs; no specific disease or clinical use.,08
+10.12116/j.issn.1004-5619.2025.350703,41436052,False,sers_no_human_disease,none,none,Etomidate analogue identification in forensic samples; not clinical care.,08
+10.3390/bios15120778,41440259,False,nonhuman_only,none,none,Biosensor review for pesticides/heavy metals in tea; food.,08
+10.1016/j.jhazmat.2025.140857,41442963,False,nonhuman_only,none,none,Antibiotic detection in environmental water.,08
+10.1021/jacs.5c18552,41455118,False,non_sers,none,none,Microdroplet isomerization study; SERS only characterization.,08
+10.1016/j.foodchem.2025.147778,41475260,False,nonhuman_only,none,none,Melamine detection in milk; food safety.,08
+10.1016/j.biortech.2025.133913,41478416,False,nonhuman_only,none,none,Microdroplet strain screening for organic acid production; industrial biotech.,08
+10.1039/d5an00903k,41479345,False,nonhuman_only,none,none,ML spectral review for trace organic pollutants in water; environmental.,08
+10.1126/sciadv.ady1930,41481700,False,non_sers,none,none,Bacterial persistence condensates study; SERS not used.,08
+10.1186/s11671-025-04422-4,41484520,False,sers_no_human_disease,none,none,ML plasmonic SERS for pesticides/folates; no disease context.,08
+10.1002/adhm.202504419,41486722,False,non_sers,none,none,Wearable optical sensor review; SERS one of many mechanisms.,08
+10.1016/j.jpha.2025.101314,41492456,False,non_sers,none,none,Antibody drug in vivo analysis review; SERS one of several techniques.,08
+10.1016/j.foodchem.2025.147785,41506237,False,nonhuman_only,none,none,Quinolone residue LFIA in milk; food safety.,08
+10.1021/acs.analchem.5c06660,41508889,False,nonhuman_only,none,none,Mycotoxins/bioactives in medicinal herbs; food/herbal quality.,08
+10.1016/j.talanta.2025.129335,41512621,False,nonhuman_only,none,none,SERS antibiotic sensor review for environmental monitoring.,08
+10.3390/molecules31010191,41515486,False,sers_no_human_disease,none,none,"Quantitative SERS perspective; general analytical, no disease focus.",08
+10.1016/j.jhazmat.2026.141103,41520439,False,nonhuman_only,none,none,Aflatoxin B1 in aquaculture water; aquaculture/environment.,08
+10.1039/d5nr04125b,41524279,False,sers_no_human_disease,none,none,Proline/hydroxyproline SERS assay; no named disease or clinical samples.,08
+10.1016/j.aca.2025.345003,41526101,False,sers_no_human_disease,none,none,Nicotinic acid SERS method; no disease context.,08
+10.1016/j.aca.2025.344998,41526115,False,nonhuman_only,none,none,Veterinary drug enrofloxacin in milk; food/animal.,08
+10.1021/acs.langmuir.5c05289,41530941,False,sers_no_human_disease,none,none,Ag@ZIF-8 SERS substrate for diverse analytes; general sensing.,08
+10.1039/d5nr04107d,41531207,False,sers_no_human_disease,none,none,"Propranolol adsorption on AuNPs; surface chemistry, no disease.",08
+10.1039/d5ay01669j,41542754,True,sers_human_disease,Oncology,diagnostic,SERS assay of TK1 mRNA in human serum for early clinical diagnosis (cancer biomarker).,08
+10.1016/j.foodchem.2026.147987,41544475,False,nonhuman_only,none,none,Nano-AI review for food chemistry/quality; food.,08
+10.1002/advs.202517092,41549070,True,sers_human_disease,Other,other,SERS TDM of clinically relevant drugs in plasma for patient care.,08
+10.1039/d5ra09286h,41550830,False,sers_no_human_disease,none,none,AgNP synthesis for SERS dyes and dye reduction; no disease.,08
+10.1021/acs.nanolett.5c05478,41562422,True,sers_human_disease,Infectious,diagnostic,AI-SERS Vibrio typing for point-of-care infectious disease diagnostics.,08
+10.1016/j.lssr.2025.11.013,41565403,False,sers_no_human_disease,none,none,Portable SERS blood biomarker monitoring for astronaut health; no disease.,08
+10.1021/acssensors.5c04445,41568619,False,sers_no_human_disease,none,none,Quantitative SERS droplet deposition method; no disease context.,08
+10.1021/acssensors.5c03836,41568656,True,sers_human_disease,Other,diagnostic,SERS urinary lactate enantiomeric excess for intestinal disease assessment.,08
+10.1063/5.0304279,41568797,False,non_sers,none,none,"Drug-release modeling; SERS only complementary characterization, no disease.",08
+10.1016/j.talanta.2026.129441,41576579,False,sers_no_human_disease,none,none,Methamphetamine immunoassay in sewage/water/saliva/serum; forensic.,08
+10.1111/1541-4337.70403,41578976,False,nonhuman_only,none,none,Raman review for milk adulteration; food quality.,08
+10.1021/acsanm.4c01444,41583940,False,sers_no_human_disease,none,none,"Fentanyl capture/SERS; illicit drug/forensic, not clinical care.",08
+10.1021/acs.analchem.5c05756,41587369,False,nonhuman_only,none,none,Listeria in meat; food safety.,08
+10.1039/d5an01043h,41589465,False,nonhuman_only,none,none,Micro/nanoplastics in vegetables; food safety.,08
+10.1021/acssensors.5c04143,41592231,False,sers_no_human_disease,none,none,Wearable SERS for sweat/breath biomarkers; no disease context.,08
+10.1016/j.talanta.2026.129456,41605072,False,nonhuman_only,none,none,Difenoconazole in tomatoes; food safety.,08
+10.1021/acsami.5c22395,41606435,False,sers_no_human_disease,none,none,C@TiO2 SERS/photocatalysis materials study; no disease.,08
+10.1016/j.talanta.2026.129440,41610529,False,sers_no_human_disease,none,none,"AI-SERS on-site analysis review; general, no disease focus.",08
+10.1002/adma.202515510,41622843,False,sers_no_human_disease,none,none,In2O3 microcavity SERS biosensor; no disease context.,08
+10.1016/j.jpha.2025.101349,41626560,False,non_sers,none,none,"Optical biosensor review; SERS one of many mechanisms, not SERS-focused.",08
+10.1021/acs.analchem.5c07045,41637639,False,sers_no_human_disease,none,none,beta2AR allosteric ligand assay for drug discovery; no disease context.,08
+10.1007/s00604-025-07829-z,41642409,True,sers_human_disease,Other,diagnostic,SERS POC determination of deltamethrin/metabolite for poisoning diagnosis.,08
+10.1016/j.saa.2026.127579,41678853,True,sers_human_disease,Other,diagnostic,SERS detection of paraquat in plasma for poisoning diagnosis/treatment.,08
+10.3390/s26030989,41682506,False,non_sers,none,none,Broad NIRS/Raman review for food and health; SERS not primary.,08
+10.1016/j.addr.2026.115810,41692150,False,non_sers,none,none,Microfluidics for EVs review; SERS one of several optical techniques.,08
+10.1186/s12951-026-04143-5,41692759,True,sers_human_disease,Oncology,other,SERS PARP1 trapping assay for screening clinically approved PARP inhibitors.,08
+10.1021/acssensors.5c04741,41698023,True,sers_human_disease,Other,review,Review of multimodal SERS biosensing for biomarker detection and diagnostics.,08
+10.1021/acs.analchem.5c07212,41699383,False,sers_no_human_disease,none,none,SERRS cytokine detection (IL-6/IL-1beta); no named disease or clinical condition.,08
+10.1039/d5ay02098k,41700848,False,sers_no_human_disease,none,none,Silk residue immunoassay for artifacts; cultural heritage.,08
+10.1080/17435889.2026.2629024,41705412,False,sers_no_human_disease,none,none,Au nanoisland photothermal/SERS on Vero cells; no human disease model.,08
+10.1039/d5nr04376j,41705787,False,nonhuman_only,none,none,PFAS detector review; environmental monitoring.,08
+10.1039/d5nr04827c,41705956,False,nonhuman_only,none,none,"RGO-Ag nanowire SERS substrate; food/water/environment application, no disease.",08
+10.1021/acs.analchem.5c08166,41719051,False,nonhuman_only,none,none,Malachite green in aquaculture water; aquaculture/environment.,08
+10.1016/j.foodchem.2026.148429,41719673,False,nonhuman_only,none,none,Glucose detection in food; food safety.,08
+10.1016/j.saa.2026.127610,41722205,False,nonhuman_only,none,none,Ag aerogel/ZIF-8 gas sensing of VOCs in air; environmental.,08
+10.1016/j.jcis.2026.140137,41722419,False,sers_no_human_disease,none,none,"Cu2O nanocube SERS substrate; general detection, no disease.",08
+10.1016/j.jfp.2026.100729,41722692,False,nonhuman_only,none,none,Erythrosine in candy; food safety.,08
+10.1016/j.ultsonch.2026.107777,41723948,False,non_sers,none,none,Polysaccharide anti-GLMD study; SERS only structural characterization.,08
+10.1021/acsomega.6c00157,41726656,False,sers_no_human_disease,none,none,Protein quantification by SERS (BSA); no disease context.,08
+10.1021/acs.nanolett.5c05948,41730517,False,sers_no_human_disease,none,none,"Synthetic breath VOC capture for diagnostics; no named disease, mouse fluid.",08
+10.1039/d5lc01085c,41738441,False,non_sers,none,none,muPAD diagnostics review; SERS not a focus.,08
+10.1016/j.saa.2026.127617,41740401,False,sers_no_human_disease,none,none,Forensic blood species identification; not human disease.,08
+10.1039/d5ay02128f,41744328,False,nonhuman_only,none,none,Sulfadimethoxine in milk/mutton; food safety.,08
+10.1039/d5tb02751a,41758348,True,sers_human_disease,Other,review,"SERS biosensing review toward clinical translation, quantitative diagnostics and POC testing.",08
+10.1016/j.jcis.2026.140178,41762904,False,non_sers,none,none,Zn-air battery catalyst study; in situ SERS used only as characterization,09
+10.1016/j.talanta.2026.129586,41762995,False,nonhuman_only,none,none,Levofloxacin residue detection in milk; food/environmental monitoring,09
+10.1002/smtd.202501660,41766138,False,sers_no_human_disease,none,none,Colloidal-monolayer SERS substrate fabrication; no disease application,09
+10.1002/cesm.70060,41767019,False,non_sers,none,none,LLM study of systematic-review contextual questions; not a SERS study,09
+10.1364/boe.562344,41767928,False,nonhuman_only,none,none,Anthrax spore DPA detection for biothreat/environmental screening,09
+10.1039/d6an00055j,41773994,False,sers_no_human_disease,none,none,GSH assay in human serum; no disease or clinical context stated,09
+10.1021/acsnano.5c20989,41781817,False,nonhuman_only,none,none,Nanoplastic detection in fluids for environmental/biosafety monitoring,09
+10.1016/j.saa.2026.127666,41785608,False,nonhuman_only,none,none,Foodborne Aspergillus detection in tea/soy sauce/water; food safety,09
+10.1016/j.foodchem.2026.148609,41785766,False,nonhuman_only,none,none,Microplastic-antibiotic bioaccumulation in aquaculture; seafood safety,09
+10.1016/j.foodchem.2026.148628,41791165,False,nonhuman_only,none,none,Amanitin detection for mushroom-poisoning screening/food safety,09
+10.1016/j.saa.2026.127672,41797162,False,nonhuman_only,none,none,Nanoplastic detection in lake water; environmental,09
+10.1021/acssensors.6c00041,41800529,False,sers_no_human_disease,none,none,CRISPR/Cas12a SERS aptasensor; no named analyte or disease context,09
+10.1021/acssensors.6c00192,41801967,False,sers_no_human_disease,none,none,Real-time SERS sensing in whole bovine blood; no disease application,09
+10.1039/d6ra00131a,41809084,False,nonhuman_only,none,none,Pesticide residue SERS substrate; food/environmental,09
+10.1021/acs.jafc.5c14416,41815066,False,nonhuman_only,none,none,Review of Au-nanozyme SERS for food contaminants; food safety,09
+10.1021/acsami.6c00759,41817099,False,sers_no_human_disease,none,none,Lipid SERS foundation model in sweat/urine; no disease context,09
+10.1016/j.talanta.2026.129663,41831336,False,nonhuman_only,none,none,Rosiglitazone detection in seawater; environmental pollutant,09
+10.1016/j.talanta.2026.129665,41833175,False,nonhuman_only,none,none,Antibiotic detection in milk; food safety,09
+10.1038/s41467-026-70822-4,41839893,False,sers_no_human_disease,none,none,High-temperature SERS substrate; molecular diagnostics only generic,09
+10.1039/d5ay02061a,41841215,False,nonhuman_only,none,none,Enrofloxacin residue detection in animal husbandry; food/environmental,09
+10.1002/tcr.202500251,41841740,False,non_sers,none,none,Broad optical biosensing review; SERS one of several modalities,09
+10.1002/adma.202519821,41860744,True,sers_human_disease,Other,other,SERS nanochiral biosensor for intraoperative anesthesia drug monitoring in patients (clinical TDM),09
+10.1016/j.jchromb.2026.125017,41865648,False,non_sers,none,none,miRNA enrichment review; SERS one of several detection modalities,09
+10.1021/acssensors.5c04886,41885061,True,sers_human_disease,Neuro/psychiatric,diagnostic,SERS detection of norepinephrine/serotonin in human plasma linked to neuropsychiatric disorders,09
+10.1021/acs.analchem.5c06647,41889153,False,sers_no_human_disease,none,none,Deep-learning SERS for multiple analytes incl. serum biomarkers; no named disease,09
+10.1002/smll.202510657,41891933,False,sers_no_human_disease,none,none,Magnetoelectric SERS signal amplification; no disease application,09
+10.3390/s26061943,41902110,False,sers_no_human_disease,none,none,Silver microplate SERS substrate; no disease application,09
+10.3390/s26061999,41902167,True,sers_human_disease,Other,review,Review of indirect SERS sensors for biomedical and human-health analyte detection,09
+10.1021/acssensors.5c03021,41907023,True,sers_human_disease,Neuro/psychiatric,diagnostic,In vivo SERS tracking of hypochlorous acid in seizure mouse brains (animal disease model),09
+10.1021/acsnano.5c19943,41915036,False,sers_no_human_disease,none,none,Plasmonic dimer junction study; no disease application,09
+10.1021/acs.est.6c00577,41926692,False,nonhuman_only,none,none,Aqueous antibiotic monitoring in river/lake/wastewater; environmental,09
+10.1021/acsphotonics.5c02676,41938626,False,sers_no_human_disease,none,none,Single-molecule peptide discrimination; no disease context,09
+10.1021/acs.analchem.6c00460,41944294,True,sers_human_disease,Oncology,diagnostic,Dual-mode FL-SERS H2S biosensor with tumor-specific (MUC1) mitochondrial imaging,09
+10.1039/d5cs00963d,41944616,False,non_sers,none,none,Multimodal lateral flow assay review; SERS one of several readouts,09
+10.1016/j.biortech.2026.134537,41950966,False,non_sers,none,none,SeRS = Se(IV)-reducing sludge; non-Raman acronym; wastewater study,09
+10.1039/d5na01137j,41952666,False,sers_no_human_disease,none,none,"SERS/SEF nanogap review; biosensing only, no human disease focus",09
+10.1016/j.foodchem.2026.149127,41956042,False,nonhuman_only,none,none,Antibiotic detection in milk/water/fruit juice; food/environmental,09
+10.1039/d5fo05648a,41961142,False,non_sers,none,none,SeRS = selenium-enriched rapeseed shoots; non-Raman acronym; TNBC nutrition study,09
+10.1016/j.talanta.2026.129787,41965171,False,sers_no_human_disease,none,none,SERS immunoassay for functional proteins; no named disease/clinical application,09
+10.1039/d5ra10052f,41969388,False,non_sers,none,none,Wearable sweat pH review; SERS one of several optical modalities,09
+10.1039/d6na00022c,41969423,False,sers_no_human_disease,none,none,SERS substrate recycling; no disease application,09
+10.1021/acsomega.6c00231,41970928,False,nonhuman_only,none,none,Nanoparticle biomolecule-detection review for plant/agricultural applications,09
+10.1021/acsami.5c25088,41973844,False,nonhuman_only,none,none,Nanomaterials for agricultural stress resilience; SERS incidental,09
+10.1007/s00216-026-06483-5,41975087,False,non_sers,none,none,Nanozyme detection review; SERS one of several methods; no human disease focus,09
+10.1007/s00604-026-08022-6,41975162,False,sers_no_human_disease,none,none,SERS monitoring of caspase-1 in macrophage pyroptosis; no named disease,09
+10.3390/foods15071264,41976557,False,nonhuman_only,none,none,Review of antibiotic-residue detection in aquatic products; food safety,09
+10.1002/smll.73304,41983340,True,sers_human_disease,Other,review,Review of SERS nano/microsystems toward biomedical applications and clinical translation,09
+10.1016/j.foodchem.2026.149193,41996810,False,nonhuman_only,none,none,Salmonella detection on food surfaces; food safety,09
+10.1016/j.aca.2026.345427,41997682,False,sers_no_human_disease,none,none,Forensic on-site detection of amphetamine-type stimulants at crime scenes,09
+10.1016/j.foodchem.2026.149293,42008895,False,nonhuman_only,none,none,E. coli O157:H7 detection in milk; food safety,09
+10.1016/j.aca.2026.345505,42009411,False,sers_no_human_disease,none,none,RNase H activity assay; generic disease-target mention only,09
+10.1016/j.aca.2026.345468,42009419,True,sers_human_disease,Metabolic/endocrine,diagnostic,Triple-mode SERS-LFIA cortisol detection for endocrine/psychiatric disorder assessment,09
+10.1021/acs.nanolett.6c00376,42010901,False,nonhuman_only,none,none,Malachite green detection in seawater/fish serum; seafood/environmental,09
+10.1080/10408347.2026.2654768,42011091,False,nonhuman_only,none,none,Review of MIP sensors for meat safety; food,09
+10.1016/j.saa.2026.127901,42013522,False,sers_no_human_disease,none,none,BSA-gold nanourchin conformational SERS; no disease context,09
+10.1016/j.jcis.2026.140538,42013531,False,sers_no_human_disease,none,none,SERS nanotag library for cell imaging/biomarker mapping; no disease context,09
+10.12182/20260360203,42021897,False,non_sers,none,none,Lateral flow immunoassay review; SERS one of several technologies,09
+10.1021/acs.langmuir.6c00447,42028682,False,sers_no_human_disease,none,none,DFT SERS study of small-molecule biomarkers; no disease context,09
+10.1021/acs.analchem.5c07980,42037455,False,nonhuman_only,none,none,Sulfasalazine detection for antibiotic pollution monitoring; environmental,09
+10.1016/j.talanta.2026.129901,42055508,False,non_sers,none,none,Broad smartphone bacterial-sensing review; SERS one of several platforms,09
+10.1021/acsanm.6c00433,42057991,False,nonhuman_only,none,none,Pesticide residue detection in food; food safety,09
+10.1021/cbmi.5c00141,42064613,False,sers_no_human_disease,none,none,SERS of drug-induced mitophagy in cells; no named disease,09
+10.1039/d6nr00142d,42065555,False,sers_no_human_disease,none,none,Antimicrobial/cytocompatibility study with SERS dye detection; no disease,09
+10.1016/j.aca.2026.345514,42067301,False,sers_no_human_disease,none,none,Illicit drug detection in e-cigarettes; forensic/toxicology,09
+10.1007/s00216-026-06536-9,42068348,True,sers_human_disease,Oncology,other,Urinary SERS quantification of anticancer drug alpelisib for TDM/dose individualization,09
+10.1364/oe.592267,42071458,False,sers_no_human_disease,none,none,Topology-optimized SERS substrate design; no disease application,09
+10.1038/s41598-026-47084-7,42082539,False,non_sers,none,none,Cold-plasma dye degradation in water; no SERS disease study,09
+10.1016/j.bios.2026.118778,42105576,True,sers_human_disease,Oral/dermal/wound,other,SERS microneedle monitoring of hemoporfin in skin/interstitial fluid for port-wine stain PDT,09
+10.1016/j.bios.2026.118777,42105577,False,nonhuman_only,none,none,SARS-CoV-2 detection on food packaging/pork for environmental/cold-chain surveillance,09
+10.1021/acs.jpcc.4c04450,42109495,False,sers_no_human_disease,none,none,Digital SERS gold prism substrate; no disease application,09
+10.1002/anie.6627945,42117303,False,non_sers,none,none,Alkaline HER catalyst; operando SERS only characterization,09
+42118892,42118892,False,nonresearch,none,none,Health technology assessment report on drug-checking; not a SERS research article,09
+10.1021/acssensors.6c00430,42126934,False,nonhuman_only,none,none,Antibiotic detection in aquaculture/lake/river/shrimp; environmental,09
+10.1016/j.bios.2026.118794,42127680,False,sers_no_human_disease,none,none,TFR1/ferroptosis imaging for foodborne toxicology; no named disease,09
+10.1021/acssensors.6c00967,42132240,False,sers_no_human_disease,none,none,Enantioselective SERS of amino acids; no disease context,09
+10.1039/d6lc00202a,42132810,True,sers_human_disease,Other,review,Review of microfluidic SERS platforms integrating ML for disease screening/diagnostics,09
+10.1016/j.saa.2026.128061,42134170,False,nonhuman_only,none,none,Paper-based SERS for environmental sensing; no human disease application,09
+10.1016/j.jenvman.2026.129960,42143426,False,non_sers,none,none,PFAS plasma-catalysis degradation; in situ SERS only characterization,09
+10.1021/acs.analchem.6c00732,42152184,False,sers_no_human_disease,none,none,Salivary cortisol assay for circadian/exercise stress monitoring; no disease context,09
+10.1021/acs.analchem.5c07999,42156240,False,sers_no_human_disease,none,none,Methamphetamine SERS for drugged-driving/forensic screening,09
+10.1016/j.talanta.2026.130023,42161195,False,non_sers,none,none,Lateral flow assay review for drugs of abuse; SERS one label type; forensic,09
+10.1021/jacs.5c22767,42163002,False,non_sers,none,none,CO2-reduction electrocatalysis; in situ SERS only characterization,09
+10.1016/j.snb.2025.138536,42164312,False,sers_no_human_disease,none,none,Cell-patterning/SERS imaging platform; no disease context,09
+10.1016/j.foodchem.2026.149703,42167184,False,nonhuman_only,none,none,H2S and allicin detection in water/garlic; food/environmental,09
+10.1016/j.foodres.2026.119318,42169282,False,nonhuman_only,none,none,CHA nanosensing review for food safety; food,09
+10.1016/j.talanta.2026.130018,42176519,False,non_sers,none,none,Paper microfluidic nucleic-acid detection review; SERS one readout,09
+10.1021/acsami.6c05224,42186801,False,sers_no_human_disease,none,none,MoO2 SERS substrate; no disease application,09
+10.1039/d6nr00685j,42187106,True,sers_human_disease,Other,diagnostic,SERS-colorimetric serum GSH quantification with clinical serum analysis/reference ranges,09
+10.3390/bios16050247,42187443,False,non_sers,none,none,DNA origami biosensor review; SERS one of several modalities,09
+10.3390/bios16050259,42187455,False,nonhuman_only,none,none,Ciprofloxacin residue detection in chicken blood; food safety,09
+10.3390/bios16050269,42187465,False,non_sers,none,none,Multiplex LFIA review; SERS nanotags one of several reporter types,09
+10.3390/bios16050282,42187478,True,sers_human_disease,Hepatic/renal,diagnostic,Label-free SERS bilirubin quantification motivated by kernicterus neurotoxicity risk,09
+10.3390/nano16100594,42188489,True,sers_human_disease,Neuro/psychiatric,diagnostic,SERS of myelin basic protein in CSF for demyelinating disorders,09
+10.3390/nano16100608,42188503,False,nonhuman_only,none,none,SERS nanocomposite for water contaminants/antibacterial use; environmental,09
+10.1016/j.bios.2026.118822,42190455,True,sers_human_disease,Metabolic/endocrine,diagnostic,SERS-LFIA vitamin B2 quantification in human serum for clinical diagnostics,09
+10.3390/molecules31101599,42197154,False,sers_no_human_disease,none,none,"ML-assisted SERS review; biomarker discovery generic, no disease focus",09
+10.3390/s26103064,42197873,False,sers_no_human_disease,none,none,SERS-LFIA for prolactin in spiked serum; no disease/clinical context,09
+10.1039/d6ra00614k,42205279,False,sers_no_human_disease,none,none,Illicit drug detection in e-cigarettes; forensic/toxicology,09
+10.1016/j.talanta.2026.130021,42208198,False,nonhuman_only,none,none,Malachite green detection in milk/pond water; food/environmental,09
+10.1007/s10142-026-01897-x,42209795,False,non_sers,none,none,SERS = Scissor+ epithelial cell-derived risk score; non-Raman acronym,09
+10.1021/acs.inorgchem.6c00884,42220201,False,non_sers,none,none,Ethanol electrooxidation catalyst; in situ SERS only characterization,09
+10.1016/j.drugpo.2026.105359,42225523,False,sers_no_human_disease,none,none,Drug-checking SERS for carfentanil in illicit supply; not clinical diagnosis,09
+10.1186/s11671-026-04697-1,42230373,False,sers_no_human_disease,none,none,"Broad SERS nanobiosensor review; clinical applications generic, mixed with environmental",09
+10.3762/bjnano.17.49,42232528,False,nonhuman_only,none,none,Review of AgNP environmental applications; SERS one sensing modality,09
+10.1002/smtd.70744,42233173,False,sers_no_human_disease,none,none,Enzyme-coupled SERS biosensing platform; no disease context,09
+10.1038/s41467-026-73981-6,42236478,False,sers_no_human_disease,none,none,In vivo SERS swarming nanoprobes in rabbit models; no disease context,09
+10.1177/00037028261457152,42237962,False,sers_no_human_disease,none,none,Fentanyl analogue detection in illicit drug samples; harm reduction/forensic,09
+10.1016/j.aca.2026.345709,42242804,False,sers_no_human_disease,none,none,Thrombin ECL/SERS assay for coagulation assessment; no named disease/clinical sample,09
+10.1016/j.aca.2026.345661,42242810,False,sers_no_human_disease,none,none,Saliva redox SERS swab in sleep-deprived mice; no named human disease,09
+10.1021/acsami.6c04326,42246546,False,sers_no_human_disease,none,none,Polymer pen lithography SERS substrate; no disease application,09
+10.1016/j.bios.2026.118880,42251839,False,nonhuman_only,none,none,Rotavirus detection in wastewater for outbreak surveillance; environmental,09
+10.1021/jacs.6c07604,42262004,False,sers_no_human_disease,none,none,Chiral plasmonic SERS; pharmacokinetics/biomarker mention generic,09
+10.1016/j.foodchem.2026.149912,42269427,False,nonhuman_only,none,none,Plastic release from microwaved food packaging; food-safety study,09
+10.1021/acs.analchem.6c02245,42275438,False,sers_no_human_disease,none,none,SERS of Golgi stress during SH-SY5Y neuronal differentiation; no named disease,09
+10.1007/s00604-026-08196-z,42286362,False,sers_no_human_disease,none,none,"Sweat lactate/urea SERS platform; physiological ranges, no disease context",09
+10.1021/acs.accounts.6c00236,42287190,False,sers_no_human_disease,none,none,Account on SERS interface regulation for biological systems; no human disease focus,09
+10.1007/s00604-026-08168-3,42287342,True,sers_human_disease,Oncology,diagnostic,LCR-fluorescence-SERS assay for KRAS ctDNA (cancer liquid biopsy),09
+10.1021/jacs.6c06628,42290530,False,non_sers,none,none,Ethanol electrooxidation; in situ SERS only characterization,09
+10.1016/j.saa.2026.128244,42296683,False,sers_no_human_disease,none,none,Sweat glucose/lactate SERS for exercise states; no disease context,09
+10.1016/j.saa.2026.128258,42309030,False,nonhuman_only,none,none,Fungicide hydrolysis SERS/Raman spectra; agrochemical,09
+10.1016/j.saa.2026.128255,42314584,False,sers_no_human_disease,none,none,"Vitamin D3 trace SERS; generic disease-biomarker motivation, no clinical application",09
+10.1002/smll.74231,42318662,False,nonhuman_only,none,none,Microplastic detection in natural waters; environmental,09
+10.1021/acssensors.6c00495,42322629,False,sers_no_human_disease,none,none,"Data-driven SERS mechanism framework; urea in artificial sweat, no disease context",09
+10.1016/j.bios.2026.118955,42341698,True,sers_human_disease,Other,diagnostic,Dual-mode SERS/upconversion immunoassay of periostin in exhaled breath condensate for IPF diagnosis,09
+10.1021/acs.analchem.6c01911,42343744,False,nonhuman_only,none,none,Coexisting antibiotic/plastic pollutants in environment; environmental,09
+10.1021/acs.analchem.6c02877,42345390,False,nonresearch,none,none,Author response to comment on serum-biomarker SERS paper; correspondence,09
+10.3390/bios16060342,42345898,False,nonhuman_only,none,none,Review of nanozyme LFA for food chemical contaminants; food safety,09
+10.3390/bios16060346,42345902,True,sers_human_disease,Other,review,Review of AI/ML-assisted SERS biosensing toward integrated diagnostic systems in biofluids,09
+10.1007/s00414-026-03882-2,42350813,False,sers_no_human_disease,none,none,"Post-mortem interval estimation on cadaver blood; forensic, not clinical",09
+10.3390/children13060806,42353976,False,non_sers,none,none,SERS = family socioeconomic status; non-Raman acronym; language study,09
+10.1021/jacsau.6c00561,42358687,False,nonhuman_only,none,none,Pesticide uptake/transport in plants; agricultural,09
+10.3389/fpls.2026.1866144,42359393,False,nonhuman_only,none,none,Tomato brown rugose fruit virus detection; plant pathology,09
+10.1016/j.jcis.2026.141019,42364434,False,nonhuman_only,none,none,E-SERS sensor for antibiotics/heavy metals in lake water; environmental,09
+10.1016/j.chroma.2026.467211,42364512,True,sers_human_disease,Oncology,review,Review of cell separation coupled with SERS for cancer diagnosis and pathogen detection,09
+10.1016/j.talanta.2026.130222,42364585,False,nonhuman_only,none,none,veterinary lumpy skin disease virus detection in beef; no human disease,10
+10.1016/j.talanta.2026.130227,42385598,False,nonhuman_only,none,none,SERS hydrogel chips for food contaminants (triazophos); no human disease,10
+10.1021/acsomega.6c03931,42396041,False,nonhuman_only,none,none,foodborne E. coli O157:H7 detection in fruit juice; food safety only,10
+10.1080/10408398.2026.2695390,42402066,False,nonhuman_only,none,none,EC-SERS review in food matrices; food analysis only,10
+10.1021/acs.analchem.5c08173,42406505,False,sers_no_human_disease,none,none,in vitro granulosa-cell aging mechanism; clinical ovarian-reserve use only future implication,10
+10.1002/adma.74043,42411191,False,sers_no_human_disease,none,none,"exosome POCT SERS platform; generic disease-monitoring claim, no named disease",10
+10.1016/j.saa.2026.128367,42419112,True,sers_human_disease,Other,diagnostic,SERS metabolic profiling of spent embryo medium for clinical IVF embryo quality assessment,10
+10.1039/d6an00221h,42421418,False,nonhuman_only,none,none,SERS review of antibiotic residues in food; no human disease,10
+10.1039/d6an00460a,42429542,True,sers_human_disease,Metabolic/endocrine,diagnostic,SERS detection of urinary Cu2+ for Wilson's disease diagnosis,10
+10.1002/advs.76631,42446145,True,sers_human_disease,Other,diagnostic,"SERS platform for non-invasive clinical diagnostics, demonstrated on urine from pregnant women",10
+10.1016/j.saa.2026.128381,42447530,False,nonhuman_only,none,none,environmental 4-nitroaniline detection; no human disease,10
+10.3390/s26134205,42451446,False,sers_no_human_disease,none,none,"urine pH sensing; general health biomarker, no disease context",10
+10.1021/acs.est.6c06094,42461754,False,nonhuman_only,none,none,coastal/environmental harmful microorganism monitoring; no human disease,10
+10.1016/j.talanta.2026.130320,42468172,False,nonhuman_only,none,none,fenvalerate pesticide detection in food; no human disease,10
+10.1016/j.saa.2026.128451,42472518,False,nonhuman_only,none,none,chamomile hydrolate quality control; botanical analysis only,10
+10.1039/d6nr00550k,42474520,False,sers_no_human_disease,none,none,MoS2 SERS of neurotransmitters in pure samples; no disease context,10
+10.1021/acs.analchem.6c02388,42478624,True,sers_human_disease,Metabolic/endocrine,diagnostic,SERS immunosensor for HbA1c/Hb in human whole blood for glycemic (diabetes) monitoring,10
+10.1039/d6na00268d,42483226,False,non_sers,none,none,broad nanocrystal/nanocluster sensing review; SERS only one of many methods,10
+10.1021/acsnano.6c07883,42489505,False,sers_no_human_disease,none,none,forensic methamphetamine detection; no human disease,10
+10.1016/j.bios.2026.119068,42501482,False,sers_no_human_disease,none,none,plasma dopamine quantification; no named disease or clinical condition,10
+10.3390/nano16140876,42506509,False,nonhuman_only,none,none,food contaminant detection review; food safety only,10
+10.1007/s00604-026-08293-z,42507199,False,non_sers,none,none,multi-modality nanozyme miRNA biosensor review; SERS one of several readouts,10
+10.1016/j.talanta.2026.130311,42508314,True,sers_human_disease,Other,review,review of SERS substrates and intelligent signal analysis for clinical applications,10
+10.1016/j.talanta.2026.130347,42520631,False,nonhuman_only,none,none,tetracycline residue detection in food; no human disease,10
+10.1007/s00604-026-08290-2,42521813,False,non_sers,none,none,MOF breath gas-sensor review; no SERS focus,10
+10.1007/s00604-026-08306-x,42521879,False,sers_no_human_disease,none,none,SERS reproducibility/variable optimization study; no disease context,10
+10.1039/d6nr00717a,42535341,False,sers_no_human_disease,none,none,plasmonic nanocrevice metasurface near-field/SERS physics; no disease context,10
+10.1016/j.saa.2026.128516,42537391,True,sers_human_disease,Hepatic/renal,diagnostic,SERS substrate for uremic toxin (kidney failure) biomarker detection,10
+10.1016/j.talanta.2026.130375,42537522,True,sers_human_disease,Hepatic/renal,diagnostic,SERS detection of urolithiasis biomarker osteopontin in clinical urine,10
+10.1007/s00604-026-08322-x,42538466,False,nonhuman_only,none,none,kanamycin residue detection in milk/egg white; food safety,10
+10.1016/j.jcis.2026.141260,42541951,False,sers_no_human_disease,none,none,SERS substrate for quinolone antibiotic isomer discrimination; no human disease context,10
+10.1002/smll.74983,42543850,False,sers_no_human_disease,none,none,plasmonic catalysis study using SERS as near-field probe; no disease context,10
+10.1007/s00604-026-08325-8,42550294,False,nonhuman_only,none,none,smartphone food-safety sensor review; no human disease,10
+10.1039/d6ra04328c,42553641,False,nonhuman_only,none,none,malachite green detection in aquaculture water; environmental/food application,10
+10.1016/j.saa.2026.128521,42556291,True,sers_human_disease,Other,other,SERS monitoring of anesthetic drugs in patient plasma for intraoperative TDM,10
+10.1039/d6cc03685f,42565226,False,non_sers,none,none,vertical flow immunoassay review; SERS one of several coupling strategies,10
+10.1016/j.bios.2026.119089,42567126,True,sers_human_disease,Neuro/psychiatric,diagnostic,SERS immunoassay for Alzheimer's biomarker p-Tau181 in serum,10
+10.1016/j.cca.2026.121269,42570835,False,non_sers,none,none,lateral flow immunoassay review; SERS only briefly mentioned,10
+10.1016/j.saa.2026.128580,42574878,False,sers_no_human_disease,none,none,epinephrine detection in human urine; no disease context,10
+10.1002/adma.74598,42578480,False,nonhuman_only,none,none,microplastic detection in plant tissues; environmental/plant application,10
+10.3390/biology15151300,42589167,False,nonhuman_only,none,none,aquaculture fish-pathogen discrimination; no human disease,10
+10.3390/s26154964,42590737,False,non_sers,none,none,broad plasmonic biosensing multiplexing review; SERS one of several modalities,10
+10.1021/acssensors.6c03237,42605034,False,sers_no_human_disease,none,none,chiral SERS analysis of proteins; bioanalytical methods only,10
+10.1039/d6an00513f,42605814,False,nonhuman_only,none,none,tetracycline detection in water and milk; food/environmental application,10
+10.1021/acsabm.6c01076,42606067,True,sers_human_disease,Oncology,diagnostic,SERS PD-L1-targeted gold nanostructures for breast-cancer cell targeting/detection,10
+10.1039/d6ay00925e,42606092,False,nonhuman_only,none,none,trimethoprim residue detection in poultry; food safety,10
+10.1080/10408347.2026.2715149,42606158,False,non_sers,none,none,multi-modality sedative biosensor review; SERS one of several methods,10
+10.1016/j.saa.2026.128612,42607482,False,nonhuman_only,none,none,thiram detection on fruit surfaces; food safety,10
+10.1039/d6nr01820c,42610450,False,sers_no_human_disease,none,none,nanographene charge-transfer SERS/redox catalysis; no disease context,10
+10.1021/acsami.6c07213,42615148,False,sers_no_human_disease,none,none,SERS chips for pesticides and nucleotides; no human disease,10
+10.1016/j.aca.2026.345992,42618089,True,sers_human_disease,Inflammatory/autoimmune,diagnostic,SERS-based POCT immunoassay for clinical inflammatory biomarker CRP,10
+10.1021/acsmeasuresciau.5c00196,42631075,False,sers_no_human_disease,none,none,background-free SERS substrate study; no disease context,10
+10.1016/j.saa.2026.128622,42632269,False,sers_no_human_disease,none,none,semiconductor SERS substrate for methylene blue; no disease context,10
+10.1016/j.jpha.2025.101543,42633210,False,non_sers,none,none,MOF drug-analysis review; SERS one of several modalities,10
+10.1016/j.envres.2026.125553,42637195,False,nonhuman_only,none,none,food contaminant SERS/fluorescence review; food analysis only,10
+10.1016/j.saa.2026.128621,42641344,False,nonhuman_only,none,none,antibiotic detection for environmental contamination; no human disease,10
+10.3791/72126,42644539,False,sers_no_human_disease,none,none,in-situ SERS gas-adsorption protocol; no disease context,10
+10.3390/bios16080435,42645053,False,nonhuman_only,none,none,Shigella food-safety biosensor review; food application only,10
+10.1039/d6ay01311b,42657761,False,non_sers,none,none,fluorescence POCT review; SERS one multimodal option among many,10
+10.1016/j.talanta.2026.130511,42659819,False,nonhuman_only,none,none,ciprofloxacin detection in environmental samples; no human disease,10
+10.1021/acssensors.6c02513,42673366,False,sers_no_human_disease,none,none,chiral metabolite proof-of-concept in human sweat; no named disease,10
+10.1021/acs.analchem.6c01515,42674020,False,sers_no_human_disease,none,none,ATP quantification in biofluids; no disease context,10
+10.1016/j.jhazmat.2026.143396,42679575,False,nonhuman_only,none,none,environmental/veterinary A. baumannii surveillance; no human disease,10
+10.1021/acssensors.6c02222,42687309,False,nonhuman_only,none,none,foodborne pathogen detection in juice; food safety,10
+10.1016/j.foodchem.2026.149599,42691848,False,nonhuman_only,none,none,food/water pathogen detection; no human disease,10
+10.1016/j.saa.2026.128690,42697015,False,nonhuman_only,none,none,thiram detection in food/agriculture; no human disease,10
+10.1016/j.aca.2026.346001,42702434,False,nonhuman_only,none,none,nitrite detection in food matrices; food safety,10
+10.1002/adma.74835,42714345,False,sers_no_human_disease,none,none,2D Mo2C-based SERS substrate study; no disease context,10
+10.1016/j.talanta.2026.130586,42731264,False,nonhuman_only,none,none,cadmium stress diagnosis in rice; plant/agriculture application,10
+10.1016/j.saa.2026.128740,42735535,False,nonhuman_only,none,none,antibiotic detection in river water; environmental application,10
+10.3390/foods15173152,42737395,False,nonhuman_only,none,none,food contaminant SERS review; food safety only,10
+10.1016/j.aca.2026.346016,42763182,False,non_sers,none,none,CRISPR biosensor review; SERS one of many readout methods,10
+10.1016/j.saa.2026.128776,42772108,False,sers_no_human_disease,none,none,astrobiology/planetary SERS detection; no human disease,10
+10.1021/acschembio.6c00596,42781883,False,sers_no_human_disease,none,none,metabolic glycan labeling SERS imaging method; no named disease,10
+10.3390/nano16181184,42784192,False,nonhuman_only,none,none,antibiotic residue screening in food; no human disease,10
+10.1016/j.bios.2026.119256,42790076,False,nonhuman_only,none,none,foodborne pathogen/toxin SERS-LFIA review; food safety only,10
+10.3390/foods15183171,42793957,False,nonhuman_only,none,none,food safety microfluidic spectroscopy review; no human disease,10
+10.1021/acsomega.6c04486,42798905,False,sers_no_human_disease,none,none,magneto-plasmonic bacterial biohybrid characterization; no disease context,10
+10.1016/j.foodchem.2026.151267,42801901,False,nonhuman_only,none,none,fluoroquinolone detection in milk; food safety,10
+10.1002/smll.75991,42808796,True,sers_human_disease,Other,other,microfluidic SERS platform for therapeutic drug monitoring in biofluids,10
+10.1016/j.saa.2026.128849,42810043,False,nonhuman_only,none,none,agricultural pesticide residue swab; no human disease,10
+10.1039/d6nr02189a,42813255,False,sers_no_human_disease,none,none,"metal-rGO SERS substrate review; applications broad, not disease-focused",10
+10.1039/d6nr01621a,42837160,False,sers_no_human_disease,none,none,serum serotonin monitoring; no named disease,10
+10.1016/j.aca.2026.346161,42838672,False,sers_no_human_disease,none,none,finger-prick whole-blood SERS profiling; no disease/clinical condition,10
+10.1364/oe.605317,42839414,False,nonhuman_only,none,none,malachite green detection for aquaculture; environmental/food,10
+10.1039/d6an00888g,42841797,False,non_sers,none,none,metasurface/digital-twin perspective; SERS one of many technologies,10
+10.1007/s00216-026-06830-6,42844450,False,non_sers,none,none,small-molecule lateral flow assay review; SERS not a focus,10
+10.1002/nap2.70137,42845972,False,sers_no_human_disease,none,none,single-protein UV SERS nanoantenna study; no named disease,10
+10.1039/d6an00722h,42852977,False,sers_no_human_disease,none,none,microfluidic SERS detection of R6G; no disease context,10
+10.1002/tcr.70259,42860557,True,sers_human_disease,Other,review,review of SERS aptasensors for disease-related nucleic-acid biomarkers,10
+10.1021/acs.nanolett.6c03822,42862703,False,sers_no_human_disease,none,none,LSPR-tuned SERS probes for biomarker imaging; no named disease,10
+10.1016/j.talanta.2026.130755,42863173,False,sers_no_human_disease,none,none,forensic controlled-drug mixture SERS detection; no human disease,10
+10.1021/acs.jpcc.6c03520,42872163,False,sers_no_human_disease,none,none,DFT/SERS study of 6-mercaptopurine; no disease context,10
+10.1002/smll.76283,42876114,False,sers_no_human_disease,none,none,multimodal SEIRA/SERS spectroelectrochemistry; no disease context,10
+10.1016/j.foodchem.2026.151555,42887247,False,nonhuman_only,none,none,tetracycline detection in food/environment; no human disease,10
+10.1016/j.aca.2026.346206,42887962,False,nonhuman_only,none,none,chloramphenicol detection in food; food safety,10
+10.1039/d6na00687f,42890457,False,non_sers,none,none,nanomaterial nucleic-acid sensing review; SERS one of many transductions,10
+42896021,42896021,False,nonresearch,none,none,drug-checking technology horizon scan; not a research study,10
+10.1021/acssensors.6c03916,42901210,True,sers_human_disease,Oral/dermal/wound,diagnostic,SERS mask for exhaled H2S in periodontitis diagnosis,10
+10.1021/acssensors.6c01934,42905470,False,sers_no_human_disease,none,none,forensic illicit-drug detection in urine; no human disease purpose,10
+10.1007/s00604-026-08488-4,42911442,False,non_sers,none,none,broad-spectrum aptamer selection/engineering review; SERS not a focus,10
+10.1016/j.saa.2026.128979,42914816,False,sers_no_human_disease,none,none,sweat cortisol stress monitoring; no disease context,10
+10.1021/acs.analchem.6c05282,42915301,False,nonhuman_only,none,none,Boletus mushroom origin traceability; food safety,10
+10.1021/acs.analchem.6c03152,42915681,False,sers_no_human_disease,none,none,Pickering emulsion SERS for extracellular vesicle classification; no disease context,10
+10.1021/acs.analchem.6c03958,42915910,False,nonhuman_only,none,none,pathogenic bacteria detection; food/environmental safety,10
+10.1021/acs.langmuir.6c03197,42916778,False,sers_no_human_disease,none,none,bilastine-induced AuNP aggregation SERS; fundamental study,10
+10.1021/acs.nanolett.6c02438,42917360,False,sers_no_human_disease,none,none,plasmonic nanocavity redox switching probed by SERS; no disease context,10
+10.1186/s11671-026-05057-9,42918966,False,non_sers,none,none,graphene biosensor review; SERS one of many modalities,10
+10.1021/acsmeasuresciau.6c00234,42921410,False,sers_no_human_disease,none,none,illicit-drug urine screening (forensic); no disease/clinical purpose,10
+10.1021/acsmeasuresciau.6c00164,42921438,False,non_sers,none,none,single-particle electrocatalysis study; SERS only complementary characterization,10
+10.1007/s00604-026-08470-0,42925429,False,sers_no_human_disease,none,none,anti-doping beta2-agonist urine screening; no disease context,10
+10.1016/j.talanta.2026.130825,42925679,False,non_sers,none,none,NIR white-tea classification; SERS only cited for comparison,10
+10.3390/bios16100582,42930129,False,non_sers,none,none,"needle-biosensor review; SERS one of two sensing classes, mixed applications",10
+10.1177/00037028261505154,42937371,False,nonhuman_only,none,none,microbial adhesion/contamination in water/food; no human disease,10
+10.1021/jacs.6c14649,42938075,False,sers_no_human_disease,none,none,wearable sweat monitoring for metabolic fatigue/sports; no disease context,10
+10.3390/bioengineering13101133,42938989,False,non_sers,none,none,AI-for-biosensors review; SERS one of many modalities,10
+10.3390/molecules31203745,42943814,False,non_sers,none,none,vibrational-spectroscopy Transformer review; SERS one of several techniques,10
+10.3390/s26206456,42944317,False,nonhuman_only,none,none,seed-vigor phenotyping review; plant/agriculture application,10
+10.1002/smll.76465,42945407,False,sers_no_human_disease,none,none,"2D PtSe2 material engineering; SERS one property, no disease context",10
+10.1039/d6ra08211d,42948393,False,sers_no_human_disease,none,none,bimetallic SERS substrate synthesis/DFT; no disease context,10
+10.1016/j.talanta.2026.130818,42950634,False,nonhuman_only,none,none,Salmonella detection in foods; food safety,10
+10.1016/j.aca.2026.346268,42951518,False,nonhuman_only,none,none,Tremella fungus phenotyping/traceability; food/plant application,10
+10.1016/j.aca.2026.346317,42951554,False,nonhuman_only,none,none,oxytetracycline detection in food/aquaculture; no human disease,10
+10.1021/acssensors.6c03835,42953913,False,nonhuman_only,none,none,furfural detection in honey; food safety,10
+10.1016/j.isci.2026.117880,42960033,False,non_sers,none,none,"'SERs' = somatosensory evoked responses; MEG study, not SERS",10
+10.1016/j.jcis.2026.141846,42962453,False,sers_no_human_disease,none,none,BBB-passage/SERS-imaging nanoplatform; no named disease,10
+10.1016/j.talanta.2026.130893,42967390,False,nonhuman_only,none,none,antibiotic residue detection in food/environment; no human disease,10
+10.1016/j.aca.2026.346358,42967791,False,nonhuman_only,none,none,pesticide/dye detection in water/juice; environmental/food,10
+10.1039/d6cc04178g,42968698,False,sers_no_human_disease,none,none,gold nanocrystal morphology/SERS substrate study; no disease context,10
+10.3724/sp.j.1123.2026.02012,42973221,False,nonhuman_only,none,none,MOF contaminant detection in aquatic products; food safety,10
+10.1021/acsami.6c19050,42976320,False,nonhuman_only,none,none,SERS substrate for antibiotics in wastewater; environmental application,10
+10.1016/j.saa.2026.129081,42998499,False,nonhuman_only,none,none,quinolone detection in aquatic samples; food/environmental,10
+10.1016/j.talanta.2026.130915,43002818,False,nonhuman_only,none,none,flexible SERS substrate for food hazards; no human disease,10
+10.1021/acs.analchem.6c05866,43010424,False,sers_no_human_disease,none,none,forensic controlled-substance identification; no human disease,10
+10.1021/acs.analchem.6c04760,43010464,False,sers_no_human_disease,none,none,Chiral DOPA SERS sensing; no disease context,11
+10.1021/acs.analchem.6c01092,43010465,False,sers_no_human_disease,none,none,Chiral amino-acid SERS; no disease context,11
+10.1021/acs.analchem.6c04396,43010537,False,sers_no_human_disease,none,none,"Exhaled benzene-VOC sensor; generic disease-screening claim, no named disease or clinical cohort",11
+10.1016/j.ijfoodmicro.2026.112152,43014060,False,nonhuman_only,none,none,P. aeruginosa detection in milk; food safety,11
+10.3390/nano16211386,43029407,False,sers_no_human_disease,none,none,AuNP synthesis and SERS substrate; no disease application,11
+10.1080/10408347.2026.2761436,43041095,False,nonhuman_only,none,none,Marine/freshwater biotoxin SERS review; food and environment,11
+10.1021/acs.analchem.6c04302,43046366,False,sers_no_human_disease,none,none,Ratiometric HOCl SERS probe; no disease context,11
+10.1021/acssensors.6c04331,43048879,False,nonhuman_only,none,none,Portable SERS-MS for illegal drugs in food,11
+10.1039/d6ra06863d,43054831,False,sers_no_human_disease,none,none,Dopamine SERS substrate study; no disease or clinical context,11
+10.1016/j.talanta.2026.130971,43063711,False,nonhuman_only,none,none,Mosquito age prediction for vector surveillance; no human disease/clinical detection,11
+10.1080/10408347.2026.2759160,43065292,False,nonhuman_only,none,none,AuNP optical sensors for antibiotic residues in food/environment (review),11
+10.1039/d6an00921b,43070276,False,nonhuman_only,none,none,E. coli detection in food and environmental samples,11
+10.1007/s00604-026-08577-4,43071181,False,sers_no_human_disease,none,none,"NF-kB p50 ECL/SERS assay; generic disease diagnosis, no named disease or clinical sample",11
+10.1016/j.talanta.2026.131013,43072022,False,sers_no_human_disease,none,none,Hg2+ in sweat exposure sensor; no disease/clinical context,11
+10.1002/chem.71925,43073480,False,sers_no_human_disease,none,none,Au@FeS nanozyme SERS for vitamin B12; no disease context,11
+10.1016/j.talanta.2026.131001,43078029,False,sers_no_human_disease,none,none,"CRISPR/Ago-SERS biosensor review; clinical applications only partial, not substantially human-disease-focused",11
+10.3390/bios16110596,43082491,False,nonhuman_only,none,none,Waterborne pathogen detection in drinking water,11
+10.3390/bios16110597,43082492,False,sers_no_human_disease,none,none,Cu/Zn SERS in serum; no disease/clinical context,11
+10.3390/bios16110599,43082494,False,nonhuman_only,none,none,BPA/mercury DNA biosensor review; food/environment contaminants,11
+10.3390/bios16110606,43082501,False,sers_no_human_disease,none,none,MIP optical biosensor review; SERS one modality; disease context generic,11
+10.1016/j.saa.2026.129194,43085136,False,nonhuman_only,none,none,Sulfonamide antibiotics in aquaculture wastewater,11
+10.3390/foods15224101,43089837,False,nonhuman_only,none,none,"Food safety hazards (AFB1, norovirus, Salmonella) in tea/soymilk",11
+10.3390/foods15224122,43089859,False,nonhuman_only,none,none,AFB1 SERS review; food,11
+10.1039/d6an00960c,43102431,True,sers_human_disease,Other,other,SERS serum methotrexate TDM in 14 patients vs 20 healthy volunteers; clinical TDM (indication not specified),11
+10.1002/nap2.70380,43105663,False,sers_no_human_disease,none,none,Living-cell SERS review; no disease context,11
+10.1002/advs.78825,43106553,True,sers_human_disease,Cardiovascular,other,SERS monitoring of oral antithrombotics (warfarin) for clinical TDM; preclinical rat plasma validation,11
+10.1016/j.saa.2026.129222,43118797,False,sers_no_human_disease,none,none,"miRNA-133a SERS biosensor; generic disease diagnosis, serum spiking only; no named disease",11
+10.1016/j.saa.2026.129188,43118802,False,sers_no_human_disease,none,none,Semiconductor SERS substrate; no disease application,11
+10.1016/j.foodchem.2026.152407,43118853,False,nonhuman_only,none,none,Food preservative SERS,11
+10.1021/acs.langmuir.6c04516,43124211,False,non_sers,none,none,Fuel-cell catalyst study; SERS only incidental characterization,11
+10.3389/fpubh.2026.1925554,43129397,False,non_sers,none,none,Acupuncture/CBT trial protocol; no SERS,11
+10.1021/acsomega.6c02109,43135631,False,sers_no_human_disease,none,none,2D-material SERS for DNA review; no disease context,11
+10.1016/j.talanta.2026.131035,43148417,False,nonhuman_only,none,none,CRISPR-SERS genosensor for food authenticity,11
+10.1016/j.aca.2026.346548,43160985,False,sers_no_human_disease,none,none,SERS sampling platform; glucose quantification; no disease/clinical context,11
+10.1016/j.aca.2026.346477,43199027,False,non_sers,none,none,Fluorescence immunoassay for heavy metals in water; SERS only mentioned as comparator,11
+IND607785808,IND607785808,False,nonhuman_only,none,none,Bacterial spore SERS for food safety,11
+IND607936819,IND607936819,False,nonhuman_only,none,none,Florfenicol residue in chicken,11
+IND608017712,IND608017712,False,nonhuman_only,none,none,Chloramphenicol in food/milk,11
+IND608017721,IND608017721,False,nonhuman_only,none,none,Purines in food products,11
+IND608077261,IND608077261,False,nonhuman_only,none,none,CRISPR-SERS food contaminant review,11
+IND608077266,IND608077266,False,nonhuman_only,none,none,Recyclable photocatalytic SERS substrates for food safety,11
+IND608096099,IND608096099,False,nonhuman_only,none,none,Foodborne pathogen aptasensors,11
+IND608175579,IND608175579,False,nonhuman_only,none,none,Acetamiprid in palm oil,11
+IND608220279,IND608220279,False,non_sers,none,none,Cronobacter stress study; SERS only incidental characterization,11
+IND608396368,IND608396368,False,nonhuman_only,none,none,SERS dual-mode food sensing review,11
+IND608483512,IND608483512,False,nonhuman_only,none,none,Lactic acid bacteria colony SERS in fermentation,11
+IND608525502,IND608525502,False,non_sers,none,none,Biofilm stress study; SERS used to profile EPS incidentally,11
+IND608525760,IND608525760,False,nonhuman_only,none,none,Porous SERS substrates for food safety review,11
+IND608564545,IND608564545,False,sers_no_human_disease,none,none,Forensic SERS screening of amphetamine analogs; no clinical disease context,11
+IND608593913,IND608593913,False,nonhuman_only,none,none,Norfloxacin in milk/water,11
+IND608600069,IND608600069,False,nonhuman_only,none,none,Food preservatives,11
+IND608638958,IND608638958,False,nonhuman_only,none,none,Patulin in apple,11
+IND608659691,IND608659691,False,nonhuman_only,none,none,Thiram in food review,11
+IND608669357,IND608669357,False,nonhuman_only,none,none,Salmonella in poultry,11
+IND608696112,IND608696112,False,nonhuman_only,none,none,Tobramycin residues in food,11
+IND608801695,IND608801695,False,nonhuman_only,none,none,Rimantadine in aquaculture,11
+IND608883179,IND608883179,False,nonhuman_only,none,none,Foodborne pathogen SERS + deep learning,11
+IND609071767,IND609071767,False,nonhuman_only,none,none,Ampicillin/chloramphenicol in chicken/milk,11
+IND609071973,IND609071973,False,non_sers,none,none,L. plantarum freeze-drying transcriptome; no SERS,11
+IND609108882,IND609108882,False,nonhuman_only,none,none,Pesticides on fruit surfaces,11
+IND609153842,IND609153842,False,nonhuman_only,none,none,Dyes and bacteria detection in environment,11
+IND609237803,IND609237803,False,nonhuman_only,none,none,E. coli/B. subtilis in yam,11
+IND609238407,IND609238407,False,nonhuman_only,none,none,Pesticide SERS-SELEX review,11
+IND609238497,IND609238497,False,nonhuman_only,none,none,Malachite green in fish,11
+IND609257224,IND609257224,False,nonhuman_only,none,none,Plant pathogen B. dothidea in fruit,11
+IND609259101,IND609259101,False,nonhuman_only,none,none,Shrimp pathogenic bacteria,11
+IND609273786,IND609273786,True,sers_human_disease,Infectious,diagnostic,SERS bacterial discrimination for microbiological diagnosis and antibiotic treatment,11
+IND609275291,IND609275291,False,nonhuman_only,none,none,Nanozyme SERS food contaminants review,11
+IND609279484,IND609279484,False,sers_no_human_disease,none,none,Piezoelectric self-powered SERS sensor; probe molecules/thiram; no disease context,11
+IND609280384,IND609280384,False,sers_no_human_disease,none,none,Urine urea/creatinine/bilirubin SERS substrate in artificial urine; no explicit disease/clinical application,11
+IND609286496,IND609286496,False,nonhuman_only,none,none,Food/agriculture optical sensor review,11
+IND609288343,IND609288343,False,nonhuman_only,none,none,Ciprofloxacin/paraquat in milk,11
+IND609288540,IND609288540,False,sers_no_human_disease,none,none,Sweat glucose/lactate monitoring; no explicit disease/clinical context,11
+IND609291471,IND609291471,False,nonhuman_only,none,none,SERS-LFA food contaminants review,11
+IND609291971,IND609291971,True,sers_human_disease,Other,diagnostic,"SERS toxicant/drug detection in blood, urine, breast milk for clinical diagnosis and emergency toxicology",11
+IND609300837,IND609300837,False,sers_no_human_disease,none,none,"Wearable sweat urea sensor; health-monitoring/disease-early-warning claim generic, no named disease or clinical validation",11
+IND609301206,IND609301206,False,nonhuman_only,none,none,Sulfadiazine in milk,11
+IND609306344,IND609306344,False,sers_no_human_disease,none,none,In situ cellular H2O2 SERS; early-diagnosis claim generic; no named disease/clinical context,11
+IND609306345,IND609306345,False,nonhuman_only,none,none,Kanamycin in food,11
+IND609306367,IND609306367,False,sers_no_human_disease,none,none,PCR-SERS TCM species authentication; no human disease context,11
+IND609306373,IND609306373,False,nonhuman_only,none,none,Salmonella food detection,11
+IND609361288,IND609361288,False,nonhuman_only,none,none,Micro-nanoplastic removal from vegetable leaves; food safety,11
+IND609369840,IND609369840,False,nonhuman_only,none,none,Food contaminant detection technologies review,11
+IND609369867,IND609369867,False,nonhuman_only,none,none,Chloramphenicol in food,11
+IND609373094,IND609373094,False,nonhuman_only,none,none,E. coli/S. aureus in drinking water,11
+IND609419530,IND609419530,False,nonhuman_only,none,none,MOF sensors for pesticide/vet drug residues,11
+IND609419574,IND609419574,False,sers_no_human_disease,none,none,Anti-doping/food screening for prohibited diuretics; no disease/clinical context,11
+IND609439280,IND609439280,False,nonhuman_only,none,none,Okadaic acid in aquatic food review,11
+IND609442534,IND609442534,False,nonhuman_only,none,none,Gold nanostar SERS food safety review,11
+IND609442535,IND609442535,False,nonhuman_only,none,none,Au-Ag NPs food safety review,11
+10.20944/preprints202505.0330.v1,PPR1015815,False,preprint,none,none,Preprint; nanozyme POCT review incl. SERS; clinical applications,11
+10.20944/preprints202401.1557.v2,PPR1028344,False,preprint,none,none,Preprint; PFAS SERS review; environmental,11
+10.21203/rs.3.rs-7214604/v1,PPR1058614,False,preprint,none,none,Preprint; SEECL/SERS nanocomposite; no disease,11
+10.20944/preprints202508.1129.v1,PPR1069389,False,preprint,none,none,Preprint; L-tryptophan SERS; no disease,11
+10.20944/preprints202509.2068.v1,PPR1091398,False,preprint,none,none,Preprint; plasmonic biosensing review incl. SERS and clinical diagnostics,11
+10.21203/rs.3.rs-7568950/v1,PPR1095624,False,preprint,none,none,Preprint; molecular Raman enhancement; no disease,11
+10.12688/f1000research.149263.3,PPR1122894,False,preprint,none,none,Preprint; SERS substrates review,11
+10.20944/preprints202511.1977.v1,PPR1125983,False,preprint,none,none,Preprint; glucose SERS; no disease,11
+10.20944/preprints202512.2595.v1,PPR1138769,False,preprint,none,none,Preprint; vibrational spectroscopy health/food review,11
+10.20944/preprints202601.1512.v1,PPR1145315,False,preprint,none,none,Preprint; micro/nanoplastics in livestock/aquaculture feed,11
+10.21203/rs.3.rs-9244926/v1,PPR1174041,False,non_sers,none,none,Preprint archaeometry/frescoes study; SERS one of multiple techniques,11
+10.21203/rs.3.rs-9024229/v1,PPR1177333,False,preprint,none,none,Preprint; plasticizer SERS; environmental/food,11
+10.21203/rs.3.rs-9366540/v1,PPR1184739,False,preprint,none,none,Preprint; microplastics MagLev-Raman/SERS in water,11
+10.22541/au.174978734.47393331/v1,PPR1197631,False,preprint,none,none,Preprint; plumbagin-Au cluster DFT SERS; antitumor drug adsorption,11
+10.64898/2025.12.17.695009,PPR1230775,False,preprint,none,none,Preprint; nano-sieve SERS detection,11
+10.64898/2026.05.27.728124,PPR1242749,False,preprint,none,none,Preprint; afatinib-AuNP SERS adsorption study,11
+10.64898/2026.06.13.731912,PPR1251439,False,preprint,none,none,Preprint; SERS dengue NS1 serotype detection (strong human-disease relevance; preprint out of scope),11
+10.21203/rs.3.rs-10871390/v1,PPR1309906,False,non_sers,none,none,Preprint; protein-microstructure chemomechanics; SERS only orthogonal readout,11
+10.21203/rs.3.rs-10811350/v1,PPR1318971,False,preprint,none,none,Preprint; aromatic pollutant SERS,11
+10.21203/rs.3.rs-11857424/v1,PPR1377629,False,preprint,none,none,Preprint; dye/AuNR nanohybrid with SERS; bioimaging/biosensing,11
+10.21203/rs.3.rs-2374877/v1,PPR610156,False,preprint,none,none,Preprint; single-DNA SERS,11
+10.1101/2023.02.03.527030,PPR612762,False,preprint,none,none,Preprint; glycan SERS,11
+10.1101/2023.04.04.23288086,PPR640992,False,non_sers,none,none,SERS = socioeconomic/environmental risk score; not Raman; COPD risk prediction (preprint),11
+10.20944/preprints202305.0053.v1,PPR654809,False,preprint,none,none,Preprint; Raman/SERS of normal vs abnormal blood; clinical diagnosis generic,11
+10.21203/rs.3.rs-2437251/v2,PPR660772,False,preprint,none,none,Preprint; AFB1 SERS aptasensor; food,11
+10.20944/preprints202306.0231.v1,PPR670686,False,preprint,none,none,Preprint; thyroxine SERS for hypothyroidism,11
+10.20944/preprints202306.1185.v1,PPR677692,False,non_sers,none,none,Preprint; plant AgNP synthesis/anticancer; SERS only characterization,11
+10.21203/rs.3.rs-2975971/v1,PPR678366,False,preprint,none,none,Preprint; foodborne pathogens in beef,11
+10.21203/rs.3.rs-3130818/v1,PPR697214,False,preprint,none,none,Preprint; tetracycline photocatalysis + SERS,11
+10.21203/rs.3.rs-3189801/v1,PPR700690,False,preprint,none,none,Preprint; dexamethasone-AgNP SERS,11
+10.22541/au.169812006.67260540/v1,PPR747422,False,preprint,none,none,Preprint; photocatalysis + recyclable SERS,11
+10.21203/rs.3.rs-3613980/v1,PPR769891,False,non_sers,none,none,Preprint; wheat PGPR biofilm study; SERS only characterization,11
+10.3762/bxiv.2023.65.v1,PPR779090,False,preprint,none,none,Preprint; DES AgNPs for antibiotic residue SERS,11
+10.21203/rs.3.rs-4340791/v1,PPR855313,False,preprint,none,none,Preprint; pesticide residue SERS,11
+10.21203/rs.3.rs-4732904/v1,PPR882173,False,preprint,none,none,Preprint; optoelectric Raman nanosensors; generic early disease diagnosis,11
+10.21203/rs.3.rs-5189056/v1,PPR955219,False,preprint,none,none,Preprint; fentanyl SERS in heroin/saliva,11
+10.1101/2024.12.31.630848,PPR961547,False,non_sers,none,none,Preprint; SerRS = seryl-tRNA synthetase; not SERS; antibiotic persistence,11
+10.20944/preprints202412.2404.v1,PPR961970,False,preprint,none,none,Preprint; fullerene Raman review incl. SERS,11
+10.20944/preprints202501.1938.v1,PPR971149,False,preprint,none,none,Preprint; food safety SERS review,11

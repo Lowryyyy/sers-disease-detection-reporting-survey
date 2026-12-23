@@ -1,0 +1,5 @@
+recognition_format,n,metric_reported_%,lod_reported_%,validation_any_%,validation_external_%,validation_internal_%,reference_standard_%,internal_standard_%,rsd_reported_%,blinded_%,ci_reported_%,preprocessing_reported_%,sample_size_mentioned_%
+labeled,414,24.6,61.8,2.2,0.0,1.9,30.0,8.2,21.5,1.2,0.2,2.9,8.2
+label-free,219,50.2,21.0,8.2,3.2,6.4,20.5,1.8,22.4,2.7,1.4,8.7,10.5
+mixed,26,34.6,34.6,0.0,0.0,0.0,26.9,0.0,15.4,0.0,0.0,3.8,3.8
+undetermined,470,45.7,32.8,11.3,3.8,8.9,24.0,3.6,18.1,1.7,1.1,8.5,10.4

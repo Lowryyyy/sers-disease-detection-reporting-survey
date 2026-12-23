@@ -1,0 +1,189 @@
+{
+  "sampled": 333,
+  "retrieved": 332,
+  "not_retrieved": 1,
+  "comparison": [
+    {
+      "item": "metric_reported",
+      "abstract_n": 128,
+      "abstract_%": 38.6,
+      "fulltext_n": 251,
+      "fulltext_%": 75.6,
+      "both": 123,
+      "abstract_only": 5,
+      "fulltext_only": 128,
+      "mcnemar_p": 6.139234950382772e-32
+    },
+    {
+      "item": "lod_reported",
+      "abstract_n": 94,
+      "abstract_%": 28.3,
+      "fulltext_n": 198,
+      "fulltext_%": 59.6,
+      "both": 92,
+      "abstract_only": 2,
+      "fulltext_only": 106,
+      "mcnemar_p": 3.6281438664344504e-29
+    },
+    {
+      "item": "validation_any",
+      "abstract_n": 27,
+      "abstract_%": 8.1,
+      "fulltext_n": 147,
+      "fulltext_%": 44.3,
+      "both": 27,
+      "abstract_only": 0,
+      "fulltext_only": 120,
+      "mcnemar_p": 1.504632769052528e-36
+    },
+    {
+      "item": "validation_external",
+      "abstract_n": 11,
+      "abstract_%": 3.3,
+      "fulltext_n": 56,
+      "fulltext_%": 16.9,
+      "both": 9,
+      "abstract_only": 2,
+      "fulltext_only": 47,
+      "mcnemar_p": 4.355626970209414e-12
+    },
+    {
+      "item": "validation_internal",
+      "abstract_n": 20,
+      "abstract_%": 6.0,
+      "fulltext_n": 128,
+      "fulltext_%": 38.6,
+      "both": 20,
+      "abstract_only": 0,
+      "fulltext_only": 108,
+      "mcnemar_p": 6.162975822039155e-33
+    },
+    {
+      "item": "reference_standard",
+      "abstract_n": 93,
+      "abstract_%": 28.0,
+      "fulltext_n": 291,
+      "fulltext_%": 87.7,
+      "both": 89,
+      "abstract_only": 4,
+      "fulltext_only": 202,
+      "mcnemar_p": 1.445392669025426e-54
+    },
+    {
+      "item": "internal_standard",
+      "abstract_n": 4,
+      "abstract_%": 1.2,
+      "fulltext_n": 51,
+      "fulltext_%": 15.4,
+      "both": 4,
+      "abstract_only": 0,
+      "fulltext_only": 47,
+      "mcnemar_p": 1.4210854715202004e-14
+    },
+    {
+      "item": "rsd_reported",
+      "abstract_n": 54,
+      "abstract_%": 16.3,
+      "fulltext_n": 253,
+      "fulltext_%": 76.2,
+      "both": 51,
+      "abstract_only": 3,
+      "fulltext_only": 202,
+      "mcnemar_p": 5.58525733587864e-56
+    },
+    {
+      "item": "ci_reported",
+      "abstract_n": 3,
+      "abstract_%": 0.9,
+      "fulltext_n": 32,
+      "fulltext_%": 9.6,
+      "both": 3,
+      "abstract_only": 0,
+      "fulltext_only": 29,
+      "mcnemar_p": 3.725290298461914e-09
+    },
+    {
+      "item": "blinded",
+      "abstract_n": 7,
+      "abstract_%": 2.1,
+      "fulltext_n": 35,
+      "fulltext_%": 10.5,
+      "both": 5,
+      "abstract_only": 2,
+      "fulltext_only": 30,
+      "mcnemar_p": 2.4633482098579407e-07
+    },
+    {
+      "item": "preprocessing_reported",
+      "abstract_n": 19,
+      "abstract_%": 5.7,
+      "fulltext_n": 240,
+      "fulltext_%": 72.3,
+      "both": 18,
+      "abstract_only": 1,
+      "fulltext_only": 222,
+      "mcnemar_p": 3.3234487110159296e-65
+    },
+    {
+      "item": "sample_size_mentioned",
+      "abstract_n": 36,
+      "abstract_%": 10.8,
+      "fulltext_n": 210,
+      "fulltext_%": 63.3,
+      "both": 35,
+      "abstract_only": 1,
+      "fulltext_only": 175,
+      "mcnemar_p": 3.695932450674364e-51
+    }
+  ],
+  "ft_items": {
+    "ft_laser_wavelength": {
+      "n": 280,
+      "%": 84.3
+    },
+    "ft_power": {
+      "n": 259,
+      "%": 78.0
+    },
+    "ft_integration_time": {
+      "n": 223,
+      "%": 67.2
+    },
+    "ft_linear_range": {
+      "n": 153,
+      "%": 46.1
+    },
+    "ft_substrate": {
+      "n": 286,
+      "%": 86.1
+    },
+    "ft_data_availability": {
+      "n": 115,
+      "%": 34.6
+    },
+    "ft_ethics_approval": {
+      "n": 109,
+      "%": 32.8
+    }
+  },
+  "ft_metric": {
+    "n": 251,
+    "%": 75.6
+  },
+  "ft_lod": {
+    "n": 198,
+    "%": 59.6
+  },
+  "ft_validation_any": {
+    "n": 147,
+    "%": 44.3
+  },
+  "ft_validation_external": {
+    "n": 56,
+    "%": 16.9
+  },
+  "ft_sample_size": {
+    "n": 210,
+    "%": 63.3
+  }
+}
